@@ -24,9 +24,13 @@
   "common_crawl_only_digests": 1300,
   "common_crawl_pending": 0,
   "common_crawl_records": 2366,
+  "compact_appearances": 311,
+  "compact_suspected_ads": 32,
+  "compact_topics": 163,
   "digest_verified_reconstructions": 462,
-  "directory_only": 281,
-  "directory_topics": 271,
+  "directory_only": 444,
+  "directory_topics": 434,
+  "directory_visible": 412,
   "historical_entries": 6417,
   "indexed_captures": 5842,
   "indexed_digests": 4717,
@@ -56,7 +60,15 @@
     "qa": 448
   },
   "posts_total": 6974,
+  "posts_with_revisions": 5,
   "public_page_captures": 277,
+  "references_by_kind": {
+    "deleted": 20,
+    "mention": 4,
+    "mobile": 13,
+    "moved": 1
+  },
+  "references_only": 38,
   "round2_by_path": {
     "/": 1,
     "/bbs/ibbsk.cgi": 18,

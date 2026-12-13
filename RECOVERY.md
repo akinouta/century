@@ -13,7 +13,10 @@
 | [aichat/index.html](website/public/aichat/index.html) | 聊天室与《CHAT講座》，仅供阅读 |
 | [archive.html#view=verifiedDates](website/public/archive.html#view=verifiedDates) | 按档案索引核验后补齐的日期和地址 |
 | [archive.html#view=round2](website/public/archive.html#view=round2) | 第二轮的快照、演出旧版与宣传图 |
-| [forum.html#scope=latest](website/public/forum.html#scope=latest) | 本轮首次收录的发言 |
+| [forum.html#scope=latest](website/public/forum.html#scope=latest) | 第三轮首次收录的发言 |
+| [forum.html#scope=compact](website/public/forum.html#scope=compact) | 第四轮增补的主题标题、回复数及原始出处 |
+| [forum.html#scope=refs](website/public/forum.html#scope=refs) | 仅有转贴、删除公告、提及或手机版导航的编号 |
+| [forum.html#scope=versions](website/public/forum.html#scope=versions) | 同一帖子的不同正文及快照 |
 | [forum.html#scope=listing](website/public/forum.html#scope=listing) | 仅存目录，点“原目录”可定位到原页 |
 | [archive.html#view=latest](website/public/archive.html#view=latest) | 第三轮抓取记录、论坛分页及演出菜单 |
 | [archive.html#view=past&q=mode%3Dran](website/public/archive.html#view=past&q=mode%3Dran) | 2004 至 2005 年的「発言ランク」 |
@@ -22,6 +25,16 @@
 | [archive.html#view=added](website/public/archive.html#view=added) | 各轮直接取回的页面和文件 |
 | [archive.html#view=pictures](website/public/archive.html#view=pictures) | 历史图片，点缩略图打开原尺寸文件 |
 | [archive.html#view=past](website/public/archive.html#view=past) | 全部历史条目，含相同内容的多个日期与核验通过的本地还原页 |
+
+## 第四轮增补
+
+本轮重新读取[第三轮保存的原件](https://github.com/akinouta/century/tree/3009e263a87b759a3faf1eaa4d7e4234951cc06b)。新辨认出的目录和间接记录与独立正文分开统计。默认展示的正文仍有 **6,659 条**，含疑似广告合计 6,974 条。历史目录仍有 6,417 条快照。
+
+- 从 aibbs 页顶的短列表中找到 311 处记录，按版面和编号去重，新增 **131 个普通主题**及 [32 个疑似广告主题](website/public/forum.html#scope=listingAds)。普通主题的快照从 2003 年 11 月到 2008 年 2 月。全站仅有目录的记录由 281 条增至 444 条，默认显示 412 条。标题和回复数取自同一份原始记录，日期为抓取时间。
+- 14 个普通主题有多种标题或回复数。例如[第 13643 号](website/public/forum.html#scope=compact&q=%2313643)从 2005 年的「Miスレッド」和 11 条回复，变为 2006 年的「Ｍｉ（エムアイ）スレッド」和 121 条回复。另有[第 12014 号「１０００回目ライブ」](website/public/forum.html#scope=compact&q=%2312014)，原页标有 49 条回复。这些数字只说明当时目录的记载。
+- 另存 **38 个编号**的原文依据。其中[第 4680 号](website/public/forum.html#scope=refs&q=%234680)由管理员转贴在第 4685 号中，可读原发帖时间、署名和转贴文字。其余 20 个见原站删除公告，4 个由其他发言提及，13 个只出现在手机版导航中。没有根据编号空缺推算帖子。
+- 比较有完整时间的桌面版快照，保留 **5 条帖子**各自较早的正文和出处。例如[第 11689 号](website/public/forum.html#scope=versions&q=%2311689)关于采访日期的文字从「来週」改为「4月8日」。每个帖子仅计一次。原页中的失效短列表和手机版导航链接可返回对应记录。
+- [forum-evidence.json](website/forum-evidence.json) 可核对短列表每次出现的位置、编号线索和较早的正文。对 126 个原页中有独立链接且未收录到索引的普通主题，按当时页面的日期查询 Internet Archive 的 [Wayback Availability API](https://archive.org/wayback/available)。[逐条查询记录](supplement/compact-availability.json)中有两个主题首次查询超时。连同第三轮「先取りBBS」查询中的两次超时，四次重查都获得正常响应，原请求和重查结果分别保留。两批共 145 个网址均未返回可用快照。其他地址和分页仍可能有副本。互联网档案馆的回放接口仍返回 HTTP 503，尚缺的 1,776 种摘要继续保留在[待取回清单](website/unmatched.json)中。
 
 ## 第三轮增补
 

@@ -1,0 +1,1969 @@
+{
+  "endpoint": "https://archive.org/wayback/available",
+  "query": {
+    "url": "address",
+    "timestamp": "stamp"
+  },
+  "topics": [
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=225&mode=res&no=0",
+      "number": 225,
+      "stamp": "20031124214646",
+      "reply_count": 13,
+      "title": "公式メッセージによせて",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:24:45.676577+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=225&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=230&mode=res&no=0",
+      "number": 230,
+      "stamp": "20031124214646",
+      "reply_count": 10,
+      "title": "発言ランクはっけーん",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:25:14.596216+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=230&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=271&mode=res&no=0",
+      "number": 271,
+      "stamp": "20031124214646",
+      "reply_count": 14,
+      "title": "来週の連続イベント",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:24:25.904276+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=271&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=279&mode=res&no=0",
+      "number": 279,
+      "stamp": "20031124214646",
+      "reply_count": 6,
+      "title": "祝・Century1周年。",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:27:28.376303+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=279&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=292&mode=res&no=0",
+      "number": 292,
+      "stamp": "20031124214646",
+      "reply_count": 2,
+      "title": "11/24、インストアーライブ追加",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:31:47.167030+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=292&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=307&mode=res&no=0",
+      "number": 307,
+      "stamp": "20031124214646",
+      "reply_count": 1,
+      "title": "ANN",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:33:27.324507+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=307&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=308&mode=res&no=0",
+      "number": 308,
+      "stamp": "20031124214646",
+      "reply_count": 7,
+      "title": "『Ｎａｔｕｒａｌ　ｂｏｒｎ　Ｄｉａｍｏｎｄｓ2004』",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:26:19.046061+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=308&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=312&mode=res&no=0",
+      "number": 312,
+      "stamp": "20031124214646",
+      "reply_count": 5,
+      "title": "申し込み終了",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:28:12.767549+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=312&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=326&mode=res&no=0",
+      "number": 326,
+      "stamp": "20031124214646",
+      "reply_count": 5,
+      "title": "岡山に来ました",
+      "listing": "_history/20031124214646-b003883f5889.html",
+      "source": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:28:19.196105+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=326&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20031124214646"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=2941&mode=res&no=0",
+      "number": 2941,
+      "stamp": "20040131121701",
+      "reply_count": 17,
+      "title": "fan!!",
+      "listing": "_history/20040131121701-6b2fdaec50fd.html",
+      "source": "https://web.archive.org/web/20040131121701id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:23:49.539930+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=2941&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040131121701"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=3012&mode=res&no=0",
+      "number": 3012,
+      "stamp": "20040131121701",
+      "reply_count": 22,
+      "title": "速報！NATURAL BORN DIAMONDS2004 FINAL",
+      "listing": "_history/20040131121701-6b2fdaec50fd.html",
+      "source": "https://web.archive.org/web/20040131121701id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:23:13.377969+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=3012&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040131121701"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=3019&mode=res&no=0",
+      "number": 3019,
+      "stamp": "20040131121701",
+      "reply_count": 8,
+      "title": "行ったのにー！",
+      "listing": "_history/20040131121701-6b2fdaec50fd.html",
+      "source": "https://web.archive.org/web/20040131121701id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:25:40.831815+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=3019&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040131121701"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=3104&mode=res&no=0",
+      "number": 3104,
+      "stamp": "20040131121701",
+      "reply_count": 6,
+      "title": "お久しぶりです。",
+      "listing": "_history/20040131121701-6b2fdaec50fd.html",
+      "source": "https://web.archive.org/web/20040131121701id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:27:35.179730+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=3104&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040131121701"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=3123&mode=res&no=0",
+      "number": 3123,
+      "stamp": "20040131121701",
+      "reply_count": 4,
+      "title": "ライブあるの？",
+      "listing": "_history/20040131121701-6b2fdaec50fd.html",
+      "source": "https://web.archive.org/web/20040131121701id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:29:11.208249+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=3123&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040131121701"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=3133&mode=res&no=0",
+      "number": 3133,
+      "stamp": "20040131121701",
+      "reply_count": 17,
+      "title": "プロモ",
+      "listing": "_history/20040131121701-6b2fdaec50fd.html",
+      "source": "https://web.archive.org/web/20040131121701id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:23:55.814194+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=3133&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040131121701"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=3165&mode=res&no=0",
+      "number": 3165,
+      "stamp": "20040131121701",
+      "reply_count": 4,
+      "title": "あいちゃんの映画",
+      "listing": "_history/20040131121701-6b2fdaec50fd.html",
+      "source": "https://web.archive.org/web/20040131121701id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:29:17.737312+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=3165&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040131121701"
+      }
+    },
+    {
+      "address": "http://century.st:80/bbs/index.cgi?namber=8416&mode=res&no=0",
+      "number": 8416,
+      "stamp": "20040813115532",
+      "reply_count": 15,
+      "title": "ライブ・・・・。。。。",
+      "listing": "_history/20040813115532-af71264a5ac1.html",
+      "source": "https://web.archive.org/web/20040813115532id_/http://century.st:80/bbs/index.cgi?page=15&no=0",
+      "checked": "2026-12-13T12:24:19.628683+00:00",
+      "result": {
+        "url": "http://century.st:80/bbs/index.cgi?namber=8416&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040813115532"
+      }
+    },
+    {
+      "address": "http://century.st:80/bbs/index.cgi?namber=8452&mode=res&no=0",
+      "number": 8452,
+      "stamp": "20040816145650",
+      "reply_count": 16,
+      "title": "速報！車山高原",
+      "listing": "_history/20040816145650-39306798ba12.html",
+      "source": "https://web.archive.org/web/20040816145650id_/http://century.st:80/bbs/index.cgi?H=&page=&no=0",
+      "checked": "2026-12-13T12:24:02.236328+00:00",
+      "result": {
+        "url": "http://century.st:80/bbs/index.cgi?namber=8452&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040816145650"
+      }
+    },
+    {
+      "address": "http://century.st:80/bbs/index.cgi?namber=8470&mode=res&no=0",
+      "number": 8470,
+      "stamp": "20040816145650",
+      "reply_count": 2,
+      "title": "こんにちは",
+      "listing": "_history/20040816145650-39306798ba12.html",
+      "source": "https://web.archive.org/web/20040816145650id_/http://century.st:80/bbs/index.cgi?H=&page=&no=0",
+      "checked": "2026-12-13T12:31:53.438435+00:00",
+      "result": {
+        "url": "http://century.st:80/bbs/index.cgi?namber=8470&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040816145650"
+      }
+    },
+    {
+      "address": "http://century.st:80/bbs/index.cgi?namber=8547&mode=res&no=0",
+      "number": 8547,
+      "stamp": "20040819021747",
+      "reply_count": 5,
+      "title": "祝！400,000Hit",
+      "listing": "_history/20040819021747-34fe8aa27291.html",
+      "source": "https://web.archive.org/web/20040819021747id_/http://century.st:80/bbs/index.cgi?no=0",
+      "checked": "2026-12-13T12:28:25.855145+00:00",
+      "result": {
+        "url": "http://century.st:80/bbs/index.cgi?namber=8547&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040819021747"
+      }
+    },
+    {
+      "address": "http://century.st:80/bbs/index.cgi?namber=8551&mode=res&no=0",
+      "number": 8551,
+      "stamp": "20040819021747",
+      "reply_count": 2,
+      "title": "マーメイドリバーアイランド",
+      "listing": "_history/20040819021747-34fe8aa27291.html",
+      "source": "https://web.archive.org/web/20040819021747id_/http://century.st:80/bbs/index.cgi?no=0",
+      "checked": "2026-12-13T12:32:01.065694+00:00",
+      "result": {
+        "url": "http://century.st:80/bbs/index.cgi?namber=8551&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040819021747"
+      }
+    },
+    {
+      "address": "http://century.st:80/bbs/index.cgi?namber=8557&mode=res&no=0",
+      "number": 8557,
+      "stamp": "20040819021747",
+      "reply_count": 1,
+      "title": "削除のお知らせ",
+      "listing": "_history/20040819021747-34fe8aa27291.html",
+      "source": "https://web.archive.org/web/20040819021747id_/http://century.st:80/bbs/index.cgi?no=0",
+      "checked": "2026-12-13T12:33:33.774187+00:00",
+      "result": {
+        "url": "http://century.st:80/bbs/index.cgi?namber=8557&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040819021747"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=8606&mode=res&no=0",
+      "number": 8606,
+      "stamp": "20040830013113",
+      "reply_count": 41,
+      "title": "横浜アリーナ",
+      "listing": "_history/20040830013113-13016a8ab2a6.html",
+      "source": "https://web.archive.org/web/20040830013113id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:22:34.858879+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=8606&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040830013113"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=8664&mode=res&no=0",
+      "number": 8664,
+      "stamp": "20040830013113",
+      "reply_count": 60,
+      "title": "道の途中で…",
+      "listing": "_history/20040830013113-13016a8ab2a6.html",
+      "source": "https://web.archive.org/web/20040830013113id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:22:20.808425+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=8664&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040830013113"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=8746&mode=res&no=0",
+      "number": 8746,
+      "stamp": "20040830013113",
+      "reply_count": 14,
+      "title": "8/23のめざましテレビ",
+      "listing": "_history/20040830013113-13016a8ab2a6.html",
+      "source": "https://web.archive.org/web/20040830013113id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:24:32.725585+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=8746&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040830013113"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=8774&mode=res&no=0",
+      "number": 8774,
+      "stamp": "20040830013113",
+      "reply_count": 13,
+      "title": "★こんばんわ★",
+      "listing": "_history/20040830013113-13016a8ab2a6.html",
+      "source": "https://web.archive.org/web/20040830013113id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:24:52.605976+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=8774&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040830013113"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=8810&mode=res&no=0",
+      "number": 8810,
+      "stamp": "20040830013113",
+      "reply_count": 5,
+      "title": "オリジナルビーチボール",
+      "listing": "_history/20040830013113-13016a8ab2a6.html",
+      "source": "https://web.archive.org/web/20040830013113id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:28:32.343395+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=8810&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040830013113"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=8819&mode=res&no=0",
+      "number": 8819,
+      "stamp": "20040830013113",
+      "reply_count": 2,
+      "title": "FM岡山「V.V.アミューズメントボックス」",
+      "listing": "_history/20040830013113-13016a8ab2a6.html",
+      "source": "https://web.archive.org/web/20040830013113id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:32:07.775252+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=8819&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040830013113"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=8830&mode=res&no=0",
+      "number": 8830,
+      "stamp": "20040830013113",
+      "reply_count": 4,
+      "title": "マーメイド　メイキングＶ",
+      "listing": "_history/20040830013113-13016a8ab2a6.html",
+      "source": "https://web.archive.org/web/20040830013113id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:29:24.097338+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=8830&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040830013113"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=8845&mode=res&no=0",
+      "number": 8845,
+      "stamp": "20040830013113",
+      "reply_count": 2,
+      "title": "CM",
+      "listing": "_history/20040830013113-13016a8ab2a6.html",
+      "source": "https://web.archive.org/web/20040830013113id_/http://www.century.st:80/bbs/index.cgi",
+      "checked": "2026-12-13T12:32:14.114311+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=8845&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20040830013113"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=10037&mode=res&no=0",
+      "number": 10037,
+      "stamp": "20041220182132",
+      "reply_count": 14,
+      "title": "川嶋、三条に参上！",
+      "listing": "_history/20041220182132-710222fc1f64.html",
+      "source": "https://web.archive.org/web/20041220182132id_/http://www.century.st:80/bbs/index.cgi?page=0&ListAll=1&no=0",
+      "checked": "2026-12-13T12:24:39.228643+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=10037&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20041220182132"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11100&mode=res&no=0",
+      "number": 11100,
+      "stamp": "20050314231942",
+      "reply_count": 7,
+      "title": "チョコもらいたい女性有名人",
+      "listing": "_history/20050314231942-e3e6875b0c09.html",
+      "source": "https://web.archive.org/web/20050314231942id_/http://www.century.st:80/bbs/index.cgi?page=0&ListAll=1&no=0",
+      "checked": "2026-12-13T12:26:25.615375+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11100&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050314231942"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11137&mode=res&no=0",
+      "number": 11137,
+      "stamp": "20050314231942",
+      "reply_count": 3,
+      "title": "がんばろう！新潟＠小出郷文化会館ライブ",
+      "listing": "_history/20050314231942-e3e6875b0c09.html",
+      "source": "https://web.archive.org/web/20050314231942id_/http://www.century.st:80/bbs/index.cgi?page=0&ListAll=1&no=0",
+      "checked": "2026-12-13T12:30:26.457293+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11137&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050314231942"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11179&mode=res&no=0",
+      "number": 11179,
+      "stamp": "20050314231942",
+      "reply_count": 4,
+      "title": "ちょっと情報です。",
+      "listing": "_history/20050314231942-e3e6875b0c09.html",
+      "source": "https://web.archive.org/web/20050314231942id_/http://www.century.st:80/bbs/index.cgi?page=0&ListAll=1&no=0",
+      "checked": "2026-12-13T12:29:30.559852+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11179&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050314231942"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11195&mode=res&no=0",
+      "number": 11195,
+      "stamp": "20050314231942",
+      "reply_count": 4,
+      "title": "あなたの「卒業ソング」はなんですか？",
+      "listing": "_history/20050314231942-e3e6875b0c09.html",
+      "source": "https://web.archive.org/web/20050314231942id_/http://www.century.st:80/bbs/index.cgi?page=0&ListAll=1&no=0",
+      "checked": "2026-12-13T12:29:36.922154+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11195&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050314231942"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11200&mode=res&no=0",
+      "number": 11200,
+      "stamp": "20050314231942",
+      "reply_count": 3,
+      "title": "AIR DO ホワイトフェスティバル IN 旭川",
+      "listing": "_history/20050314231942-e3e6875b0c09.html",
+      "source": "https://web.archive.org/web/20050314231942id_/http://www.century.st:80/bbs/index.cgi?page=0&ListAll=1&no=0",
+      "checked": "2026-12-13T12:30:33.151181+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11200&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050314231942"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11212&mode=res&no=0",
+      "number": 11212,
+      "stamp": "20050314231942",
+      "reply_count": 3,
+      "title": "恋人にしたいアーティスト",
+      "listing": "_history/20050314231942-e3e6875b0c09.html",
+      "source": "https://web.archive.org/web/20050314231942id_/http://www.century.st:80/bbs/index.cgi?page=0&ListAll=1&no=0",
+      "checked": "2026-12-13T12:30:40.637285+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11212&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050314231942"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11230&mode=res&no=0",
+      "number": 11230,
+      "stamp": "20050314231942",
+      "reply_count": 1,
+      "title": "あいちゃんの生年月日分析",
+      "listing": "_history/20050314231942-e3e6875b0c09.html",
+      "source": "https://web.archive.org/web/20050314231942id_/http://www.century.st:80/bbs/index.cgi?page=0&ListAll=1&no=0",
+      "checked": "2026-12-13T12:33:40.340129+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11230&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050314231942"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11834&mode=res&no=0",
+      "number": 11834,
+      "stamp": "20050331081307",
+      "reply_count": 29,
+      "title": "僕らの音楽・ヒストリー後編",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:22:47.635558+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11834&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11892&mode=res&no=0",
+      "number": 11892,
+      "stamp": "20050331081307",
+      "reply_count": 1,
+      "title": "(無題)",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:33:46.612786+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11892&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11913&mode=res&no=0",
+      "number": 11913,
+      "stamp": "20050331081307",
+      "reply_count": 7,
+      "title": "新星堂",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:26:31.944197+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11913&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11960&mode=res&no=0",
+      "number": 11960,
+      "stamp": "20050331081307",
+      "reply_count": 26,
+      "title": "３・２８",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:23:00.453679+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11960&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11961&mode=res&no=0",
+      "number": 11961,
+      "stamp": "20050331081307",
+      "reply_count": 16,
+      "title": "はじめまして",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:24:08.587839+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11961&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=11967&mode=res&no=0",
+      "number": 11967,
+      "stamp": "20050331081307",
+      "reply_count": 8,
+      "title": "神戸コーリング",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:25:47.445780+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=11967&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12002&mode=res&no=0",
+      "number": 12002,
+      "stamp": "20050331081307",
+      "reply_count": 7,
+      "title": "まもなく大台☆達成！",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:26:38.571063+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12002&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12014&mode=res&no=0",
+      "number": 12014,
+      "stamp": "20050331081307",
+      "reply_count": 49,
+      "title": "１０００回目ライブ",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:22:27.199473+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12014&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12018&mode=res&no=0",
+      "number": 12018,
+      "stamp": "20050331081307",
+      "reply_count": 1,
+      "title": "1000回目のライブ",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:33:55.688510+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12018&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12043&mode=res&no=0",
+      "number": 12043,
+      "stamp": "20050331081307",
+      "reply_count": 19,
+      "title": "堂本兄弟",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:23:36.424123+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12043&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12059&mode=res&no=0",
+      "number": 12059,
+      "stamp": "20050331081307",
+      "reply_count": 3,
+      "title": "挨拶",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:30:47.321825+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12059&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12070&mode=res&no=0",
+      "number": 12070,
+      "stamp": "20050331081307",
+      "reply_count": 7,
+      "title": "はじめまして",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:26:46.608560+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12070&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12071&mode=res&no=0",
+      "number": 12071,
+      "stamp": "20050331081307",
+      "reply_count": 3,
+      "title": "TOWERRECORDS",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:30:53.794907+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12071&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12131&mode=res&no=0",
+      "number": 12131,
+      "stamp": "20050331081307",
+      "reply_count": 1,
+      "title": "１０００回目に来られる方",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:34:02.110450+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12131&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12138&mode=res&no=0",
+      "number": 12138,
+      "stamp": "20050331081307",
+      "reply_count": 2,
+      "title": "NACK5「NACK AFTER5」",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:32:21.051999+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12138&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12149&mode=res&no=0",
+      "number": 12149,
+      "stamp": "20050331081307",
+      "reply_count": 7,
+      "title": "６０万HITおめでとうございます！",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:26:53.083276+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12149&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12166&mode=res&no=0",
+      "number": 12166,
+      "stamp": "20050331081307",
+      "reply_count": 6,
+      "title": "3/31のめざましテレビ",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:27:42.092982+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12166&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12167&mode=res&no=0",
+      "number": 12167,
+      "stamp": "20050331081307",
+      "reply_count": 6,
+      "title": "Yahooのトップニュースに掲載！",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:27:53.248476+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12167&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307",
+        "error": {
+          "code": "timeout",
+          "message": "client timeout at 5.0 seconds"
+        }
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12172&mode=res&no=0",
+      "number": 12172,
+      "stamp": "20050331081307",
+      "reply_count": 1,
+      "title": "あいちゃんの記事について",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:34:08.496759+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12172&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12200&mode=res&no=0",
+      "number": 12200,
+      "stamp": "20050331081307",
+      "reply_count": 0,
+      "title": "広島ライブ企画募集",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:35:23.019086+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12200&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12303&mode=res&no=0",
+      "number": 12303,
+      "stamp": "20050728134810",
+      "reply_count": 19,
+      "title": "エンジェル",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:23:42.919434+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12303&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12575&mode=res&no=0",
+      "number": 12575,
+      "stamp": "20050728134810",
+      "reply_count": 5,
+      "title": "記事削除のお知らせ",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:28:38.796880+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12575&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13070&mode=res&no=0",
+      "number": 13070,
+      "stamp": "20050728134810",
+      "reply_count": 10,
+      "title": "夏のめざましライブ",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:25:21.016711+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13070&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13403&mode=res&no=0",
+      "number": 13403,
+      "stamp": "20050728134810",
+      "reply_count": 21,
+      "title": "８月２０日",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:23:23.615815+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13403&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13561&mode=res&no=0",
+      "number": 13561,
+      "stamp": "20050728134810",
+      "reply_count": 21,
+      "title": "はじめまして",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:23:30.043229+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13561&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13643&mode=res&no=0",
+      "number": 13643,
+      "stamp": "20060623071959",
+      "reply_count": 121,
+      "title": "Ｍｉ（エムアイ）スレッド",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:22:00.655064+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13643&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13648&mode=res&no=0",
+      "number": 13648,
+      "stamp": "20050728134810",
+      "reply_count": 7,
+      "title": "あいちゃんに勧めたい映画",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:27:00.345848+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13648&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13663&mode=res&no=0",
+      "number": 13663,
+      "stamp": "20050728134810",
+      "reply_count": 1,
+      "title": "今日運命の日",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:34:15.003689+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13663&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13669&mode=res&no=0",
+      "number": 13669,
+      "stamp": "20050728134810",
+      "reply_count": 8,
+      "title": "MIYAZAKI MUSIC CAFE",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:25:58.631831+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13669&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810",
+        "error": {
+          "code": "timeout",
+          "message": "client timeout at 5.0 seconds"
+        }
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13724&mode=res&no=0",
+      "number": 13724,
+      "stamp": "20050728134810",
+      "reply_count": 3,
+      "title": "はじめまして",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:31:00.190386+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13724&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13728&mode=res&no=0",
+      "number": 13728,
+      "stamp": "20050728134810",
+      "reply_count": 0,
+      "title": "踊っ！！！",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:35:29.378435+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13728&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13730&mode=res&no=0",
+      "number": 13730,
+      "stamp": "20050728134810",
+      "reply_count": 1,
+      "title": "FM-FUJI「POP UP SUNDAY」",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:34:21.395420+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13730&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=17044&mode=res&no=0",
+      "number": 17044,
+      "stamp": "20060113101152",
+      "reply_count": 28,
+      "title": "明けましておめでとうございます",
+      "listing": "_history/20060113101152-dbce0f734923.html",
+      "source": "https://web.archive.org/web/20060113101152id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:22:54.098171+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=17044&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060113101152"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=17104&mode=res&no=0",
+      "number": 17104,
+      "stamp": "20060113101152",
+      "reply_count": 3,
+      "title": "明日への扉ＰＶ",
+      "listing": "_history/20060113101152-dbce0f734923.html",
+      "source": "https://web.archive.org/web/20060113101152id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:31:06.568444+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=17104&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060113101152"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=17105&mode=res&no=0",
+      "number": 17105,
+      "stamp": "20060113101152",
+      "reply_count": 2,
+      "title": "200４年12月29日のライブ",
+      "listing": "_history/20060113101152-dbce0f734923.html",
+      "source": "https://web.archive.org/web/20060113101152id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:32:27.743310+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=17105&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060113101152"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=17112&mode=res&no=0",
+      "number": 17112,
+      "stamp": "20060113101152",
+      "reply_count": 8,
+      "title": "サルヂエ",
+      "listing": "_history/20060113101152-dbce0f734923.html",
+      "source": "https://web.archive.org/web/20060113101152id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:26:04.871483+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=17112&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060113101152"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=17115&mode=res&no=0",
+      "number": 17115,
+      "stamp": "20060113101152",
+      "reply_count": 2,
+      "title": "bayfm「ON8」",
+      "listing": "_history/20060113101152-dbce0f734923.html",
+      "source": "https://web.archive.org/web/20060113101152id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:32:34.169688+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=17115&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060113101152"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=17405&mode=res&no=0",
+      "number": 17405,
+      "stamp": "20060623071959",
+      "reply_count": 79,
+      "title": "全国ツアー２００６　決定！！",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:22:07.660403+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=17405&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=17920&mode=res&no=0",
+      "number": 17920,
+      "stamp": "20060526221645",
+      "reply_count": 75,
+      "title": "つばさ祭り～春の陣～開催",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:22:14.401690+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=17920&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18093&mode=res&no=0",
+      "number": 18093,
+      "stamp": "20060526221645",
+      "reply_count": 23,
+      "title": "川嶋あい「On The Street」復活",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:23:06.870266+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18093&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18198&mode=res&no=0",
+      "number": 18198,
+      "stamp": "20060526221645",
+      "reply_count": 6,
+      "title": "見えない翼　PV",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:27:59.820711+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18198&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18259&mode=res&no=0",
+      "number": 18259,
+      "stamp": "20060503225750",
+      "reply_count": 3,
+      "title": "5月5日（祝・金）にナガシマスパーランドで",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:31:13.000657+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18259&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18276&mode=res&no=0",
+      "number": 18276,
+      "stamp": "20060503225750",
+      "reply_count": 8,
+      "title": "J sports ESPN（衛星CS300ch、他)。『オリックスvs福岡ソフトバンク』",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:26:11.358419+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18276&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18307&mode=res&no=0",
+      "number": 18307,
+      "stamp": "20060503225750",
+      "reply_count": 2,
+      "title": "ＦＭ岡山",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:32:40.782019+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18307&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18308&mode=res&no=0",
+      "number": 18308,
+      "stamp": "20060503225750",
+      "reply_count": 2,
+      "title": "bayfm「NEC POWER COUNTDOWN JAPAN HOT 30」",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:32:47.082218+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18308&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18314&mode=res&no=0",
+      "number": 18314,
+      "stamp": "20060503225750",
+      "reply_count": 10,
+      "title": "ラジオ出演情報.４/27@新潟",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:25:27.311434+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18314&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18330&mode=res&no=0",
+      "number": 18330,
+      "stamp": "20060503225750",
+      "reply_count": 3,
+      "title": "「グータンヌーボ」出演",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:31:19.328792+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18330&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18350&mode=res&no=0",
+      "number": 18350,
+      "stamp": "20060503225750",
+      "reply_count": 7,
+      "title": "はじめまして",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:27:07.279060+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18350&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18366&mode=res&no=0",
+      "number": 18366,
+      "stamp": "20060503225750",
+      "reply_count": 3,
+      "title": "多分間違い無い！",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:31:26.843817+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18366&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18376&mode=res&no=0",
+      "number": 18376,
+      "stamp": "20060503225750",
+      "reply_count": 1,
+      "title": "ピチレモン６月号",
+      "listing": "_history/20060503225750-90d9b11a60e4.html",
+      "source": "https://web.archive.org/web/20060503225750id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:34:28.161221+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18376&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060503225750"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18377&mode=res&no=0",
+      "number": 18377,
+      "stamp": "20060526221645",
+      "reply_count": 5,
+      "title": "ツボ屋与兵衛",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:28:45.352011+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18377&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18478&mode=res&no=0",
+      "number": 18478,
+      "stamp": "20060526221645",
+      "reply_count": 1,
+      "title": "ふくしまＦＭ公開録音",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:34:34.476981+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18478&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18486&mode=res&no=0",
+      "number": 18486,
+      "stamp": "20060526221645",
+      "reply_count": 4,
+      "title": "\"ライブで聴きたい！”アンケート",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:29:43.364480+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18486&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18490&mode=res&no=0",
+      "number": 18490,
+      "stamp": "20060526221645",
+      "reply_count": 2,
+      "title": "去年の・・・",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:32:53.881504+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18490&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18496&mode=res&no=0",
+      "number": 18496,
+      "stamp": "20060526221645",
+      "reply_count": 11,
+      "title": "Century　３周年！",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:25:05.610338+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18496&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18539&mode=res&no=0",
+      "number": 18539,
+      "stamp": "20060526221645",
+      "reply_count": 2,
+      "title": "ミューコミ",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:33:00.311160+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18539&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18544&mode=res&no=0",
+      "number": 18544,
+      "stamp": "20060526221645",
+      "reply_count": 3,
+      "title": "ながさき紫陽花まつり",
+      "listing": "_history/20060526221645-a1c07394aee3.html",
+      "source": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:31:33.474898+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18544&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060526221645"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18660&mode=res&no=0",
+      "number": 18660,
+      "stamp": "20060623071959",
+      "reply_count": 4,
+      "title": "6/25(日)bayfm公開録音＠新浦安",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:29:49.959134+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18660&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18680&mode=res&no=0",
+      "number": 18680,
+      "stamp": "20060623071959",
+      "reply_count": 9,
+      "title": "HEY! HEY! HEY!出演決定",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:25:33.866074+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18680&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18685&mode=res&no=0",
+      "number": 18685,
+      "stamp": "20060623071959",
+      "reply_count": 1,
+      "title": "6/1 読売新聞夕刊",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:34:42.351000+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18685&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18688&mode=res&no=0",
+      "number": 18688,
+      "stamp": "20060623071959",
+      "reply_count": 1,
+      "title": "オリジナルグッズプレゼント",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:34:49.169966+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18688&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18704&mode=res&no=0",
+      "number": 18704,
+      "stamp": "20060623071959",
+      "reply_count": 5,
+      "title": "あいちゃんのCD情報が・・・",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:28:51.761945+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18704&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18716&mode=res&no=0",
+      "number": 18716,
+      "stamp": "20060623071959",
+      "reply_count": 5,
+      "title": "I　WiSH",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:28:58.301801+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18716&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18721&mode=res&no=0",
+      "number": 18721,
+      "stamp": "20060623071959",
+      "reply_count": 3,
+      "title": "MusiG",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:31:40.238460+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18721&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18736&mode=res&no=0",
+      "number": 18736,
+      "stamp": "20060623071959",
+      "reply_count": 1,
+      "title": "NACK5「高橋直純TroubleMaker」",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:34:55.511448+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18736&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=18774&mode=res&no=0",
+      "number": 18774,
+      "stamp": "20060623071959",
+      "reply_count": 1,
+      "title": "川嶋あいトークライブ＠福岡",
+      "listing": "_history/20060623071959-ce4fd89c1794.html",
+      "source": "https://web.archive.org/web/20060623071959id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:35:03.672818+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=18774&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20060623071959"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=19216&mode=res&no=0",
+      "number": 19216,
+      "stamp": "20080204202917",
+      "reply_count": 7,
+      "title": "テレビ出演情報",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:27:14.917037+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=19216&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=19362&mode=res&no=0",
+      "number": 19362,
+      "stamp": "20070109220808",
+      "reply_count": 36,
+      "title": "秋のライブ",
+      "listing": "_history/20070109220808-14e4a8aaef74.html",
+      "source": "https://web.archive.org/web/20070109220808id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:22:41.227326+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=19362&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20070109220808"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=19682&mode=res&no=0",
+      "number": 19682,
+      "stamp": "20061221030238",
+      "reply_count": 13,
+      "title": "ラジオパークin日比谷",
+      "listing": "_history/20061221030238-7570cf065bcf.html",
+      "source": "https://web.archive.org/web/20061221030238id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:24:59.185037+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=19682&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20061221030238"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=19904&mode=res&no=0",
+      "number": 19904,
+      "stamp": "20061215052400",
+      "reply_count": 0,
+      "title": "ホッとあい！？",
+      "listing": "_history/20061215052400-d82787ecae29.html",
+      "source": "https://web.archive.org/web/20061215052400id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:35:36.987858+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=19904&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20061215052400"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=19935&mode=res&no=0",
+      "number": 19935,
+      "stamp": "20061221030238",
+      "reply_count": 2,
+      "title": "ＮＨＫ名古屋(11/05)",
+      "listing": "_history/20061221030238-7570cf065bcf.html",
+      "source": "https://web.archive.org/web/20061221030238id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:33:06.721333+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=19935&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20061221030238"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=19940&mode=res&no=0",
+      "number": 19940,
+      "stamp": "20061221030238",
+      "reply_count": 1,
+      "title": "津市文化センター",
+      "listing": "_history/20061221030238-7570cf065bcf.html",
+      "source": "https://web.archive.org/web/20061221030238id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:35:10.273817+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=19940&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20061221030238"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=19959&mode=res&no=0",
+      "number": 19959,
+      "stamp": "20061231004223",
+      "reply_count": 0,
+      "title": "東海ラジオ月間ＢＢ",
+      "listing": "_history/20061231004223-48d44a59030b.html",
+      "source": "https://web.archive.org/web/20061231004223id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:35:44.386868+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=19959&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20061231004223"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=19974&mode=res&no=0",
+      "number": 19974,
+      "stamp": "20061231004223",
+      "reply_count": 6,
+      "title": "１億３０００万人が選ぶベストアーティスト２００６",
+      "listing": "_history/20061231004223-48d44a59030b.html",
+      "source": "https://web.archive.org/web/20061231004223id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:28:06.249592+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=19974&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20061231004223"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20090&mode=res&no=0",
+      "number": 20090,
+      "stamp": "20070124223909",
+      "reply_count": 4,
+      "title": "ポンキッキ",
+      "listing": "_history/20070124223909-9478a10dc787.html",
+      "source": "https://web.archive.org/web/20070124223909id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:29:56.525344+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20090&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20070124223909"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20604&mode=res&no=0",
+      "number": 20604,
+      "stamp": "20080204202917",
+      "reply_count": 4,
+      "title": "チョコボ",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:30:02.824503+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20604&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20606&mode=res&no=0",
+      "number": 20606,
+      "stamp": "20080204202917",
+      "reply_count": 5,
+      "title": "新横浜パフォーマンス",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:29:04.769384+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20606&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20638&mode=res&no=0",
+      "number": 20638,
+      "stamp": "20080204202917",
+      "reply_count": 4,
+      "title": "STOP AIDS! LOVE TO LIVE 2007",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:30:09.375235+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20638&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20642&mode=res&no=0",
+      "number": 20642,
+      "stamp": "20080204202917",
+      "reply_count": 7,
+      "title": "ごめん。～届かなかった手紙～",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:27:22.062294+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20642&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20643&mode=res&no=0",
+      "number": 20643,
+      "stamp": "20080204202917",
+      "reply_count": 1,
+      "title": "しょこたんと",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:35:16.536937+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20643&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20651&mode=res&no=0",
+      "number": 20651,
+      "stamp": "20080204202917",
+      "reply_count": 2,
+      "title": "NACK5「NACK5スタジアム大宮オープンスペシャル」",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:33:13.084129+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20651&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20654&mode=res&no=0",
+      "number": 20654,
+      "stamp": "20080204202917",
+      "reply_count": 0,
+      "title": "らじお",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:35:51.254503+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20654&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20702&mode=res&no=0",
+      "number": 20702,
+      "stamp": "20080204202917",
+      "reply_count": 0,
+      "title": "ミューコミ",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:36:05.526450+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20702&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20703&mode=res&no=0",
+      "number": 20703,
+      "stamp": "20080204202917",
+      "reply_count": 0,
+      "title": "オールナイトニッポン有楽町音楽室",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:36:13.562806+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20703&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20705&mode=res&no=0",
+      "number": 20705,
+      "stamp": "20080204202917",
+      "reply_count": 2,
+      "title": "naoさん結婚おめでとうございます。",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:33:20.776308+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20705&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20710&mode=res&no=0",
+      "number": 20710,
+      "stamp": "20080204202917",
+      "reply_count": 0,
+      "title": "GROOVE FROM K－WEST",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:36:23.590726+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20710&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20718&mode=res&no=0",
+      "number": 20718,
+      "stamp": "20080204202917",
+      "reply_count": 4,
+      "title": "クリスマスコンサート2007",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:30:20.163538+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20718&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=20723&mode=res&no=0",
+      "number": 20723,
+      "stamp": "20080204202917",
+      "reply_count": 0,
+      "title": "東京ドームシティ・ラクーア",
+      "listing": "_history/20080204202917-86cd99b2f96b.html",
+      "source": "https://web.archive.org/web/20080204202917id_/http://www.century.st:80/bbs/index.cgi?",
+      "checked": "2026-12-13T12:36:30.037102+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=20723&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20080204202917"
+      }
+    }
+  ],
+  "rechecks": [
+    {
+      "number": 259,
+      "title": "最後の言葉　・　川嶋あい",
+      "reply_count": 13,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=259&page=20&RES=1-13&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:37:16.693182+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=259&page=20&RES=1-13&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 573,
+      "title": "シングル「大切な約束」",
+      "reply_count": 3,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=573&page=20&RES=1-3&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:37:24.087656+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=573&page=20&RES=1-3&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=12167&mode=res&no=0",
+      "number": 12167,
+      "stamp": "20050331081307",
+      "reply_count": 6,
+      "title": "Yahooのトップニュースに掲載！",
+      "listing": "_history/20050331081307-2d2f320aaf77.html",
+      "source": "https://web.archive.org/web/20050331081307id_/http://www.century.st:80/bbs/index.cgi?page=55&ListAll=1&no=0",
+      "checked": "2026-12-13T12:37:08.401638+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=12167&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050331081307"
+      }
+    },
+    {
+      "address": "http://www.century.st:80/bbs/index.cgi?namber=13669&mode=res&no=0",
+      "number": 13669,
+      "stamp": "20050728134810",
+      "reply_count": 8,
+      "title": "MIYAZAKI MUSIC CAFE",
+      "listing": "_history/20050728134810-6c245c92be84.html",
+      "source": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/",
+      "checked": "2026-12-13T12:37:00.000677+00:00",
+      "result": {
+        "url": "http://www.century.st:80/bbs/index.cgi?namber=13669&mode=res&no=0",
+        "archived_snapshots": {},
+        "timestamp": "20050728134810"
+      }
+    }
+  ]
+}

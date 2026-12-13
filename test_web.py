@@ -7,7 +7,7 @@ from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 import httpx
 from lxml import html
@@ -269,6 +269,115 @@ class Website(unittest.TestCase):
             self.assertNotIn("body", entry)
             self.assertNotIn("\ufffd", entry["title"])
 
+    def test_title_and_reference_evidence(self):
+        evidence = json.loads((self.root / "forum-evidence.json").read_text())
+        stats = json.loads((self.root / "recovery.json").read_text())
+        rows = evidence["topics"]
+        self.assertEqual(stats["compact_appearances"], len(rows))
+        self.assertEqual(stats["compact_topics"], len({(r["board"], r["number"]) for r in rows}))
+        self.assertEqual(stats["compact_topics"], 163)
+        self.assertEqual(
+            stats["directory_only"], stats["directory_visible"] + stats["compact_suspected_ads"]
+        )
+        self.assertEqual(stats["directory_visible"], 412)
+        self.assertEqual({r["reply_count"] for r in rows if r["number"] == 3165}, {3, 4})
+        self.assertEqual(
+            {r["title"] for r in rows if r["number"] == 13643},
+            {"Miスレッド", "Ｍｉ（エムアイ）スレッド"},
+        )
+        for r in rows:
+            raw = (self.public / r["source"]).read_bytes()
+            self.assertEqual(raw.count(f'id="listing-{r["number"]}"'.encode()), 1)
+        self.assertEqual(
+            stats["references_by_kind"], dict(deleted=20, mention=4, moved=1, mobile=13)
+        )
+        self.assertEqual(stats["posts_with_revisions"], 5)
+        self.assertEqual(len(evidence["revisions"]), 5)
+        for key, versions in evidence["revisions"].items():
+            n = key.split("/")[1]
+            for row in versions:
+                self.assertTrue(row["body"])
+                self.assertEqual(
+                    (self.public / row["source"]).read_bytes().count(f'id="post-{n}"'.encode()), 1
+                )
+        refs = evidence["references"]
+        self.assertEqual(len(refs), stats["references_only"])
+        self.assertEqual(len(refs), len({r["number"] for r in refs}))
+        self.assertEqual(refs[0]["number"], 4680)
+        self.assertIn("3月21日の無料ライブ情報", refs[0]["excerpt"])
+        self.assertNotIn("[ID:", refs[0]["excerpt"])
+        for r in refs:
+            self.assertEqual(
+                (self.public / r["source"]).read_bytes().count(f'id="{r["anchor"]}"'.encode()), 1
+            )
+
+    def test_compact_queries(self):
+        batch = json.loads((ROOT / "supplement/compact-availability.json").read_text())
+        early = json.loads((ROOT / "supplement/early-availability.json").read_text())
+        rows = json.loads((self.root / "forum-evidence.json").read_text())["topics"]
+        self.assertEqual(len({e["number"] for e in batch["topics"]}), 126)
+        for e in batch["topics"]:
+            record = next(
+                t for t in rows if t["source"] == e["listing"] and t["number"] == e["number"]
+            )
+            self.assertEqual(e["address"], urljoin(e["source"].split("id_/", 1)[1], record["href"]))
+            for field in ("title", "stamp", "reply_count"):
+                self.assertEqual(e[field], record[field])
+        # The API can return an HTTP 200 and an empty dictionary on timeout.
+        # Keep the first answer as well as each dated follow-up.
+        repeats = {e["address"]: e for e in batch["rechecks"]}
+        for entry in batch["topics"] + early["topics"]:
+            if "error" in entry["result"]:
+                retry = repeats.pop(entry["address"])
+                self.assertEqual(retry["stamp"], entry["stamp"])
+                self.assertGreater(retry["checked"], entry["checked"])
+                entry = retry
+            self.assertEqual(
+                entry["result"],
+                dict(url=entry["address"], timestamp=entry["stamp"], archived_snapshots={}),
+            )
+        self.assertFalse(repeats)
+
+    def test_reference_navigation(self):
+        with serve(self.root) as base, sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+            page = browser.new_page(viewport={"width": 390, "height": 830}, locale="ja-JP")
+            page.set_default_timeout(5000)
+            errors = []
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
+            page.goto(base + "forum.html#scope=versions&q=%2311689")
+            self.assertIn("4月8日", page.locator("article > .body").inner_text())
+            self.assertIn("来週", page.locator("article details .body").inner_text())
+            page.locator("article details a").click()
+            page.locator("#post-11689").wait_for(state="attached")
+            page.goto(base + "forum.html#scope=compact")
+            self.assertIn("131", page.locator("#report").inner_text())
+            page.locator("#q").fill("Miスレッド")
+            self.assertIn("Ｍｉ（エムアイ）スレッド", page.locator("h2").inner_text())
+            self.assertTrue(page.locator("details a").first.is_visible())
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
+            page.locator("details a").first.click()
+            page.locator("#listing-13643").wait_for(state="attached")
+            page.locator("#listing-13643 + a").click()
+            self.assertIn("Ｍｉ（エムアイ）スレッド", page.locator("h2").inner_text())
+            page.goto(base + "forum.html#board=ai&q=%234680")
+            page.get_by_text("查看 #4680 的编号线索").click()
+            page.locator('a[href$="#post-4685"]').wait_for()
+            self.assertIn("3月21日の無料ライブ情報", page.locator("article .body").inner_text())
+            page.locator('a[href$="#post-4685"]').click()
+            page.locator("#post-4685").wait_for(state="attached")
+            page.goto(base + "forum.html#scope=refs&q=%237315")
+            page.locator('a[href$="#ref-7315"]').click()
+            page.locator("#ref-7315").wait_for(state="attached")
+            page.locator("a:has(#ref-7315)").click()
+            self.assertIn("7315", page.locator("article").inner_text())
+            page.goto(base + "forum.html#scope=refs&q=%239639")
+            self.assertIn("原站删除公告", page.locator("article").inner_text())
+            self.assertEqual(page.locator("article .body").count(), 0)
+            self.assertEqual(errors, [])
+            browser.close()
+
     def test_public_rankings(self):
         captures = json.loads((ROOT / "supplement/round2.json").read_text())
         ranks = [m for m in captures if m["original_url"].endswith("?mode=ran&no=0")]
@@ -356,7 +465,7 @@ class Website(unittest.TestCase):
                 page.locator("#report").inner_text(),
             )
             page.locator("#scope").select_option("listing")
-            self.assertIn(str(report["directory_only"]), page.locator("#report").inner_text())
+            self.assertIn(str(report["directory_visible"]), page.locator("#report").inner_text())
             self.assertTrue(page.locator("#year").is_hidden())
             page.locator('[data-board="qa"]').click()
             page.locator("#q").fill("#1")

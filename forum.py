@@ -8,6 +8,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from build_site import body_for
 from collect import charset
+from forum_evidence import index_evidence
 from forum_listings import build_listings
 from web_server import request_key
 
@@ -120,6 +121,7 @@ def suspected_ad(post):
 
 def collect_posts(past, old):
     chosen = {}
+    versions = {}
     previous = set()
     first_seen = {}
     counts = Counter()
@@ -149,6 +151,12 @@ def collect_posts(past, old):
                 meta["file"],
                 meta["capture_utc"],
             ]
+            # Mobile snippets omit the year and can be truncated. Compare
+            # desktop versions only, retaining a dated source for each text.
+            if len(date) == 19:
+                group = versions.setdefault(ident, {})
+                if body not in group or meta["capture_utc"] < group[body][8]:
+                    group[body] = post
             if ident not in chosen or rank > chosen[ident][0]:
                 chosen[ident] = rank, post
     data = []
@@ -164,7 +172,16 @@ def collect_posts(past, old):
             ]
         )
     data.sort(key=lambda p: (len(p[3]) == 19, p[3], p[0], p[1]), reverse=True)
-    return data
+    revisions = {}
+    for ident, group in versions.items():
+        if len(group) < 2:
+            continue
+        current = chosen[ident][1]
+        prior = [
+            dict(stamp=p[8], source=p[7], body=p[6]) for p in group.values() if p[6] != current[6]
+        ]
+        revisions[current[0] + "/" + str(current[1])] = sorted(prior, key=lambda r: r["stamp"])
+    return data, revisions
 
 
 def wire_early_board(public, past, posts, listings):
@@ -251,8 +268,10 @@ def publish(root, site, past, old, new, copies, stats):
     from build_site import write
 
     public = site / "public"
-    posts = collect_posts(past, old)
+    posts, revisions = collect_posts(past, old)
+    stats["posts_with_revisions"] = len(revisions)
     listings = build_listings(past, posts, public)
+    hints = index_evidence(past, posts, listings, site, stats, revisions)
     wire_early_board(public, past, posts, listings)
     stats["directory_only"] = len(listings)
     stats["directory_topics"] = sum(r["thread"] == r["number"] for r in listings)
@@ -274,6 +293,8 @@ def publish(root, site, past, old, new, copies, stats):
     by_file = defaultdict(list)
     for p in posts:
         by_file[p[7]].append(p)
+        for row in revisions.get(p[0] + "/" + str(p[1]), []):
+            by_file[row["source"]].append(p)
     for filename, items in by_file.items():
         page = public / filename
         raw = page.read_bytes()
@@ -347,6 +368,8 @@ def publish(root, site, past, old, new, copies, stats):
 
     write(public / "_assets/posts.js", js("centuryPosts", posts))
     write(public / "_assets/listings.js", js("centuryListings", listings))
+    write(public / "_assets/references.js", js("centuryReferences", hints))
+    write(public / "_assets/revisions.js", js("centuryRevisions", revisions))
     asset = public / "_assets/catalogue.js"
     catalogue = json.loads(asset.read_text().split("=", 1)[1].strip().removesuffix(";"))
     # Keep the replay GIFs at their old URLs and link separately to the copies
