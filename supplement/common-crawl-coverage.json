@@ -1,0 +1,1900 @@
+{
+  "collections": {
+    "CC-MAIN-2026-47": {
+      "name": "November 2026 Index",
+      "from": "2026-11-06T12:17:38",
+      "to": "2026-11-19T07:53:09",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-47/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 193589516,
+          "length": 334870
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2026-43": {
+      "name": "October 2026 Index",
+      "from": "2026-10-05T10:56:23",
+      "to": "2026-10-18T05:34:47",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-43/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 529250386,
+          "length": 276646
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2026-39": {
+      "name": "September 2026 Index",
+      "from": "2026-09-04T13:16:03",
+      "to": "2026-09-17T05:59:21",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-39/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 484999787,
+          "length": 279419
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2026-34": {
+      "name": "August 2026 Index",
+      "from": "2026-08-07T10:18:45",
+      "to": "2026-08-20T01:52:41",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-34/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 161089757,
+          "length": 385223
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2026-30": {
+      "name": "July 2026 Index",
+      "from": "2026-07-10T07:05:34",
+      "to": "2026-07-23T01:13:28",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-30/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 774667597,
+          "length": 283870
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2026-25": {
+      "name": "June 2026 Index",
+      "from": "2026-06-05T21:48:11",
+      "to": "2026-06-18T19:32:05",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-25/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 449848450,
+          "length": 209457
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2026-21": {
+      "name": "May 2026 Index",
+      "from": "2026-05-08T07:40:46",
+      "to": "2026-05-21T22:06:58",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-21/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 578891389,
+          "length": 203846
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2026-17": {
+      "name": "April 2026 Index",
+      "from": "2026-04-10T08:11:53",
+      "to": "2026-04-23T05:04:17",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-17/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 190701221,
+          "length": 206832
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2026-12": {
+      "name": "March 2026 Index",
+      "from": "2026-03-05T07:07:56",
+      "to": "2026-03-17T17:32:36",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-12/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 27039864,
+          "length": 207390
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2026-08": {
+      "name": "February 2026 Index",
+      "from": "2026-02-06T18:14:58",
+      "to": "2026-02-19T11:27:33",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-08/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 354027810,
+          "length": 206086
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2026-04": {
+      "name": "January 2026 Index",
+      "from": "2026-01-12T16:12:39",
+      "to": "2026-01-25T14:05:40",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2026-04/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 309773355,
+          "length": 300401
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2025-51": {
+      "name": "December 2025 Index",
+      "from": "2025-12-04T19:18:28",
+      "to": "2025-12-17T14:22:46",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-51/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 620942185,
+          "length": 544913
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2025-47": {
+      "name": "November 2025 Index",
+      "from": "2025-11-06T20:07:18",
+      "to": "2025-11-19T12:34:13",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-47/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 344162503,
+          "length": 208726
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2025-43": {
+      "name": "October 2025 Index",
+      "from": "2025-10-05T11:42:39",
+      "to": "2025-10-19T01:06:58",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-43/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 372926927,
+          "length": 217332
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2025-38": {
+      "name": "September 2025 Index",
+      "from": "2025-09-05T11:21:01",
+      "to": "2025-09-18T11:00:14",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-38/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 21942273,
+          "length": 186173
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2025-33": {
+      "name": "August 2025 Index",
+      "from": "2025-08-02T22:09:07",
+      "to": "2025-08-15T23:42:38",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-33/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 59910928,
+          "length": 230359
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2025-30": {
+      "name": "July 2025 Index",
+      "from": "2025-07-07T18:36:38",
+      "to": "2025-07-20T20:56:29",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-30/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 745706833,
+          "length": 232491
+        }
+      ],
+      "selected": 3,
+      "verified": 3
+    },
+    "CC-MAIN-2025-26": {
+      "name": "June 2025 Index",
+      "from": "2025-06-12T11:28:40",
+      "to": "2025-06-25T09:54:11",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-26/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 463679202,
+          "length": 216168
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2025-21": {
+      "name": "May 2025 Index",
+      "from": "2025-05-12T01:17:22",
+      "to": "2025-05-25T06:44:06",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-21/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 693815505,
+          "length": 194573
+        }
+      ],
+      "selected": 9,
+      "verified": 9
+    },
+    "CC-MAIN-2025-18": {
+      "name": "April 2025 Index",
+      "from": "2025-04-17T13:50:10",
+      "to": "2025-05-01T01:05:29",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-18/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 695142436,
+          "length": 214166
+        }
+      ],
+      "selected": 75,
+      "verified": 75
+    },
+    "CC-MAIN-2025-13": {
+      "name": "March 2025 Index",
+      "from": "2025-03-15T03:16:26",
+      "to": "2025-03-28T17:32:37",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-13/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 734913568,
+          "length": 248687
+        }
+      ],
+      "selected": 30,
+      "verified": 30
+    },
+    "CC-MAIN-2025-08": {
+      "name": "February 2025 Index",
+      "from": "2025-02-06T11:42:25",
+      "to": "2025-02-19T23:14:40",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-08/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 295776906,
+          "length": 220924
+        }
+      ],
+      "selected": 3,
+      "verified": 3
+    },
+    "CC-MAIN-2025-05": {
+      "name": "January 2025 Index",
+      "from": "2025-01-12T19:43:58",
+      "to": "2025-01-26T16:54:02",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2025-05/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 218926632,
+          "length": 204140
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2024-51": {
+      "name": "December 2024 Index",
+      "from": "2024-12-01T16:20:23",
+      "to": "2024-12-15T00:22:57",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-51/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 205035623,
+          "length": 196907
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2024-46": {
+      "name": "November 2024 Index",
+      "from": "2024-11-01T18:42:24",
+      "to": "2024-11-15T05:19:00",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-46/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 45645511,
+          "length": 213992
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2024-42": {
+      "name": "October 2024 Index",
+      "from": "2024-10-03T09:40:20",
+      "to": "2024-10-16T09:12:31",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-42/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 154660799,
+          "length": 218569
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2024-38": {
+      "name": "September 2024 Index",
+      "from": "2024-09-07T09:58:56",
+      "to": "2024-09-21T04:50:54",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-38/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 367368675,
+          "length": 202054
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2024-33": {
+      "name": "August 2024 Index",
+      "from": "2024-08-02T23:45:08",
+      "to": "2024-08-16T06:08:12",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-33/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 608256173,
+          "length": 236812
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2024-30": {
+      "name": "July 2024 Index",
+      "from": "2024-07-12T09:42:14",
+      "to": "2024-07-25T20:55:45",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-30/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 2420158,
+          "length": 236401
+        }
+      ],
+      "selected": 38,
+      "verified": 38
+    },
+    "CC-MAIN-2024-26": {
+      "name": "June 2024 Index",
+      "from": "2024-06-12T14:04:24",
+      "to": "2024-06-25T23:28:02",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-26/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00284.gz",
+          "offset": 2237625,
+          "length": 201668
+        }
+      ],
+      "selected": 16,
+      "verified": 16
+    },
+    "CC-MAIN-2024-22": {
+      "name": "May 2024 Index",
+      "from": "2024-05-17T23:31:22",
+      "to": "2024-05-31T00:06:14",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-22/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00284.gz",
+          "offset": 347074391,
+          "length": 199311
+        }
+      ],
+      "selected": 8,
+      "verified": 8
+    },
+    "CC-MAIN-2024-18": {
+      "name": "April 2024 Index",
+      "from": "2024-04-12T10:13:54",
+      "to": "2024-04-25T16:02:16",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-18/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 216760721,
+          "length": 236868
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2024-10": {
+      "name": "February/March 2024 Index",
+      "from": "2024-02-20T21:10:55",
+      "to": "2024-03-05T15:40:45",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2024-10/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00284.gz",
+          "offset": 217945888,
+          "length": 290691
+        }
+      ],
+      "selected": 5,
+      "verified": 5
+    },
+    "CC-MAIN-2023-50": {
+      "name": "November/December 2023 Index",
+      "from": "2023-11-28T08:34:43",
+      "to": "2023-12-12T00:04:08",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2023-50/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00284.gz",
+          "offset": 29302607,
+          "length": 215299
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2023-40": {
+      "name": "September/October 2023 Index",
+      "from": "2023-09-21T07:37:11",
+      "to": "2023-10-05T04:20:06",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2023-40/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00290.gz",
+          "offset": 219372574,
+          "length": 238299
+        }
+      ],
+      "selected": 3,
+      "verified": 3
+    },
+    "CC-MAIN-2023-23": {
+      "name": "May/June 2023 Index",
+      "from": "2023-05-27T22:35:15",
+      "to": "2023-06-11T02:30:20",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2023-23/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00290.gz",
+          "offset": 281580548,
+          "length": 181459
+        }
+      ],
+      "selected": 29,
+      "verified": 29
+    },
+    "CC-MAIN-2023-14": {
+      "name": "March/April 2023 Index",
+      "from": "2023-03-20T08:35:13",
+      "to": "2023-04-02T13:50:54",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2023-14/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00290.gz",
+          "offset": 195735028,
+          "length": 190509
+        }
+      ],
+      "selected": 20,
+      "verified": 20
+    },
+    "CC-MAIN-2023-06": {
+      "name": "January/February 2023 Index",
+      "from": "2023-01-26T21:08:44",
+      "to": "2023-02-09T14:25:10",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2023-06/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00289.gz",
+          "offset": 1071759422,
+          "length": 208043
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2022-49": {
+      "name": "November/December 2022 Index",
+      "from": "2022-11-26T08:07:25",
+      "to": "2022-12-10T10:42:42",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2022-49/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00290.gz",
+          "offset": 1025950219,
+          "length": 215272
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2022-40": {
+      "name": "September/October 2022 Index",
+      "from": "2022-09-24T15:15:38",
+      "to": "2022-10-08T00:04:52",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2022-40/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00290.gz",
+          "offset": 363381129,
+          "length": 212239
+        }
+      ],
+      "selected": 19,
+      "verified": 19
+    },
+    "CC-MAIN-2022-33": {
+      "name": "August 2022 Index",
+      "from": "2022-08-07T15:09:25",
+      "to": "2022-08-20T07:31:08",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2022-33/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 173215724,
+          "length": 228925
+        }
+      ],
+      "selected": 4,
+      "verified": 4
+    },
+    "CC-MAIN-2022-27": {
+      "name": "June/July 2022 Index",
+      "from": "2022-06-24T21:39:08",
+      "to": "2022-07-07T18:43:29",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2022-27/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 321332773,
+          "length": 208261
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2022-21": {
+      "name": "May 2022 Index",
+      "from": "2022-05-16T04:13:37",
+      "to": "2022-05-29T13:38:54",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2022-21/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 628084138,
+          "length": 228454
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2022-05": {
+      "name": "January 2022 Index",
+      "from": "2022-01-16T09:31:37",
+      "to": "2022-01-29T15:24:05",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2022-05/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 455440139,
+          "length": 341716
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2021-49": {
+      "name": "November/December 2021 Index",
+      "from": "2021-11-26T22:40:56",
+      "to": "2021-12-09T15:25:03",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-49/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 23677125,
+          "length": 205826
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2021-43": {
+      "name": "October 2021 Index",
+      "from": "2021-10-15T19:24:39",
+      "to": "2021-10-28T22:36:01",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-43/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00280.gz",
+          "offset": 552375062,
+          "length": 203739
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2021-39": {
+      "name": "September 2021 Index",
+      "from": "2021-09-16T09:49:19",
+      "to": "2021-09-29T03:47:57",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-39/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 978170905,
+          "length": 200626
+        }
+      ],
+      "selected": 9,
+      "verified": 9
+    },
+    "CC-MAIN-2021-31": {
+      "name": "July/August 2021 Index",
+      "from": "2021-07-23T14:39:21",
+      "to": "2021-08-06T05:01:21",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-31/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 194167177,
+          "length": 343985
+        }
+      ],
+      "selected": 3,
+      "verified": 3
+    },
+    "CC-MAIN-2021-25": {
+      "name": "June 2021 Index",
+      "from": "2021-06-12T10:39:20",
+      "to": "2021-06-25T14:59:05",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-25/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 50520233,
+          "length": 216836
+        }
+      ],
+      "selected": 3,
+      "verified": 3
+    },
+    "CC-MAIN-2021-21": {
+      "name": "May 2021 Index",
+      "from": "2021-05-05T20:39:09",
+      "to": "2021-05-19T04:26:35",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-21/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00280.gz",
+          "offset": 695419264,
+          "length": 204763
+        }
+      ],
+      "selected": 11,
+      "verified": 11
+    },
+    "CC-MAIN-2021-17": {
+      "name": "April 2021 Index",
+      "from": "2021-04-10T10:58:31",
+      "to": "2021-04-23T19:17:13",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-17/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 625449865,
+          "length": 205308
+        }
+      ],
+      "selected": 5,
+      "verified": 5
+    },
+    "CC-MAIN-2021-10": {
+      "name": "February/March 2021 Index",
+      "from": "2021-02-24T16:57:08",
+      "to": "2021-03-09T12:22:30",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-10/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 59188616,
+          "length": 228182
+        }
+      ],
+      "selected": 4,
+      "verified": 4
+    },
+    "CC-MAIN-2021-04": {
+      "name": "January 2021 Index",
+      "from": "2021-01-15T13:41:01",
+      "to": "2021-01-28T16:41:24",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2021-04/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 50926043,
+          "length": 220390
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2020-50": {
+      "name": "November/December 2020 Index",
+      "from": "2020-11-23T15:38:26",
+      "to": "2020-12-06T03:20:41",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-50/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 286430862,
+          "length": 210402
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2020-45": {
+      "name": "October 2020 Index",
+      "from": "2020-10-19T14:59:01",
+      "to": "2020-11-01T03:12:51",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-45/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00280.gz",
+          "offset": 581620965,
+          "length": 204819
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2020-40": {
+      "name": "September 2020 Index",
+      "from": "2020-09-18T06:16:27",
+      "to": "2020-10-02T00:04:29",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-40/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00279.gz",
+          "offset": 763119443,
+          "length": 242456
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2020-34": {
+      "name": "August 2020 Index",
+      "from": "2020-08-03T08:31:23",
+      "to": "2020-08-15T21:47:56",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-34/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 468211187,
+          "length": 224008
+        }
+      ],
+      "selected": 3,
+      "verified": 3
+    },
+    "CC-MAIN-2020-29": {
+      "name": "July 2020 Index",
+      "from": "2020-07-02T04:57:58",
+      "to": "2020-07-16T18:32:47",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-29/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 624321920,
+          "length": 217405
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2020-24": {
+      "name": "May/June 2020 Index",
+      "from": "2020-05-24T21:03:25",
+      "to": "2020-06-07T10:59:29",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-24/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 565758653,
+          "length": 233647
+        }
+      ],
+      "selected": 3,
+      "verified": 3
+    },
+    "CC-MAIN-2020-16": {
+      "name": "March/April 2020 Index",
+      "from": "2020-03-28T07:40:47",
+      "to": "2020-04-10T20:36:09",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-16/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 997259489,
+          "length": 218232
+        }
+      ],
+      "selected": 18,
+      "verified": 18
+    },
+    "CC-MAIN-2020-10": {
+      "name": "February 2020 Index",
+      "from": "2020-02-16T18:21:39",
+      "to": "2020-02-29T14:44:48",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-10/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00284.gz",
+          "offset": 523817848,
+          "length": 219205
+        }
+      ],
+      "selected": 12,
+      "verified": 12
+    },
+    "CC-MAIN-2020-05": {
+      "name": "January 2020 Index",
+      "from": "2020-01-17T12:33:39",
+      "to": "2020-01-29T22:33:33",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2020-05/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 335362849,
+          "length": 167724
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2019-51": {
+      "name": "December 2019 Index",
+      "from": "2019-12-05T14:16:05",
+      "to": "2019-12-16T14:52:04",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-51/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 246859977,
+          "length": 193705
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2019-47": {
+      "name": "November 2019 Index",
+      "from": "2019-11-11T19:17:04",
+      "to": "2019-11-23T03:49:13",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-47/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00284.gz",
+          "offset": 56587232,
+          "length": 177800
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2019-43": {
+      "name": "October 2019 Index",
+      "from": "2019-10-13T19:55:41",
+      "to": "2019-10-24T06:36:31",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-43/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 292849744,
+          "length": 196161
+        }
+      ],
+      "selected": 3,
+      "verified": 3
+    },
+    "CC-MAIN-2019-39": {
+      "name": "September 2019 Index",
+      "from": "2019-09-15T05:24:33",
+      "to": "2019-09-24T10:52:00",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-39/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 159391558,
+          "length": 195154
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2019-35": {
+      "name": "August 2019 Index",
+      "from": "2019-08-17T10:26:24",
+      "to": "2019-08-26T11:13:56",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-35/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 184333202,
+          "length": 191206
+        },
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 184524408,
+          "length": 232540
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2019-30": {
+      "name": "July 2019 Index",
+      "from": "2019-07-15T17:52:05",
+      "to": "2019-07-24T10:43:21",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-30/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 281947061,
+          "length": 217215
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2019-26": {
+      "name": "June 2019 Index",
+      "from": "2019-06-15T20:27:24",
+      "to": "2019-06-27T14:18:18",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-26/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 365611152,
+          "length": 202909
+        }
+      ],
+      "selected": 7,
+      "verified": 7
+    },
+    "CC-MAIN-2019-22": {
+      "name": "May 2019 Index",
+      "from": "2019-05-19T06:15:20",
+      "to": "2019-05-27T15:18:25",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-22/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 562707491,
+          "length": 183740
+        }
+      ],
+      "selected": 78,
+      "verified": 78
+    },
+    "CC-MAIN-2019-18": {
+      "name": "April 2019 Index",
+      "from": "2019-04-18T10:12:43",
+      "to": "2019-04-26T17:54:23",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-18/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 243690326,
+          "length": 201838
+        }
+      ],
+      "selected": 94,
+      "verified": 94
+    },
+    "CC-MAIN-2019-13": {
+      "name": "March 2019 Index",
+      "from": "2019-03-18T13:22:20",
+      "to": "2019-03-27T04:27:50",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-13/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 602609494,
+          "length": 184982
+        }
+      ],
+      "selected": 46,
+      "verified": 46
+    },
+    "CC-MAIN-2019-09": {
+      "name": "February 2019 Index",
+      "from": "2019-02-15T18:33:19",
+      "to": "2019-02-24T07:01:13",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-09/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 396009939,
+          "length": 209735
+        }
+      ],
+      "selected": 40,
+      "verified": 40
+    },
+    "CC-MAIN-2019-04": {
+      "name": "January 2019 Index",
+      "from": "2019-01-15T22:54:38",
+      "to": "2019-01-24T14:36:22",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2019-04/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 667413836,
+          "length": 211132
+        },
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 667624968,
+          "length": 223179
+        }
+      ],
+      "selected": 46,
+      "verified": 46
+    },
+    "CC-MAIN-2018-51": {
+      "name": "December 2018 Index",
+      "from": "2018-12-09T18:55:47",
+      "to": "2018-12-19T17:31:24",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-51/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 749915578,
+          "length": 205471
+        }
+      ],
+      "selected": 49,
+      "verified": 49
+    },
+    "CC-MAIN-2018-47": {
+      "name": "November 2018 Index",
+      "from": "2018-11-12T17:28:45",
+      "to": "2018-11-22T12:35:20",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-47/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00280.gz",
+          "offset": 659734546,
+          "length": 214153
+        }
+      ],
+      "selected": 78,
+      "verified": 78
+    },
+    "CC-MAIN-2018-43": {
+      "name": "October 2018 Index",
+      "from": "2018-10-15T08:02:48",
+      "to": "2018-10-24T06:42:01",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-43/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00281.gz",
+          "offset": 537039193,
+          "length": 209901
+        }
+      ],
+      "selected": 127,
+      "verified": 127
+    },
+    "CC-MAIN-2018-39": {
+      "name": "September 2018 Index",
+      "from": "2018-09-18T13:06:31",
+      "to": "2018-09-26T16:13:48",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-39/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 259123576,
+          "length": 212513
+        },
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 259336089,
+          "length": 218181
+        }
+      ],
+      "selected": 65,
+      "verified": 65
+    },
+    "CC-MAIN-2018-34": {
+      "name": "August 2018 Index",
+      "from": "2018-08-14T06:22:51",
+      "to": "2018-08-22T08:54:54",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-34/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 29150202,
+          "length": 207668
+        }
+      ],
+      "selected": 17,
+      "verified": 17
+    },
+    "CC-MAIN-2018-30": {
+      "name": "July 2018 Index",
+      "from": "2018-07-15T18:38:00",
+      "to": "2018-07-23T18:49:55",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-30/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00284.gz",
+          "offset": 13875152,
+          "length": 204089
+        }
+      ],
+      "selected": 77,
+      "verified": 77
+    },
+    "CC-MAIN-2018-26": {
+      "name": "June 2018 Index",
+      "from": "2018-06-17T21:32:37",
+      "to": "2018-06-25T20:55:10",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-26/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 775894484,
+          "length": 201627
+        }
+      ],
+      "selected": 32,
+      "verified": 32
+    },
+    "CC-MAIN-2018-22": {
+      "name": "May 2018 Index",
+      "from": "2018-05-20T09:28:30",
+      "to": "2018-05-28T11:16:37",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-22/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00282.gz",
+          "offset": 599191790,
+          "length": 213628
+        }
+      ],
+      "selected": 121,
+      "verified": 121
+    },
+    "CC-MAIN-2018-17": {
+      "name": "April 2018 Index",
+      "from": "2018-04-19T09:15:46",
+      "to": "2018-04-27T09:59:37",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-17/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 88630041,
+          "length": 209838
+        }
+      ],
+      "selected": 21,
+      "verified": 21
+    },
+    "CC-MAIN-2018-13": {
+      "name": "March 2018 Index",
+      "from": "2018-03-17T03:56:30",
+      "to": "2018-03-25T06:46:27",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-13/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 760180417,
+          "length": 197018
+        }
+      ],
+      "selected": 169,
+      "verified": 169
+    },
+    "CC-MAIN-2018-09": {
+      "name": "February 2018 Index",
+      "from": "2018-02-17T18:59:05",
+      "to": "2018-02-26T04:53:58",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-09/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 295332918,
+          "length": 198482
+        }
+      ],
+      "selected": 99,
+      "verified": 99
+    },
+    "CC-MAIN-2018-05": {
+      "name": "January 2018 Index",
+      "from": "2018-01-16T07:04:44",
+      "to": "2018-01-24T12:59:39",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2018-05/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00283.gz",
+          "offset": 654933573,
+          "length": 198670
+        }
+      ],
+      "selected": 51,
+      "verified": 51
+    },
+    "CC-MAIN-2017-51": {
+      "name": "December 2017 Index",
+      "from": "2017-12-10T23:55:16",
+      "to": "2017-12-19T00:16:55",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-51/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 341188615,
+          "length": 224891
+        }
+      ],
+      "selected": 101,
+      "verified": 101
+    },
+    "CC-MAIN-2017-47": {
+      "name": "November 2017 Index",
+      "from": "2017-11-17T17:03:36",
+      "to": "2017-11-25T12:54:37",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-47/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00284.gz",
+          "offset": 362169522,
+          "length": 205052
+        }
+      ],
+      "selected": 30,
+      "verified": 30
+    },
+    "CC-MAIN-2017-43": {
+      "name": "October 2017 Index",
+      "from": "2017-10-16T21:42:09",
+      "to": "2017-10-24T12:57:36",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-43/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00286.gz",
+          "offset": 87137062,
+          "length": 216250
+        }
+      ],
+      "selected": 116,
+      "verified": 116
+    },
+    "CC-MAIN-2017-39": {
+      "name": "September 2017 Index",
+      "from": "2017-09-19T11:22:42",
+      "to": "2017-09-26T23:28:17",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-39/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 391903239,
+          "length": 217488
+        }
+      ],
+      "selected": 11,
+      "verified": 11
+    },
+    "CC-MAIN-2017-34": {
+      "name": "August 2017 Index",
+      "from": "2017-08-16T12:50:13",
+      "to": "2017-08-24T12:15:32",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-34/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00287.gz",
+          "offset": 691359069,
+          "length": 198896
+        }
+      ],
+      "selected": 118,
+      "verified": 118
+    },
+    "CC-MAIN-2017-30": {
+      "name": "July 2017 Index",
+      "from": "2017-07-20T12:19:02",
+      "to": "2017-07-29T13:29:38",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-30/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00286.gz",
+          "offset": 484402801,
+          "length": 206642
+        }
+      ],
+      "selected": 38,
+      "verified": 38
+    },
+    "CC-MAIN-2017-26": {
+      "name": "June 2017 Index",
+      "from": "2017-06-22T11:47:18",
+      "to": "2017-06-29T17:41:25",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-26/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00286.gz",
+          "offset": 190522898,
+          "length": 195307
+        }
+      ],
+      "selected": 130,
+      "verified": 130
+    },
+    "CC-MAIN-2017-22": {
+      "name": "May 2017 Index",
+      "from": "2017-05-22T15:17:15",
+      "to": "2017-05-30T14:44:50",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-22/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 618759681,
+          "length": 211871
+        }
+      ],
+      "selected": 132,
+      "verified": 132
+    },
+    "CC-MAIN-2017-17": {
+      "name": "April 2017 Index",
+      "from": "2017-04-23T05:18:57",
+      "to": "2017-05-01T08:01:36",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-17/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 581367131,
+          "length": 206508
+        }
+      ],
+      "selected": 39,
+      "verified": 39
+    },
+    "CC-MAIN-2017-13": {
+      "name": "March 2017 Index",
+      "from": "2017-03-22T21:55:16",
+      "to": "2017-03-31T02:18:45",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-13/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 496483649,
+          "length": 201464
+        }
+      ],
+      "selected": 43,
+      "verified": 43
+    },
+    "CC-MAIN-2017-09": {
+      "name": "February 2017 Index",
+      "from": "2017-02-19T11:38:29",
+      "to": "2017-03-01T21:56:21",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-09/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00286.gz",
+          "offset": 49058924,
+          "length": 178846
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2017-04": {
+      "name": "January 2017 Index",
+      "from": "2017-01-16T10:37:01",
+      "to": "2017-01-25T03:12:25",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2017-04/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 567119209,
+          "length": 193657
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2016-50": {
+      "name": "December 2016 Index",
+      "from": "2016-12-02T17:51:44",
+      "to": "2016-12-11T15:40:44",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2016-50/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 209097861,
+          "length": 165660
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2016-44": {
+      "name": "October 2016 Index",
+      "from": "2016-10-20T19:25:54",
+      "to": "2016-10-29T01:20:47",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2016-44/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00285.gz",
+          "offset": 723702451,
+          "length": 160429
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2016-40": {
+      "name": "September 2016 Index",
+      "from": "2016-09-24T20:47:41",
+      "to": "2016-10-02T00:13:21",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2016-40/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00291.gz",
+          "offset": 278960574,
+          "length": 153912
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2016-36": {
+      "name": "August 2016 Index",
+      "from": "2016-08-23T20:56:23",
+      "to": "2016-09-01T07:28:38",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2016-36/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00291.gz",
+          "offset": 584889567,
+          "length": 146740
+        }
+      ],
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2016-30": {
+      "name": "July 2016 Index",
+      "from": "2016-07-23T09:04:35",
+      "to": "2016-07-31T11:06:39",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2016-30-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2016-26": {
+      "name": "June 2016 Index",
+      "from": "2016-06-24T20:12:56",
+      "to": "2016-07-02T11:22:37",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2016-26/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00291.gz",
+          "offset": 253189248,
+          "length": 186283
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2016-22": {
+      "name": "May 2016 Index",
+      "from": "2016-05-24T05:52:30",
+      "to": "2016-06-01T09:13:51",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2016-22/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00291.gz",
+          "offset": 1083379643,
+          "length": 190459
+        }
+      ],
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2016-18": {
+      "name": "April 2016 Index",
+      "from": "2016-04-28T19:43:41",
+      "to": "2016-05-07T02:19:46",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2016-18-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2016-07": {
+      "name": "February 2016 Index",
+      "from": "2016-02-05T21:49:27",
+      "to": "2016-02-15T00:47:02",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2016-07/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 46658557,
+          "length": 205115
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-48": {
+      "name": "November 2015 Index",
+      "from": "2015-11-24T22:02:39",
+      "to": "2015-12-02T08:47:02",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-48/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 60994435,
+          "length": 222328
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-40": {
+      "name": "September 2015 Index",
+      "from": "2015-10-04T03:10:21",
+      "to": "2015-10-14T05:33:42",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-40/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 37640359,
+          "length": 202475
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-35": {
+      "name": "August 2015 Index",
+      "from": "2015-08-27T19:15:34",
+      "to": "2015-09-05T18:09:14",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-35/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 47712322,
+          "length": 220073
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-32": {
+      "name": "July 2015 Index",
+      "from": "2015-07-28T01:21:04",
+      "to": "2015-08-05T14:20:33",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-32/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 48892457,
+          "length": 193478
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-27": {
+      "name": "June 2015 Index",
+      "from": "2015-06-29T23:05:10",
+      "to": "2015-07-08T08:56:09",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-27/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 45922319,
+          "length": 189552
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-22": {
+      "name": "May 2015 Index",
+      "from": "2015-05-22T08:23:37",
+      "to": "2015-06-04T01:17:08",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-22/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 54846620,
+          "length": 191580
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-18": {
+      "name": "April 2015 Index",
+      "from": "2015-04-18T03:17:22",
+      "to": "2015-05-07T10:35:30",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-18/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 61467664,
+          "length": 206658
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-14": {
+      "name": "March 2015 Index",
+      "from": "2015-03-26T19:04:45",
+      "to": "2015-04-02T10:50:04",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-14/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 48810044,
+          "length": 206989
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-11": {
+      "name": "February 2015 Index",
+      "from": "2015-02-26T22:51:04",
+      "to": "2015-03-07T05:44:47",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-11/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 51949954,
+          "length": 219440
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2015-06": {
+      "name": "January 2015 Index",
+      "from": "2015-01-25T03:43:18",
+      "to": "2015-02-02T03:07:58",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2015-06/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 55952276,
+          "length": 218872
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2014-52": {
+      "name": "December 2014 Index",
+      "from": "2014-12-17T19:50:34",
+      "to": "2014-12-29T17:15:41",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2014-52/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 69202524,
+          "length": 196879
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2014-49": {
+      "name": "November 2014 Index",
+      "from": "2014-11-20T20:17:51",
+      "to": "2014-11-29T10:31:57",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2014-49/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 66237183,
+          "length": 178392
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2014-42": {
+      "name": "October 2014 Index",
+      "from": "2014-10-20T04:17:59",
+      "to": "2014-11-01T14:14:09",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2014-42/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 142183540,
+          "length": 158880
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2014-41": {
+      "name": "September 2014 Index",
+      "from": "2014-09-15T01:58:23",
+      "to": "2014-10-02T18:25:42",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2014-41/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 148071387,
+          "length": 178087
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2014-35": {
+      "name": "August 2014 Index",
+      "from": "2014-08-20T04:48:45",
+      "to": "2014-09-03T09:11:02",
+      "index": "https://data.commoncrawl.org/cc-index/collections/CC-MAIN-2014-35/indexes/",
+      "blocks": [
+        {
+          "filename": "cdx-00292.gz",
+          "offset": 118069474,
+          "length": 176376
+        }
+      ],
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2014-23": {
+      "name": "July 2014 Index",
+      "from": "2014-07-09T23:29:26",
+      "to": "2014-08-02T10:28:44",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2014-23-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2014-15": {
+      "name": "April 2014 Index",
+      "from": "2014-04-16T04:08:36",
+      "to": "2014-04-25T10:01:03",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2014-15-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2014-10": {
+      "name": "March 2014 Index",
+      "from": "2014-03-07T03:34:34",
+      "to": "2014-03-17T22:15:18",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2014-10-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2013-48": {
+      "name": "Winter 2013 Index",
+      "from": "2013-12-04T15:19:39",
+      "to": "2013-12-22T13:58:39",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2013-48-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2013-20": {
+      "name": "Summer 2013 Index",
+      "from": "2013-05-18T04:54:09",
+      "to": "2013-06-20T13:36:32",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2013-20-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 0,
+      "verified": 0
+    },
+    "CC-MAIN-2012": {
+      "name": "2012 ARC Files Index",
+      "from": "2012-01-27T17:41:51",
+      "to": "2012-06-05T06:28:50",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2012-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 2,
+      "verified": 2
+    },
+    "CC-MAIN-2009-2010": {
+      "name": "2009 - 2010 ARC Files Index",
+      "from": "2009-07-02T15:25:48",
+      "to": "2010-09-10T21:44:53",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2009-2010-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 1,
+      "verified": 1
+    },
+    "CC-MAIN-2008-2009": {
+      "name": "2008 - 2009 ARC Files Index",
+      "from": "2008-05-09T05:37:12",
+      "to": "2009-01-09T20:58:29",
+      "index": "https://index.commoncrawl.org/CC-MAIN-2008-2009-index?url=century.st&matchType=domain&output=json&filter=status%3A200",
+      "selected": 0,
+      "verified": 0
+    }
+  },
+  "pending": []
+}

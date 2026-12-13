@@ -1,0 +1,47 @@
+<html>
+	<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline' 'self' file:; frame-src 'self' file:; form-action 'none'; base-uri 'none'">
+		<meta http-equiv="Pragma" content="no-cache">
+		<meta http-equiv="Content-type" content="text/html; charset=Shift_JIS">
+		<title>aichatメニュー</title>
+		<style type="text/css">
+		<!--
+			body { background-color: #eeeeee; }
+			.tree { line-height: 94%; white-space: nowrap; font-family: "ＭＳ ゴシック", "Osaka－等幅"; margin-left: 3px; }
+			.tree a { text-decoration: none; }
+			.tree a:hover { color: #ffd700; }
+			.tree i { color: #aaaaaa; }
+			.tree div { color: #999999; }
+			.title { color: #000080; font-weight: bold; }
+			.item { color: #00cc33; font-weight: bold; }
+			.note { color: #800080; font-weight: bold; }
+		-->
+		</style>
+		
+		
+	</head>
+	<body onload="init()" topmargin=0 leftmargin=0 marginheight=0 marginwidth=0 style="padding:0px">
+		<table width="100%" border=0 cellspacing=0 cellspan=0 bgcolor="#999999" style="margin:0px">
+			<tr>
+				<td align="right">
+					<a href="#" style="text-decoration:none;" onclick="return menu_closed();">×</a>
+				</td>
+			</tr>
+		</table>
+		<div class="tree" style="margin-top: 5px">
+		<div><a href="#" class="title" onclick="return func('start')">＠aichatメニュー</a></div>
+		 <div class="titem" id="start">
+		  <div>├<a href="#" class="title" onclick="return func('readme')">◆必ず読んでね！</a></div>
+		  <div class="titem" id="readme">
+		   <div>││<a href="20170526053539-4a7a71663ff8.html" class="note">≫注意事項≪</a></div>
+		   <div>│└<a href="20170925041117-032edbda4b36.html" class="item">CHAT講座</a></div>
+		  </div>
+		  <div>└<a href="#" class="title" onclick="return func('rooms')">◆CHATルーム</a></div>
+		  <div class="titem" id="rooms">
+		   <div>　│<a href="20170323200706-5964066ecccd.html" class="note">≫ルーム説明≪</a></div>
+		   <div>　├<a href="20170526053529-8e0766e53cae.html" class="item">1.カワシマニア</a></div>
+		   <div>　└<a href="20170526053535-43af681fc97e.html" class="item">2.雑談</a></div>
+		  </div>
+		 </div>
+		</div>
+	</body>
+</html>

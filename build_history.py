@@ -14,12 +14,14 @@ from urllib.parse import parse_qs, parse_qsl, urlsplit
 from lxml import html
 
 from archived_banner import banner_bitmap, is_banner
-from build_site import body_for, convert, pack, read_cache, write
+from build_site import ATTR, body_for, convert, pack, read_cache, write
 from collect import HOME, alias, charset
 from history import thread_id
 
 
-def original(address):
+def original(address, meta=None):
+    if meta and "common_crawl" in meta:
+        return meta["capture_utc"], meta["original_url"]
     stamp, url = address.split("/web/")[1].split("id_/", 1)
     return stamp, url
 
@@ -41,11 +43,11 @@ def topic(url):
     thread = thread_id(u)
     if thread:
         start = parse_qs(u.query).get("RES", ["1"])[0].split("-")[0]
-        return thread[:2] + (start,)
+        return thread[:2] + (start, parse_qs(u.query).get("no", ["0"])[0])
 
 
 def file_for(address, meta, *, render_banners=False):
-    stamp, url = original(address)
+    stamp, url = original(address, meta)
     if render_banners and is_banner(url):
         return f"_history/{stamp}-{alias(address)[:12]}-bitmap.jpg"
     mime = meta["headers"].get("content-type", "").split(";")[0]
@@ -56,6 +58,7 @@ def file_for(address, meta, *, render_banners=False):
         "image/x-icon": "ico",
         "image/vnd.microsoft.icon": "ico",
         "text/html": "html",
+        "text/css": "css",
         "application/pdf": "pdf",
     }.get(mime, "bin")
     if url.endswith("/robots.txt"):
@@ -69,7 +72,7 @@ def category(url, past):
         if path in ("/", "/indexa.shtml", "/index.shtml", "/b.htm"):
             return "历代首页"
         if path.startswith("/bbs/"):
-            return "aibbs"
+            return "先取りBBS" if parse_qs(urlsplit(url).query).get("no") == ["1"] else "aibbs"
         if path.startswith("/bbs2/"):
             return "问答板"
         if path.startswith(("/chat/", "/aichat/")):
@@ -171,6 +174,14 @@ def build_2003(past, out, cdx, by_url, today):
     write(out / "archive" / "2003.json", json.dumps(origins, indent=2).encode())
 
 
+def inert_board_link(match):
+    if match[2].lower() == "href":
+        raw = next(x for x in match.groups()[3:] if x is not None).strip()
+        if raw.startswith("//") or re.match(r"[a-z][a-z0-9.+-]*:", raw, re.I):
+            return match[1] + 'aria-disabled="true"'
+    return match[0]
+
+
 def build(past, out, save_warc=False, *, render_banners=False):
     site = out / "site"
     live = json.loads((out / "archive" / "century.json").read_text())
@@ -191,7 +202,7 @@ def build(past, out, save_warc=False, *, render_banners=False):
     }
     by_url, threads = defaultdict(list), defaultdict(list)
     for addr in past:
-        stamp, url = original(addr)
+        stamp, url = original(addr, past[addr][0])
         candidate = (time_value(stamp), names[addr])
         by_url[key(url)].append(candidate)
         if topic(url):
@@ -224,7 +235,7 @@ def build(past, out, save_warc=False, *, render_banners=False):
     substitutions = Counter()
     previous = []
     for addr in sorted(past, reverse=True):
-        stamp, url = original(addr)
+        stamp, url = original(addr, past[addr][0])
         date = time_value(stamp)
         file = names[addr]
         pair = past[addr]
@@ -262,6 +273,10 @@ def build(past, out, save_warc=False, *, render_banners=False):
         if file.endswith(".html"):
             title = title_for(url, content, True)
             content = convert(content, url, file, lookup, historical=True)
+            if "common_crawl" in pair[0] and urlsplit(url).path.startswith("/bbs/"):
+                # Keep the text, but disarm external links on these late,
+                # spam-filled boards. The WARC still contains the full HTML.
+                content = ATTR.sub(inert_board_link, content.decode("latin1")).encode("latin1")
         elif file.endswith("-bitmap.jpg"):
             content, name = banner_bitmap(content)
             title = f"川嶋あい「{name}」宣传图 · Flash 内嵌 JPEG（静态提取）"
@@ -275,6 +290,7 @@ def build(past, out, save_warc=False, *, render_banners=False):
     write(out / "archive/recovery.json", json.dumps(list(broken.values()), indent=2).encode())
     cdx = json.loads((out / "archive/sources.cdx.json").read_text(encoding="utf-8"))
     build_2003(past, out, cdx, by_url, today)
+    previous.sort(key=lambda row: row[1], reverse=True)
     entries.extend(previous)
     write(site / "archive.html", Path(__file__).with_name("catalogue.html").read_bytes())
     # Data is assigned locally so the index also works when opened without a server.

@@ -35,7 +35,7 @@ strong{color:#165843;background:#e4f3ed;font-weight:500;padding:0 5px;font-size:
 .body{white-space:pre-wrap;line-height:1.8;margin:8px 0}
 .tools{font-size:13px;gap:6px 20px}
 .tools button{font-size:inherit;color:var(--blue);padding:1px 0;background:none;border:none;text-decoration:underline;text-underline-offset:3px}
-strong.missing{background:#faf0d8;color:#805712}#guide{margin:12px 0;font-size:13px}mark{background:#fdefaf;color:inherit}
+#guide a{display:inline-block;margin-right:15px}strong.missing{background:#faf0d8;color:#805712}#guide{margin:12px 0;font-size:13px}mark{background:#fdefaf;color:inherit}
 footer{justify-content:center;margin:23px 0}
 #focus{border-left:4px solid var(--gold);background:#f0f4fc;padding:10px 15px;margin-top:14px}
 #focus a{float:right}
@@ -43,7 +43,7 @@ footer{justify-content:center;margin:23px 0}
 @media(max-width:670px){
 main{padding:17px 15px 40px}header{flex-wrap:wrap;gap:13px;padding-bottom:11px}header img{width:108px}
 header aside a{padding:5px 8px;font-size:13px}header div{width:100%;order:3}
-h1{font-size:20px}form{gap:8px}input{flex-basis:100%}nav{gap:20px}nav button{font-size:15px}
+h1{font-size:20px}form{gap:8px}input{flex-basis:100%}nav{gap:6px 14px;flex-wrap:wrap}nav button{font-size:14px}nav button small{display:block}
 select{flex:1;padding:6px}time{margin:0}.body{font-size:15px}.meta{gap:4px 9px}
 }
 </style>
@@ -53,11 +53,11 @@ select{flex:1;padding:6px}time{margin:0}.body{font-size:15px}.meta{gap:4px 9px}
 <div><h1>川嶋あい · 论坛存档</h1><p id="summary"></p></div>
 <aside><a href="archive.html#view=past">历史目录</a><a href="index.html">网站首页 ↗</a></aside>
 </header>
-<nav aria-label="选择版面"><button data-board="">全部 <small></small></button><button data-board="ai">aibbs <small></small></button><button data-board="qa">Q&amp;A <small></small></button></nav>
+<nav aria-label="选择版面"><button data-board="">全部 <small></small></button><button data-board="ai">aibbs <small></small></button><button data-board="early" lang="ja">先取りBBS <small></small></button><button data-board="qa">Q&amp;A <small></small></button></nav>
 <form role="search" id="search">
 <input id="q" aria-label="搜索帖子" type="search" placeholder="搜索日文标题、正文、昵称或 #编号">
 <select id="year" aria-label="发帖年份"><option value="">全部年份</option></select>
-<select id="scope" aria-label="收录范围"><option value="">全部帖子</option><option value="new">全部增补</option><option value="latest">本轮正文</option><option value="listing">仅存目录</option></select>
+<select id="scope" aria-label="收录范围"><option value="">全部讨论</option><option value="new">全部增补</option><option value="latest">最近补回</option><option value="listing">仅存目录</option><option value="ads">疑似广告</option></select>
 </form>
 <p id="guide"></p>
 <div id="focus" hidden></div>
@@ -71,24 +71,28 @@ select{flex:1;padding:6px}time{margin:0}.body{font-size:15px}.meta{gap:4px 9px}
 <script src="_assets/listings.js"></script>
 <script>
 const $=id=>document.getElementById(id), posts=window.centuryPosts, size=16
+const boardName=b=>({ai:'aibbs',early:'先取りBBS',qa:'Q&A'})[b]
 const tabs=[...document.querySelectorAll('nav button')]
 const yearOf=p=>p[3].length===19?p[3].slice(0,4):'unknown'
 const norm=s=>s.normalize('NFKC').toLowerCase()
 const words=posts.map(p=>norm([p[3],p[4],p[5],p[6]].join(' ')))
 const listings=window.centuryListings
-const additional=posts.filter(p=>p[9]).length
-const latest=posts.filter(p=>p[11]).length
+const ads=posts.filter(p=>p[13]).length
+const additional=posts.filter(p=>p[9]&&!p[13]).length
+const hasThird=posts.some(p=>p[12])
+const recent=p=>hasThird?p[12]:p[11]
+const latest=posts.filter(p=>recent(p)&&!p[13]).length
 const listingWords=listings.map(r=>norm([r.time,r.title,r.author].join(' ')))
-const threads=new Set(posts.filter(p=>p[2]).map(p=>p[0]+'/'+p[2]))
+const threads=new Set(posts.filter(p=>p[2]&&!p[13]).map(p=>p[0]+'/'+p[2]))
 const stampText=s=>[s.slice(0,4),s.slice(4,6),s.slice(6,8)].join('-')
-$('summary').textContent='按帖子编号收录 '+posts.length.toLocaleString('zh-CN')+' 条，本轮新找回 '+latest+' 条正文'
+$('summary').textContent='默认显示 '+(posts.length-ads).toLocaleString('zh-CN')+' 条，最近补回 '+latest+' 条正文'
 $('scope').options[1].textContent='全部增补 · '+additional
-$('scope').options[2].textContent='本轮正文 · '+latest
+$('scope').options[2].textContent='最近补回 · '+latest
 $('scope').options[3].textContent='仅存目录 · '+listings.length
+$('scope').options[4].textContent='疑似广告 · '+ads
 for(const y of new Set(posts.map(yearOf))) $('year').add(new Option(y==='unknown'?'原帖未标年份':y+' 年',y))
 for(const tab of tabs){
   const b=tab.dataset.board
-  tab.querySelector('small').textContent=posts.filter(p=>!b||b===p[0]).length
   tab.onclick=()=>{board=b;topic='';page=1;render()}
 }
 let board,topic,page
@@ -103,8 +107,8 @@ function article(p,term){
   const [b,n,t,date,title,author,body,path,stamp,extra]=p
   const item=el('article',''),meta=el('div',''),tools=el('div','')
   meta.className='meta'; tools.className='tools'
-  meta.append(el('small',(b==='ai'?'aibbs':'Q&A')+'  #'+n),el('span',author))
-  if(extra)meta.append(el('strong',p[11]?'本轮新增':'首轮增补'))
+  meta.append(el('small',boardName(b)+'  #'+n),el('span',author))
+  if(extra)meta.append(el('strong',p[12]?'第三轮增补':p[11]?'第二轮增补':'首轮增补'))
   meta.append(el('time',date.length===19?date:'手机版 · '+date+'（年份未标）'))
   const heading=el('h2',''),content=el('div','')
   heading.lang='ja';content.lang='ja';content.className='body'
@@ -122,7 +126,7 @@ function article(p,term){
   }
   toggle.onclick=()=>{open=!open;update()};update()
   if(long)tools.append(toggle)
-  if(t&&!topic)tools.append(link('同一讨论串 #'+t,'#board='+b+'&topic='+t))
+  if(t&&!topic&&!p[13])tools.append(link('同一讨论串 #'+t,'#board='+b+'&topic='+t))
   tools.append(link('原页快照 · '+stampText(stamp),path+'#post-'+n))
   item.append(meta,heading,content,tools)
   return item
@@ -130,7 +134,7 @@ function article(p,term){
 function directoryItem(r,term){
   const item=el('article',''),meta=el('div',''),tools=el('div','')
   meta.className='meta'; tools.className='tools'
-  meta.append(el('small',(r.board==='ai'?'aibbs':'Q&A')+'  #'+r.number),el('span',r.author))
+  meta.append(el('small',boardName(r.board)+'  #'+r.number),el('span',r.author))
   const badge=el('strong','仅存目录')
   badge.className='missing'
   meta.append(badge,el('time',({created:'创建',updated:'更新',mobile:'手机版'})[r.kind]+' · '+r.time))
@@ -150,23 +154,36 @@ function matches(n,haystack,term){
 function render(){
   const term=norm($('q').value.trim()),year=$('year').value,scope=$('scope').value
   const directory=scope==='listing'
+  const inScope=p=>scope==='ads'?p[13]:!p[13]&&(!scope||(scope==='latest'?recent(p):p[9]))
   $('year').hidden=directory
   $('q').placeholder=directory?'搜索目录中的标题、昵称或 #编号':'搜索日文标题、正文、昵称或 #编号'
   if(directory){
     topic=''
     $('guide').textContent='这些条目尚未找回正文。时间沿用原目录，未标年份。回复数取自当时的列表，点击“原目录”可查看记录。'
+  }else if(scope==='ads'){
+    topic=''
+    $('guide').textContent='以下帖子含疑似广告，默认隐藏。分类可能有误，原页快照和归档原件均保留。'
   }else{
-    $('guide').replaceChildren(link('查看 '+listings.length+' 条仅存目录的记录','#scope=listing'), '　·　',link('本轮新增正文','#scope=latest'))
+    const onBoard=p=>!board||board===p[0]
+    const hidden=posts.filter(p=>onBoard(p)&&p[13]).length
+    const pending=listings.filter(r=>!board||board===r.board).length
+    const path={ai:'bbs/index.html',qa:'bbs2/index.html',early:'bbs/sakidori.html'}[board]||'bbs/sakidori.html'
+    const scopeLink=s=>'#scope='+s+'&board='+encodeURIComponent(board)
+    const guide=$('guide')
+    guide.replaceChildren(link(boardName(board||'early')+' 原版',path))
+    if(pending)guide.append(link('仅存目录 · '+pending,scopeLink('listing')))
+    if(posts.some(p=>onBoard(p)&&recent(p)&&!p[13]))guide.append(link('最近补回的正文',scopeLink('latest')))
+    if(hidden)guide.append(link('已隐藏 '+hidden+' 条疑似广告',scopeLink('ads')))
   }
   for(const tab of tabs){
     tab.setAttribute('aria-pressed',tab.dataset.board===board)
     const b=tab.dataset.board
-    tab.querySelector('small').textContent=directory?listings.filter(r=>!b||b===r.board).length:posts.filter(p=>!b||b===p[0]).length
+    tab.querySelector('small').textContent=directory?listings.filter(r=>!b||b===r.board).length:posts.filter(p=>inScope(p)&&(!b||b===p[0])).length
   }
   const selected=directory
     ? listings.filter((r,i)=>(!board||r.board===board)&&matches(r.number,listingWords[i],term))
     : posts.filter((p,i)=>(!board||p[0]===board)&&(!year||year===yearOf(p))&&
-      (!topic||String(p[2])===topic)&&(!scope||(scope==='latest'?p[11]:p[9]))&&matches(p[1],words[i],term))
+      (!topic||String(p[2])===topic)&&inScope(p)&&matches(p[1],words[i],term))
   if(topic)selected.sort((a,b)=>a[1]-b[1])
   $('focus').hidden=!topic
   if(topic)$('focus').replaceChildren(link('返回版面','#board='+board),'讨论串 #'+topic+'　按编号排列')
@@ -180,7 +197,9 @@ function render(){
 }
 function load(){
   const state=new URLSearchParams(location.hash.slice(1))
-  board=state.get('board')||'';topic=state.get('topic')||'';page=parseInt(state.get('p'),10)||1
+  board=state.get('board')||''
+  if(!tabs.some(tab=>tab.dataset.board===board))board=''
+  topic=state.get('topic')||'';page=parseInt(state.get('p'),10)||1
   for(const id of ['q','scope','year'])$(id).value=state.get(id)||''
   render()
 }

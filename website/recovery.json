@@ -1,6 +1,7 @@
 {
   "additional_posts_by_board": {
-    "ai": 793
+    "ai": 1104,
+    "early": 400
   },
   "banner_bitmaps": [
     {
@@ -16,11 +17,19 @@
       "source_sha256": "fd841e316800bad1aa7aba1eb6b96caa9de5982a6429b63982fc5dd1b87e5240"
     }
   ],
+  "common_crawl_collections": 130,
+  "common_crawl_digests": 1561,
+  "common_crawl_leading_crlf": 17,
+  "common_crawl_new_sha256": 1299,
+  "common_crawl_only_digests": 1300,
+  "common_crawl_pending": 0,
+  "common_crawl_records": 2366,
   "digest_verified_reconstructions": 462,
-  "directory_only": 262,
-  "directory_topics": 252,
-  "historical_entries": 3717,
-  "indexed_digests": 4455,
+  "directory_only": 281,
+  "directory_topics": 271,
+  "historical_entries": 6417,
+  "indexed_captures": 5842,
+  "indexed_digests": 4717,
   "matched_digests": 2941,
   "matched_in_warc": 2464,
   "matched_same_url_extra_dates": 857,
@@ -35,17 +44,19 @@
   "new_content_sha256": 1492,
   "new_matched_v0_digests": 1905,
   "new_matching_cdx": 1552,
-  "new_posts": 793,
+  "new_posts": 1504,
   "new_responses": 1571,
   "posted_dates": [
     "2003-09-12 22:22:19",
-    "2008-01-20 21:27:47"
+    "2018-07-24 18:28:41"
   ],
   "posts_by_board": {
-    "ai": 5815,
+    "ai": 6126,
+    "early": 400,
     "qa": 448
   },
-  "posts_total": 6263,
+  "posts_total": 6974,
+  "public_page_captures": 277,
   "round2_by_path": {
     "/": 1,
     "/bbs/ibbsk.cgi": 18,
@@ -56,13 +67,36 @@
   },
   "round2_new_posts": 38,
   "round2_responses": 624,
-  "threads_with_posts": 622,
+  "round3_by_path": {},
+  "round3_discussion_posts": 396,
+  "round3_new_posts": 711,
+  "round3_responses": 0,
+  "suspected_ads": 315,
+  "threads_with_posts": 960,
   "unmatched_by_path": {
-    "/bbs/index.cgi": 1514
+    "/bbs/ibbsk.cgi": 23,
+    "/bbs/index.cgi": 1514,
+    "/bbs/isrch.cgi": 14,
+    "/bbs2/cf.cgi": 3,
+    "/bbs2/cfs.cgi": 2,
+    "/chat/color.php": 2,
+    "/dic/bg.gif": 1,
+    "/dic/index.cgi": 214,
+    "/dic/zitenstyle.css": 1,
+    "/dic/zitentop.html": 1,
+    "/fc/join/form2.shtml": 1
   },
-  "unmatched_digests": 1514,
+  "unmatched_captures": 1791,
+  "unmatched_digests": 1776,
+  "unmatched_public_page_digests": 262,
   "unmatched_v0_digests": 1514,
   "v0_snapshot_responses": 827,
+  "verified_date_methods": {
+    "gif_lf": 55,
+    "matching_bytes": 133,
+    "quotation": 146
+  },
+  "verified_dates": 334,
   "verified_gifs": {
     "44ATOMQBD7AIWWEFC5UOLZPFJSXPFKAX": {
       "append_hex": "0a",
@@ -192,5 +226,12 @@
         "https://web.archive.org/web/20040328070259id_/http://www.century.st/img/HPcentury-2.gif"
       ]
     }
-  }
+  },
+  "visible_by_board": {
+    "ai": 5815,
+    "early": 396,
+    "qa": 448
+  },
+  "visible_new_posts": 1189,
+  "visible_posts": 6659
 }

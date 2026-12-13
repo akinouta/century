@@ -1,0 +1,2340 @@
+{
+  "https://web.archive.org/web/20031123074323id_/http://www.century.st:80/index.shtml": {
+    "cdx_sha1": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "file": "_history/20031123074323-504218e84a32.html",
+    "method": "matching_bytes",
+    "sha256": "b06355e5b05e9a17f40d4f81701bf36f000ad04a5f6e38f4589826975b185783",
+    "source": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/"
+  },
+  "https://web.archive.org/web/20031210122044id_/http://www.century.st:80/index.shtml": {
+    "cdx_sha1": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "file": "_history/20031210122044-41cd5a464ecf.html",
+    "method": "matching_bytes",
+    "sha256": "b06355e5b05e9a17f40d4f81701bf36f000ad04a5f6e38f4589826975b185783",
+    "source": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/"
+  },
+  "https://web.archive.org/web/20040219132254id_/http://www.century.st:80/fc/index.shtml": {
+    "cdx_sha1": "JTF5OWPJEHUB44NOW5O2MV5VBKSIJPMV",
+    "file": "_history/20040219132254-c3b41cecac53.html",
+    "method": "matching_bytes",
+    "sha256": "6cf2fd191a83555eeeb7c7f0525849bc818885e568d99b7721bbf102a23e691a",
+    "source": "https://web.archive.org/web/20040127235842id_/http://www.century.st:80/fc/"
+  },
+  "https://web.archive.org/web/20040407051535id_/http://www.century.st:80/fc/": {
+    "cdx_sha1": "27XRGHKENRXMQPVY7Y5O46J7XUKKCF3P",
+    "file": "_history/20040407051535-7a15f4351d98.html",
+    "method": "matching_bytes",
+    "sha256": "1d48cb42fcf80514a822c581222d1fce475c0eeb006351c37c1537570ad7815c",
+    "source": "https://web.archive.org/web/20040805185558id_/http://century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20040514130525id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=177&rev=0": {
+    "cdx_sha1": "QAIIRTOY5USLWOK5OR274FULV4N6WJ3N",
+    "file": "_history/20040514130525-9a228b39d358.html",
+    "method": "matching_bytes",
+    "sha256": "e9e2d14ba1d94af370e0e09fd5e979b1b12afaa466d5f5fe616f867f1d5ddc98",
+    "source": "https://web.archive.org/web/20041228062738id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=177&page=0&rev=0"
+  },
+  "https://web.archive.org/web/20040608040824id_/http://www.century.st:80/fc/": {
+    "cdx_sha1": "27XRGHKENRXMQPVY7Y5O46J7XUKKCF3P",
+    "file": "_history/20040608040824-c084085192bb.html",
+    "method": "matching_bytes",
+    "sha256": "1d48cb42fcf80514a822c581222d1fce475c0eeb006351c37c1537570ad7815c",
+    "source": "https://web.archive.org/web/20040805185558id_/http://century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20040615062847id_/http://www.century.st:80/index.shtml": {
+    "cdx_sha1": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "file": "_history/20040615062847-173ea035a001.html",
+    "method": "matching_bytes",
+    "sha256": "b06355e5b05e9a17f40d4f81701bf36f000ad04a5f6e38f4589826975b185783",
+    "source": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/"
+  },
+  "https://web.archive.org/web/20040805222331id_/http://century.st:80/fc/": {
+    "cdx_sha1": "27XRGHKENRXMQPVY7Y5O46J7XUKKCF3P",
+    "file": "_history/20040805222331-6b27322009f1.html",
+    "method": "matching_bytes",
+    "sha256": "1d48cb42fcf80514a822c581222d1fce475c0eeb006351c37c1537570ad7815c",
+    "source": "https://web.archive.org/web/20040805185558id_/http://century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20040805222544id_/http://century.st:80/index.shtml": {
+    "cdx_sha1": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "file": "_history/20040805222544-893eb76e8363.html",
+    "method": "matching_bytes",
+    "sha256": "b06355e5b05e9a17f40d4f81701bf36f000ad04a5f6e38f4589826975b185783",
+    "source": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/"
+  },
+  "https://web.archive.org/web/20040813114354id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=337&rev=0": {
+    "cdx_sha1": "JRNXY2WGURUPKCTMFOAYOD4LCJ6YUIB4",
+    "file": "_history/20040813114354-96a852586374.html",
+    "method": "quotation",
+    "sha256": "e76b1933c2d6cd074feab80c9281a6d16bbc03b532efb24b0ce7a29d86dffd34",
+    "source": "https://web.archive.org/web/20040620160526id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=337&rev=0"
+  },
+  "https://web.archive.org/web/20040813114559id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=294&rev=0": {
+    "cdx_sha1": "OSTXGOAEI5NOUGMCE5CKEBR52NFU7AIP",
+    "file": "_history/20040813114559-4580cbc02410.html",
+    "method": "quotation",
+    "sha256": "72c28cdd03ff369828abaddf5b6fee687d5e06fffd11bed4c3a216a9b39e1a0b",
+    "source": "https://web.archive.org/web/20040619064558id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=294&rev=0"
+  },
+  "https://web.archive.org/web/20040813114611id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=321&rev=0": {
+    "cdx_sha1": "Y4SL4PEIXPWTLF4HULB7AFDLJCV4IFGQ",
+    "file": "_history/20040813114611-06b344234a37.html",
+    "method": "quotation",
+    "sha256": "4ae5846c3c1c2bbe5a72b0c15f3f265b789e7148ea44bdfcdce5e0beb5311269",
+    "source": "https://web.archive.org/web/20040620161302id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=321&rev=0"
+  },
+  "https://web.archive.org/web/20040813114615id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=331&rev=0": {
+    "cdx_sha1": "SHNLHTVURNAR66MBUV7ZQZZ5HKKRD7I4",
+    "file": "_history/20040813114615-ea2838ba196d.html",
+    "method": "quotation",
+    "sha256": "55991eef8e312b8b7c18c1a1414444d383238be6ec75f80d0ebdd214bd86cadf",
+    "source": "https://web.archive.org/web/20040620155332id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=331&rev=0"
+  },
+  "https://web.archive.org/web/20040813115001id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=303&rev=0": {
+    "cdx_sha1": "J2JOVEGNRPAUXJB2BRRA7SF2CB7KHOJX",
+    "file": "_history/20040813115001-67ce4516a470.html",
+    "method": "quotation",
+    "sha256": "d6fbc63af42d9aad332dbbb3b88536b7cbe83db6a1ffd6e99b4f5c772c3372e1",
+    "source": "https://web.archive.org/web/20040619063627id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=303&rev=0"
+  },
+  "https://web.archive.org/web/20040813115053id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=334&rev=0": {
+    "cdx_sha1": "XJXO5UOYFDVCKQVWE7XY27OKDGNQUKXG",
+    "file": "_history/20040813115053-0b93a8a38d7a.html",
+    "method": "quotation",
+    "sha256": "d71ceca465be8b6d9863ced190ebe6183132939e09327604480b19264e304645",
+    "source": "https://web.archive.org/web/20040620155923id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=334&rev=0"
+  },
+  "https://web.archive.org/web/20040813115102id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=300&rev=0": {
+    "cdx_sha1": "UQ6YLFGIFM4LH2DK665OV4ALVJKD5E5T",
+    "file": "_history/20040813115102-7cb418f20c07.html",
+    "method": "quotation",
+    "sha256": "eb9cad71af515d51266d39730f6dea3ee7ae5a273a0b8ff252be648c4379cc1e",
+    "source": "https://web.archive.org/web/20040619072638id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=300&rev=0"
+  },
+  "https://web.archive.org/web/20040813115147id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=310&rev=0": {
+    "cdx_sha1": "L6JHVLI46J6XGUIOK7UFKWB7PXNMPSXC",
+    "file": "_history/20040813115147-153ae85e24f4.html",
+    "method": "quotation",
+    "sha256": "9a793eafbaabb300338126bc2e0bab867c29b3d9a3a55ba6d625e45064234cbe",
+    "source": "https://web.archive.org/web/20040619064627id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=310&rev=0"
+  },
+  "https://web.archive.org/web/20040813115204id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=324&rev=0": {
+    "cdx_sha1": "X5Y4UPUUPGEGJDB3OTCGMLI6FHLFOIDU",
+    "file": "_history/20040813115204-7bc3b7ebe540.html",
+    "method": "quotation",
+    "sha256": "89fdf6347c7ec269584829b57ae313b7e9ee5e8cccfe4124da299d0dabab8077",
+    "source": "https://web.archive.org/web/20040620161857id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=324&rev=0"
+  },
+  "https://web.archive.org/web/20040813115317id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=298&rev=0": {
+    "cdx_sha1": "B6ZNS2NVSVKFXATLZ3FIZUGQXD3WY2D2",
+    "file": "_history/20040813115317-6478b2639d79.html",
+    "method": "quotation",
+    "sha256": "b3908057fbcf433fe79847e628c2aef980fd8685cf94f7ae21bc0e0ac345516e",
+    "source": "https://web.archive.org/web/20040619070437id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=298&rev=0"
+  },
+  "https://web.archive.org/web/20040813115600id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=342&rev=0": {
+    "cdx_sha1": "5YWZ7XK57MZTKCSMQPNLHNXL4ESCWA6Q",
+    "file": "_history/20040813115600-3af066e999c9.html",
+    "method": "quotation",
+    "sha256": "897c7e04644a0eccfaf963341a5fbd43a47b846a4a696bc788885727a26a83bf",
+    "source": "https://web.archive.org/web/20040620160738id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=342&rev=0"
+  },
+  "https://web.archive.org/web/20041016170534id_/http://www.century.st:80/fc/": {
+    "cdx_sha1": "27XRGHKENRXMQPVY7Y5O46J7XUKKCF3P",
+    "file": "_history/20041016170534-2c073bd76723.html",
+    "method": "matching_bytes",
+    "sha256": "1d48cb42fcf80514a822c581222d1fce475c0eeb006351c37c1537570ad7815c",
+    "source": "https://web.archive.org/web/20040805185558id_/http://century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20041016171614id_/http://www.century.st:80/index.shtml": {
+    "cdx_sha1": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "file": "_history/20041016171614-59c8873c670a.html",
+    "method": "matching_bytes",
+    "sha256": "b06355e5b05e9a17f40d4f81701bf36f000ad04a5f6e38f4589826975b185783",
+    "source": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/"
+  },
+  "https://web.archive.org/web/20041018132149id_/http://www.century.st:80/bbs2/cf.cgi?page=0": {
+    "cdx_sha1": "DYOKGUZXTSK2JINNKMLDI56IZ6B2QVLR",
+    "file": "_history/20041018132149-7f12be7540cf.html",
+    "method": "matching_bytes",
+    "sha256": "3d54994867faf7ea5aaae37f6470bb716fe52fac368270710ea2f44a972aa3ec",
+    "source": "https://web.archive.org/web/20041016152724id_/http://www.century.st:80/bbs2/cf.cgi"
+  },
+  "https://web.archive.org/web/20041028231319id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=346&rev=0": {
+    "cdx_sha1": "Y4XB6FVPUQNSHFJ6JNOO4A4ENL4ABQLO",
+    "file": "_history/20041028231319-182ca264054f.html",
+    "method": "quotation",
+    "sha256": "cbeaea168a23f2502a176f7d6a49ef5448762c096c86bf9b56d7ef2773b4bf15",
+    "source": "https://web.archive.org/web/20040813115242id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=346&rev=0"
+  },
+  "https://web.archive.org/web/20041028232905id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=348&rev=0": {
+    "cdx_sha1": "GDSDVYNRGYCATJI25VINJETNTLKYCVPE",
+    "file": "_history/20041028232905-9adef9551b62.html",
+    "method": "quotation",
+    "sha256": "ab7997b805227c77cac278b06d55a3a6ffd84cff6e34bf337809ff7733bc20d0",
+    "source": "https://web.archive.org/web/20040813114619id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=348&rev=0"
+  },
+  "https://web.archive.org/web/20041028234308id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=351&rev=0": {
+    "cdx_sha1": "TSPWFRVOW6QDZGMOMYI4GJHT6CY24AQR",
+    "file": "_history/20041028234308-8d56b4ee8bad.html",
+    "method": "quotation",
+    "sha256": "f5173463921f14887e9ff1f2b80660148c850008bee80fc1a1894895df104163",
+    "source": "https://web.archive.org/web/20040813115320id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=351&rev=0"
+  },
+  "https://web.archive.org/web/20041029040431id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=177&rev=0": {
+    "cdx_sha1": "QAIIRTOY5USLWOK5OR274FULV4N6WJ3N",
+    "file": "_history/20041029040431-c620ac16c9c7.html",
+    "method": "matching_bytes",
+    "sha256": "e9e2d14ba1d94af370e0e09fd5e979b1b12afaa466d5f5fe616f867f1d5ddc98",
+    "source": "https://web.archive.org/web/20041228062738id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=177&page=0&rev=0"
+  },
+  "https://web.archive.org/web/20041029044810id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=199&rev=0": {
+    "cdx_sha1": "MDMKJOTUOMGRZWEAJVJKZEDTIAPFMZXV",
+    "file": "_history/20041029044810-a42caade4e86.html",
+    "method": "quotation",
+    "sha256": "cb4c8ad15b26a2ee8f790f1b309d2ea2e2335ba7f86bc44be8994c901cefe852",
+    "source": "https://web.archive.org/web/20040514133658id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=199&rev=0"
+  },
+  "https://web.archive.org/web/20041029051511id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=206&rev=0": {
+    "cdx_sha1": "VN7H3MFBVIAED5YWWXKV7WYBKSPZ7BDC",
+    "file": "_history/20041029051511-0f3ea9c36daa.html",
+    "method": "quotation",
+    "sha256": "dbc4611388ae09f7813cd6f84bcb824522dae951d07746d266cf5424759fcbe2",
+    "source": "https://web.archive.org/web/20040514133350id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=206&rev=0"
+  },
+  "https://web.archive.org/web/20041029052102id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=208&rev=0": {
+    "cdx_sha1": "BHQRFUK32SSI5G25WVGNH37TVW3H6PKR",
+    "file": "_history/20041029052102-816891b91520.html",
+    "method": "quotation",
+    "sha256": "4481f453f3762357bdd0318c9018768bb35197027ba236cc81e6a41d30fc1265",
+    "source": "https://web.archive.org/web/20040514133755id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=208&rev=0"
+  },
+  "https://web.archive.org/web/20041029053149id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=213&rev=0": {
+    "cdx_sha1": "WK32WETAGX6IJCKKL4T6NZIEWTQIDDQB",
+    "file": "_history/20041029053149-22fa39688413.html",
+    "method": "quotation",
+    "sha256": "9cffd47091dd0461c8e0b40d07af6240a92dc42a49efd179fd40864ebdb81ee7",
+    "source": "https://web.archive.org/web/20040514131410id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=213&rev=0"
+  },
+  "https://web.archive.org/web/20041029055216id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=224&rev=0": {
+    "cdx_sha1": "36V5WWPYQRFK4G3VV23TMRHH5H2MI2XP",
+    "file": "_history/20041029055216-8d3c96f63893.html",
+    "method": "quotation",
+    "sha256": "5f222bc8c550fc3fc77d6064453971d530eb4842be81261538f8856a010018d6",
+    "source": "https://web.archive.org/web/20040514131040id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=224&rev=0"
+  },
+  "https://web.archive.org/web/20041029055915id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=227&rev=0": {
+    "cdx_sha1": "INJ3EPPLPMUJXYAIWOR2KK6YMZUQOMZ7",
+    "file": "_history/20041029055915-a62534499211.html",
+    "method": "quotation",
+    "sha256": "75d36ac7afd90a945c26046efdd446d9f00175831820be5b6f22368757a30ebd",
+    "source": "https://web.archive.org/web/20040514132238id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=227&rev=0"
+  },
+  "https://web.archive.org/web/20041029062109id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=230&rev=0": {
+    "cdx_sha1": "HFKZNWCAPIVH5WJC2VQZGQ7IUIEW5QGH",
+    "file": "_history/20041029062109-c70192fd840d.html",
+    "method": "quotation",
+    "sha256": "ba0ed394cbedf19b561da8421bc33150c65d389ca57fbfea0dbd061d73909031",
+    "source": "https://web.archive.org/web/20040514132303id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=230&rev=0"
+  },
+  "https://web.archive.org/web/20041029063655id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=235&rev=0": {
+    "cdx_sha1": "LFHSHQR3BQCAFW3PDPRNCHXL7UYY3ZHI",
+    "file": "_history/20041029063655-6caceb219854.html",
+    "method": "quotation",
+    "sha256": "21842b86340f6df99fd2304192bfd6439c75efcaf6213b7ad42919f54e287d0f",
+    "source": "https://web.archive.org/web/20040514133300id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=235&rev=0"
+  },
+  "https://web.archive.org/web/20041029070342id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=243&rev=0": {
+    "cdx_sha1": "FXL6BSJFMOD2BEDWGADZCPSZ7XKC2AB5",
+    "file": "_history/20041029070342-d768fc42096e.html",
+    "method": "quotation",
+    "sha256": "2732791f75de30236b7d406cfba18fe9875e77ccef68b3113d0f8d2d375d81e8",
+    "source": "https://web.archive.org/web/20040514130859id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=243&rev=0"
+  },
+  "https://web.archive.org/web/20041029072846id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=248&rev=0": {
+    "cdx_sha1": "HMEOYNPTS52FAC34ZMM36ZX4XGMUVHLF",
+    "file": "_history/20041029072846-a9fcb7d837e8.html",
+    "method": "quotation",
+    "sha256": "8ccb74809ea58d0082257567ac6aee230f312ce57139e5a64ec1130bf3f9de40",
+    "source": "https://web.archive.org/web/20040514131301id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=248&rev=0"
+  },
+  "https://web.archive.org/web/20041029080523id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=256&rev=0": {
+    "cdx_sha1": "GTD6SWL65V2GOQKGKUHE4KD7JVASZ4ZR",
+    "file": "_history/20041029080523-58a0a53d8718.html",
+    "method": "quotation",
+    "sha256": "6471923fe3c960266da4f44ef049227f033c4b9e12246b663f8aa7dcdb5fac56",
+    "source": "https://web.archive.org/web/20040516010916id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=256&rev=0"
+  },
+  "https://web.archive.org/web/20041029081536id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=264&rev=0": {
+    "cdx_sha1": "36JJ63IUI6IGR3WDVFXOJTHOYI26KK75",
+    "file": "_history/20041029081536-ef853edd9ca4.html",
+    "method": "quotation",
+    "sha256": "f333ddb749143c1cd028919877aec930e832f2d488d3793e3a3fc859f5ebc928",
+    "source": "https://web.archive.org/web/20040619064108id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=264&rev=0"
+  },
+  "https://web.archive.org/web/20041029090543id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=284&rev=0": {
+    "cdx_sha1": "4FOXAVZ5S7TDPZNJZ7MZDQPJDROD6JW7",
+    "file": "_history/20041029090543-0c5d231f0dc0.html",
+    "method": "quotation",
+    "sha256": "ef43bc307e198ec662b8dc24b5f054839fd335229210f30a69299bf8b7499b9b",
+    "source": "https://web.archive.org/web/20040619072712id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=284&rev=0"
+  },
+  "https://web.archive.org/web/20041029092853id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=291&rev=0": {
+    "cdx_sha1": "W4NFRZXDAFQAI7GS343D6ZEQ7HLJRZFN",
+    "file": "_history/20041029092853-3a71140c5451.html",
+    "method": "quotation",
+    "sha256": "06e4d6c8782e5ac0008b7a98f15c321dfb0814535df5ae5b83f65bc11da6bfd5",
+    "source": "https://web.archive.org/web/20040619063057id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=291&rev=0"
+  },
+  "https://web.archive.org/web/20041029094206id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=294&rev=0": {
+    "cdx_sha1": "OSTXGOAEI5NOUGMCE5CKEBR52NFU7AIP",
+    "file": "_history/20041029094206-7a48d472af01.html",
+    "method": "quotation",
+    "sha256": "72c28cdd03ff369828abaddf5b6fee687d5e06fffd11bed4c3a216a9b39e1a0b",
+    "source": "https://web.archive.org/web/20040619064558id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=294&rev=0"
+  },
+  "https://web.archive.org/web/20041029095008id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=298&rev=0": {
+    "cdx_sha1": "B6ZNS2NVSVKFXATLZ3FIZUGQXD3WY2D2",
+    "file": "_history/20041029095008-61a92ff95beb.html",
+    "method": "quotation",
+    "sha256": "b3908057fbcf433fe79847e628c2aef980fd8685cf94f7ae21bc0e0ac345516e",
+    "source": "https://web.archive.org/web/20040619070437id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=298&rev=0"
+  },
+  "https://web.archive.org/web/20041029100213id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=300&rev=0": {
+    "cdx_sha1": "UQ6YLFGIFM4LH2DK665OV4ALVJKD5E5T",
+    "file": "_history/20041029100213-0d734499f175.html",
+    "method": "quotation",
+    "sha256": "eb9cad71af515d51266d39730f6dea3ee7ae5a273a0b8ff252be648c4379cc1e",
+    "source": "https://web.archive.org/web/20040619072638id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=300&rev=0"
+  },
+  "https://web.archive.org/web/20041029102341id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=303&rev=0": {
+    "cdx_sha1": "J2JOVEGNRPAUXJB2BRRA7SF2CB7KHOJX",
+    "file": "_history/20041029102341-f4c70004e4b2.html",
+    "method": "quotation",
+    "sha256": "d6fbc63af42d9aad332dbbb3b88536b7cbe83db6a1ffd6e99b4f5c772c3372e1",
+    "source": "https://web.archive.org/web/20040619063627id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=303&rev=0"
+  },
+  "https://web.archive.org/web/20041029103110id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=310&rev=0": {
+    "cdx_sha1": "L6JHVLI46J6XGUIOK7UFKWB7PXNMPSXC",
+    "file": "_history/20041029103110-083f78fbdf01.html",
+    "method": "quotation",
+    "sha256": "9a793eafbaabb300338126bc2e0bab867c29b3d9a3a55ba6d625e45064234cbe",
+    "source": "https://web.archive.org/web/20040619064627id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=310&rev=0"
+  },
+  "https://web.archive.org/web/20041029105915id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=321&rev=0": {
+    "cdx_sha1": "Y4SL4PEIXPWTLF4HULB7AFDLJCV4IFGQ",
+    "file": "_history/20041029105915-2a243c416fdd.html",
+    "method": "quotation",
+    "sha256": "4ae5846c3c1c2bbe5a72b0c15f3f265b789e7148ea44bdfcdce5e0beb5311269",
+    "source": "https://web.archive.org/web/20040620161302id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=321&rev=0"
+  },
+  "https://web.archive.org/web/20041029110911id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=324&rev=0": {
+    "cdx_sha1": "X5Y4UPUUPGEGJDB3OTCGMLI6FHLFOIDU",
+    "file": "_history/20041029110911-37a6f7fcc560.html",
+    "method": "quotation",
+    "sha256": "89fdf6347c7ec269584829b57ae313b7e9ee5e8cccfe4124da299d0dabab8077",
+    "source": "https://web.archive.org/web/20040620161857id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=324&rev=0"
+  },
+  "https://web.archive.org/web/20041029111542id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=331&rev=0": {
+    "cdx_sha1": "SHNLHTVURNAR66MBUV7ZQZZ5HKKRD7I4",
+    "file": "_history/20041029111542-30e4f52d7f6d.html",
+    "method": "quotation",
+    "sha256": "55991eef8e312b8b7c18c1a1414444d383238be6ec75f80d0ebdd214bd86cadf",
+    "source": "https://web.archive.org/web/20040620155332id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=331&rev=0"
+  },
+  "https://web.archive.org/web/20041029112735id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=334&rev=0": {
+    "cdx_sha1": "XJXO5UOYFDVCKQVWE7XY27OKDGNQUKXG",
+    "file": "_history/20041029112735-478133dec797.html",
+    "method": "quotation",
+    "sha256": "d71ceca465be8b6d9863ced190ebe6183132939e09327604480b19264e304645",
+    "source": "https://web.archive.org/web/20040620155923id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=334&rev=0"
+  },
+  "https://web.archive.org/web/20041029113912id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=337&rev=0": {
+    "cdx_sha1": "JRNXY2WGURUPKCTMFOAYOD4LCJ6YUIB4",
+    "file": "_history/20041029113912-3df28d7dcd65.html",
+    "method": "quotation",
+    "sha256": "e76b1933c2d6cd074feab80c9281a6d16bbc03b532efb24b0ce7a29d86dffd34",
+    "source": "https://web.archive.org/web/20040620160526id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=337&rev=0"
+  },
+  "https://web.archive.org/web/20041029114259id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=342&rev=0": {
+    "cdx_sha1": "5YWZ7XK57MZTKCSMQPNLHNXL4ESCWA6Q",
+    "file": "_history/20041029114259-de9ef27c5c29.html",
+    "method": "quotation",
+    "sha256": "897c7e04644a0eccfaf963341a5fbd43a47b846a4a696bc788885727a26a83bf",
+    "source": "https://web.archive.org/web/20040620160738id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=342&rev=0"
+  },
+  "https://web.archive.org/web/20041122153056id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=8844&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041122153056-407de9f0250f.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041122153151id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9252&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041122153151-1eed04e39a68.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041123034050id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9252&L=0&=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041123034050-1bb010984662.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041123034113id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9367&L=0&=0": {
+    "cdx_sha1": "5XCT6LNGZEGOYTQEDIXALZ42VBSWPJX3",
+    "file": "_history/20041123034113-2639e0269d70.html",
+    "method": "matching_bytes",
+    "sha256": "1e83f3f0e8d65afdc51b0092916f9180ed7ff8ff739bd9c5c39fa35f58893b0a",
+    "source": "https://web.archive.org/web/20041123034149id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9367&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041123034145id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9252&L=0&no=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041123034145-95e790b12dde.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041123170441id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9449&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041123170441-6cc587a5ca3c.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041123170453id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9375&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041123170453-1f7a41a27a02.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041123170457id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9453&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041123170457-5396fbe30ed9.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041123170505id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9444&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041123170505-2824f2112483.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041123170509id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9459&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041123170509-0ac5edf0c8f1.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041123170513id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9488&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041123170513-6328f2c6463e.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041123170529id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9466&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041123170529-0171e56e72d0.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041123170541id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9493&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041123170541-863ac2ecf262.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041123170538id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9485&L=0&R=1&no=0"
+  },
+  "https://web.archive.org/web/20041124040946id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9545&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041124040946-c7ce05234e66.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041124040957id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9562&no=0"
+  },
+  "https://web.archive.org/web/20041124041009id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9512&cp=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041124041009-b8a2da4f8057.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041124041005id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9639&no=0"
+  },
+  "https://web.archive.org/web/20041124041013id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9512&L=0&R=1&no=0": {
+    "cdx_sha1": "NVUVOR7NEZOGZDD65UGW7IBTBVJYHJDP",
+    "file": "_history/20041124041013-7f3440084b48.html",
+    "method": "matching_bytes",
+    "sha256": "912545fc1306b9bb64061fd81ab03f01ba5a72753ee710c587cc533c6f847392",
+    "source": "https://web.archive.org/web/20041124041005id_/http://www.century.st:80/bbs/ibbsk.cgi?mode=al2&nam=9639&no=0"
+  },
+  "https://web.archive.org/web/20041124183646id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9375&L=0&=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183646-19512021f4a9.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183649id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9187&L=0&=0": {
+    "cdx_sha1": "QBC7Z2PI7H47NQFCI7OJ3KBLGAD4IRER",
+    "file": "_history/20041124183649-245698ac14a3.html",
+    "method": "matching_bytes",
+    "sha256": "5d3badd7fd9891b75d24ebc7d1bc273608d317435fb555e8522218fb3537f926",
+    "source": "https://web.archive.org/web/20041124183931id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9187&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183653id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9488&L=0&=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183653-d79290730450.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183702id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9449&L=0&=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183702-aab7bcddc849.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183719id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=8159&L=0&=0": {
+    "cdx_sha1": "PBSKU5JHUZERE225LUICMKFNQ5YL2FNP",
+    "file": "_history/20041124183719-a138cd6d49f5.html",
+    "method": "matching_bytes",
+    "sha256": "3e00e79bde44ed18dc5f7a43f231e1b73d55c05046cb262ff568255d04ccad61",
+    "source": "https://web.archive.org/web/20041124183926id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=8159&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183722id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9358&L=0&=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183722-28c0f99b410c.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183727id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9453&L=0&=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183727-1f2218a44e68.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183734id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183734-0955496de5ba.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183739id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9493&L=0&=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183739-feb24f7338e9.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183922id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=4021&L=0&no=0": {
+    "cdx_sha1": "V42D3HVF4AHHYCWXMO5VLY4HOBQDN43Q",
+    "file": "_history/20041124183922-5b3fed15c6c2.html",
+    "method": "matching_bytes",
+    "sha256": "872527ce999b45db102d485af9e15a7f1d046452040c489debc1568a8028e3b5",
+    "source": "https://web.archive.org/web/20041124183730id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=4021&L=0&=0"
+  },
+  "https://web.archive.org/web/20041124183934id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9358&L=0&no=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183934-f271dc647e02.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183938id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9375&L=0&no=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183938-c35c83e41e9f.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183942id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9449&L=0&no=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183942-a1b00a18d448.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183946id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9453&L=0&no=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183946-f3e7dca381d0.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183954id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9488&L=0&no=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183954-f728f70196b7.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124183958id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9493&L=0&no=0": {
+    "cdx_sha1": "R52NPOMJUNZT2DH3EWWNOC3JE66UZLSS",
+    "file": "_history/20041124183958-435b137003e9.html",
+    "method": "matching_bytes",
+    "sha256": "3488daa8124945494834c9a63bd27266066d9fd16bc98e2a896d0d370e0d96c0",
+    "source": "https://web.archive.org/web/20041124183950id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9459&L=0&no=0"
+  },
+  "https://web.archive.org/web/20041124184002id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9549&L=0&no=0": {
+    "cdx_sha1": "JRINJQMRO5QEATUSGULEVVDYVGBWJDI6",
+    "file": "_history/20041124184002-61e8ff3b0e11.html",
+    "method": "matching_bytes",
+    "sha256": "e7abb8d17e3d18c1e555c6860870e7577e3f5541d30374dbb0f6db0785cd708e",
+    "source": "https://web.archive.org/web/20041124183743id_/http://www.century.st:80/bbs/ibbsk.cgi?page=5&mode=al2&nam=9549&L=0&=0"
+  },
+  "https://web.archive.org/web/20041205092831id_/http://www.century.st:80/index.shtml": {
+    "cdx_sha1": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "file": "_history/20041205092831-fc0ce874de14.html",
+    "method": "matching_bytes",
+    "sha256": "b06355e5b05e9a17f40d4f81701bf36f000ad04a5f6e38f4589826975b185783",
+    "source": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/"
+  },
+  "https://web.archive.org/web/20041205182648id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=177&rev=0": {
+    "cdx_sha1": "QAIIRTOY5USLWOK5OR274FULV4N6WJ3N",
+    "file": "_history/20041205182648-3b4524198d88.html",
+    "method": "matching_bytes",
+    "sha256": "e9e2d14ba1d94af370e0e09fd5e979b1b12afaa466d5f5fe616f867f1d5ddc98",
+    "source": "https://web.archive.org/web/20041228062738id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=177&page=0&rev=0"
+  },
+  "https://web.archive.org/web/20041205184539id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=426&rev=0": {
+    "cdx_sha1": "A6WIRW6C4PTFYP3NV42MBKODHE7Q4JB6",
+    "file": "_history/20041205184539-5c21e8f00a40.html",
+    "method": "quotation",
+    "sha256": "57d8ccc79d754b1222b91ba023314827e0ed05be6003e0f3415d6d11f8de4657",
+    "source": "https://web.archive.org/web/20041029030942id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=426&rev=0"
+  },
+  "https://web.archive.org/web/20041209014559id_/http://www.century.st:80/fc/": {
+    "cdx_sha1": "N2TBVBK6HISC7OZHG76PLAGIATQJLLYH",
+    "file": "_history/20041209014559-2f40c0811640.html",
+    "method": "matching_bytes",
+    "sha256": "310c6523caba52f3ea5f8fae2e0fa4986782248a5e54883d8d3758fd24d5e949",
+    "source": "https://web.archive.org/web/20041205065356id_/http://www.century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20041209073928id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=431&rev=0": {
+    "cdx_sha1": "ACTV55NCCTMBNMGN7ZPP6VYR2CRYX4CK",
+    "file": "_history/20041209073928-e97416f9a867.html",
+    "method": "quotation",
+    "sha256": "f7365fde89979643c317eaa68a0ae3705dd7455b48f3b031ba0595f317d12a91",
+    "source": "https://web.archive.org/web/20041029031808id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=431&rev=0"
+  },
+  "https://web.archive.org/web/20041209075115id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=432&rev=0": {
+    "cdx_sha1": "RZZCRSZ4OXZC5NQIIQUZHGTOEWZXJXSN",
+    "file": "_history/20041209075115-2bbc95845f0f.html",
+    "method": "quotation",
+    "sha256": "833198daeabb808ea5e6909628d696810d1b8bb018716d1e9cad7fecaeeae207",
+    "source": "https://web.archive.org/web/20041029033148id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=432&rev=0"
+  },
+  "https://web.archive.org/web/20041209080044id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=434&rev=0": {
+    "cdx_sha1": "DUOOECXA2WNYYSIGPWGLK35ZWEHBFCJK",
+    "file": "_history/20041209080044-42d97a6c9888.html",
+    "method": "quotation",
+    "sha256": "943a9479367dbb107b74570b28378982b1b6b70a9430959c05db4da1d38b3b57",
+    "source": "https://web.archive.org/web/20041029231933id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=434&rev=0"
+  },
+  "https://web.archive.org/web/20041209083353id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=442&rev=0": {
+    "cdx_sha1": "HVZ56VUIYWCCTZD3H6NX47WYVWQZFCDE",
+    "file": "_history/20041209083353-1e1100ab0e2a.html",
+    "method": "quotation",
+    "sha256": "226e0a033811f6561b3076aa40fc647851d9df3835b2c6238c580e2702937b4e",
+    "source": "https://web.archive.org/web/20041029234226id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=442&rev=0"
+  },
+  "https://web.archive.org/web/20041209083816id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=447&rev=0": {
+    "cdx_sha1": "EIFJR2GCL2PGO7YARXV27F6MZCVWFTJV",
+    "file": "_history/20041209083816-daf483434e41.html",
+    "method": "quotation",
+    "sha256": "09e91d5136803221495ba4c446d302a626091ba4c11d9690d86abd8cf0cefbd0",
+    "source": "https://web.archive.org/web/20041029235035id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=447&rev=0"
+  },
+  "https://web.archive.org/web/20041209084440id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=450&rev=0": {
+    "cdx_sha1": "SHB43TFY6XUHTITRSVDC7CC6WO35F5R3",
+    "file": "_history/20041209084440-1d0e1a80a1d2.html",
+    "method": "quotation",
+    "sha256": "07216f3007edf730aad534d36abfeca29511180486f7af6221198c0222a1f217",
+    "source": "https://web.archive.org/web/20041030000446id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=450&rev=0"
+  },
+  "https://web.archive.org/web/20041209085705id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=453&rev=0": {
+    "cdx_sha1": "677DCHWM5PMTQ75VXD3VQVDYUKLAEM6K",
+    "file": "_history/20041209085705-ead67c277fa9.html",
+    "method": "quotation",
+    "sha256": "ccf894b337456545279cca64365a744ccc62c21b17ac580289d4808b1fa15db2",
+    "source": "https://web.archive.org/web/20041030004236id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=453&rev=0"
+  },
+  "https://web.archive.org/web/20041212123313id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=475&namber=475&rev=0&page=0": {
+    "cdx_sha1": "ASEFDMJNERMFMSP3D25QICL26DZWAAJT",
+    "file": "_history/20041212123313-884809ea2eb3.html",
+    "method": "matching_bytes",
+    "sha256": "8ef7bb82e79c327b1e83c90e06c8db1ff8dbb8cf5e32ab5179e379e6fcbfa23c",
+    "source": "https://web.archive.org/web/20041212140939id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=478&namber=475&rev=0&page=0"
+  },
+  "https://web.archive.org/web/20041212123829id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=479&namber=475&rev=0&page=0": {
+    "cdx_sha1": "ASEFDMJNERMFMSP3D25QICL26DZWAAJT",
+    "file": "_history/20041212123829-00097adc07f1.html",
+    "method": "matching_bytes",
+    "sha256": "8ef7bb82e79c327b1e83c90e06c8db1ff8dbb8cf5e32ab5179e379e6fcbfa23c",
+    "source": "https://web.archive.org/web/20041212140939id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=478&namber=475&rev=0&page=0"
+  },
+  "https://web.archive.org/web/20041212123941id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=477&namber=475&rev=0&page=0": {
+    "cdx_sha1": "ASEFDMJNERMFMSP3D25QICL26DZWAAJT",
+    "file": "_history/20041212123941-3d4f70e072b9.html",
+    "method": "matching_bytes",
+    "sha256": "8ef7bb82e79c327b1e83c90e06c8db1ff8dbb8cf5e32ab5179e379e6fcbfa23c",
+    "source": "https://web.archive.org/web/20041212140939id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=478&namber=475&rev=0&page=0"
+  },
+  "https://web.archive.org/web/20041212141616id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=476&namber=475&rev=0&page=0": {
+    "cdx_sha1": "ASEFDMJNERMFMSP3D25QICL26DZWAAJT",
+    "file": "_history/20041212141616-487de7825b8e.html",
+    "method": "matching_bytes",
+    "sha256": "8ef7bb82e79c327b1e83c90e06c8db1ff8dbb8cf5e32ab5179e379e6fcbfa23c",
+    "source": "https://web.archive.org/web/20041212140939id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=478&namber=475&rev=0&page=0"
+  },
+  "https://web.archive.org/web/20041221151303id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=199&rev=0": {
+    "cdx_sha1": "MDMKJOTUOMGRZWEAJVJKZEDTIAPFMZXV",
+    "file": "_history/20041221151303-035944f2c1aa.html",
+    "method": "quotation",
+    "sha256": "cb4c8ad15b26a2ee8f790f1b309d2ea2e2335ba7f86bc44be8994c901cefe852",
+    "source": "https://web.archive.org/web/20040514133658id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=199&rev=0"
+  },
+  "https://web.archive.org/web/20041221151412id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=121&rev=0": {
+    "cdx_sha1": "7HKGPK767ZEJOV4MQYXFMWD57F2ZRPXQ",
+    "file": "_history/20041221151412-d49b255fbfe4.html",
+    "method": "quotation",
+    "sha256": "223bfe18961d601e687956ec9446686620e30b48a852ccc9151659b9087e6b85",
+    "source": "https://web.archive.org/web/20041027202207id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=121&rev=0"
+  },
+  "https://web.archive.org/web/20041221151629id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=230&rev=0": {
+    "cdx_sha1": "HFKZNWCAPIVH5WJC2VQZGQ7IUIEW5QGH",
+    "file": "_history/20041221151629-ea4bb040a678.html",
+    "method": "quotation",
+    "sha256": "ba0ed394cbedf19b561da8421bc33150c65d389ca57fbfea0dbd061d73909031",
+    "source": "https://web.archive.org/web/20040514132303id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=230&rev=0"
+  },
+  "https://web.archive.org/web/20041221151718id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=284&rev=0": {
+    "cdx_sha1": "4FOXAVZ5S7TDPZNJZ7MZDQPJDROD6JW7",
+    "file": "_history/20041221151718-88e1e3846dc8.html",
+    "method": "quotation",
+    "sha256": "ef43bc307e198ec662b8dc24b5f054839fd335229210f30a69299bf8b7499b9b",
+    "source": "https://web.archive.org/web/20040619072712id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=284&rev=0"
+  },
+  "https://web.archive.org/web/20041221151842id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=256&rev=0": {
+    "cdx_sha1": "GTD6SWL65V2GOQKGKUHE4KD7JVASZ4ZR",
+    "file": "_history/20041221151842-f3d4962f4e0b.html",
+    "method": "quotation",
+    "sha256": "6471923fe3c960266da4f44ef049227f033c4b9e12246b663f8aa7dcdb5fac56",
+    "source": "https://web.archive.org/web/20040516010916id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=256&rev=0"
+  },
+  "https://web.archive.org/web/20041221151909id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=213&rev=0": {
+    "cdx_sha1": "WK32WETAGX6IJCKKL4T6NZIEWTQIDDQB",
+    "file": "_history/20041221151909-f5b5ff77c153.html",
+    "method": "quotation",
+    "sha256": "9cffd47091dd0461c8e0b40d07af6240a92dc42a49efd179fd40864ebdb81ee7",
+    "source": "https://web.archive.org/web/20040514131410id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=213&rev=0"
+  },
+  "https://web.archive.org/web/20041221151927id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=134&rev=0": {
+    "cdx_sha1": "LD7A7JEOL52PAH65TQ2SCMCHTA3N3UE7",
+    "file": "_history/20041221151927-edacada12411.html",
+    "method": "quotation",
+    "sha256": "0340f7961987ad61466ab7886542c73489e8bed3eea072d82e2e2762c318186b",
+    "source": "https://web.archive.org/web/20041027214556id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=134&rev=0"
+  },
+  "https://web.archive.org/web/20041221152058id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=243&rev=0": {
+    "cdx_sha1": "FXL6BSJFMOD2BEDWGADZCPSZ7XKC2AB5",
+    "file": "_history/20041221152058-41de27f2b225.html",
+    "method": "quotation",
+    "sha256": "2732791f75de30236b7d406cfba18fe9875e77ccef68b3113d0f8d2d375d81e8",
+    "source": "https://web.archive.org/web/20040514130859id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=243&rev=0"
+  },
+  "https://web.archive.org/web/20041221152159id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=104&rev=0": {
+    "cdx_sha1": "MA5SUMPRNUQO7KXFTDPYIJJBD34DWFBK",
+    "file": "_history/20041221152159-922194d0905c.html",
+    "method": "quotation",
+    "sha256": "b3c2646f52f8bce47be0e868dfaf1a429837682abaafd61bfcece8fd1113b057",
+    "source": "https://web.archive.org/web/20041028135440id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=104&rev=0"
+  },
+  "https://web.archive.org/web/20041221152238id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=291&rev=0": {
+    "cdx_sha1": "W4NFRZXDAFQAI7GS343D6ZEQ7HLJRZFN",
+    "file": "_history/20041221152238-4f8458884883.html",
+    "method": "quotation",
+    "sha256": "06e4d6c8782e5ac0008b7a98f15c321dfb0814535df5ae5b83f65bc11da6bfd5",
+    "source": "https://web.archive.org/web/20040619063057id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=291&rev=0"
+  },
+  "https://web.archive.org/web/20041221152419id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=233&rev=0": {
+    "cdx_sha1": "JBWCJLPOGS236DD2YZMM6C4A2PJ6OXMR",
+    "file": "_history/20041221152419-b9891d7b15f0.html",
+    "method": "quotation",
+    "sha256": "b4424cd09c728e7dbee1ba6b1a765aa10a559b90f22bd7874a8eca8a5e43ed0e",
+    "source": "https://web.archive.org/web/20041029063350id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=233&rev=0"
+  },
+  "https://web.archive.org/web/20041221152431id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=264&rev=0": {
+    "cdx_sha1": "36JJ63IUI6IGR3WDVFXOJTHOYI26KK75",
+    "file": "_history/20041221152431-d71969dcfb02.html",
+    "method": "quotation",
+    "sha256": "f333ddb749143c1cd028919877aec930e832f2d488d3793e3a3fc859f5ebc928",
+    "source": "https://web.archive.org/web/20040619064108id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=264&rev=0"
+  },
+  "https://web.archive.org/web/20041221152621id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=204&rev=0": {
+    "cdx_sha1": "M6I7WIAKD4BPLBPBXCUDBVKFJLTCMCYK",
+    "file": "_history/20041221152621-e80e00c4e012.html",
+    "method": "quotation",
+    "sha256": "fc8cacc21cea8a921febd8694245f20ed370318aa468923ea6a1d358129ec9cf",
+    "source": "https://web.archive.org/web/20041029045707id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=204&rev=0"
+  },
+  "https://web.archive.org/web/20041221152758id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=124&rev=0": {
+    "cdx_sha1": "NUJHPZN7WKO3BBQR254HQ2BC3KTLLYIE",
+    "file": "_history/20041221152758-fe0a9d10d65f.html",
+    "method": "quotation",
+    "sha256": "40a4988072aa9797ed57f6c35929b1d587a18a9aec33883b57cb060c94de54a5",
+    "source": "https://web.archive.org/web/20041027203708id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=124&rev=0"
+  },
+  "https://web.archive.org/web/20041221152814id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=175&rev=0": {
+    "cdx_sha1": "EN7QLJBKRR7VV3DSVX56J7ZPHJETUIZ7",
+    "file": "_history/20041221152814-49ebbcd14117.html",
+    "method": "quotation",
+    "sha256": "d3ead242dbb6e0ac9d47127ab51bac513ff26b0eb4d4c07675978fb975f6bae7",
+    "source": "https://web.archive.org/web/20041029035725id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=175&rev=0"
+  },
+  "https://web.archive.org/web/20041221152817id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=248&rev=0": {
+    "cdx_sha1": "HMEOYNPTS52FAC34ZMM36ZX4XGMUVHLF",
+    "file": "_history/20041221152817-e02203926b30.html",
+    "method": "quotation",
+    "sha256": "8ccb74809ea58d0082257567ac6aee230f312ce57139e5a64ec1130bf3f9de40",
+    "source": "https://web.archive.org/web/20040514131301id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=248&rev=0"
+  },
+  "https://web.archive.org/web/20041221152922id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=127&rev=0": {
+    "cdx_sha1": "C3FWBXZZCNU4FNBKOFOE55M7YNOJO6UW",
+    "file": "_history/20041221152922-72ba50dd595d.html",
+    "method": "quotation",
+    "sha256": "aa8f5fdff0b0182f9f10a97d1d1533baee95bbaf421b28043146e3e77421aeaa",
+    "source": "https://web.archive.org/web/20041027204144id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=127&rev=0"
+  },
+  "https://web.archive.org/web/20041221152950id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=235&rev=0": {
+    "cdx_sha1": "LFHSHQR3BQCAFW3PDPRNCHXL7UYY3ZHI",
+    "file": "_history/20041221152950-ab82e5b2c87f.html",
+    "method": "quotation",
+    "sha256": "21842b86340f6df99fd2304192bfd6439c75efcaf6213b7ad42919f54e287d0f",
+    "source": "https://web.archive.org/web/20040514133300id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=235&rev=0"
+  },
+  "https://web.archive.org/web/20041221153044id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=144&rev=0": {
+    "cdx_sha1": "2O3G5J2TK57Y4BMHXGOHGJSGVEJINWWH",
+    "file": "_history/20041221153044-0ff82b56e5fc.html",
+    "method": "quotation",
+    "sha256": "806a8b55845967c7d98453f0a9fa7690bcb86deb16c064287a952f2c483bbc75",
+    "source": "https://web.archive.org/web/20041027220425id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=144&rev=0"
+  },
+  "https://web.archive.org/web/20041221153231id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=224&rev=0": {
+    "cdx_sha1": "36V5WWPYQRFK4G3VV23TMRHH5H2MI2XP",
+    "file": "_history/20041221153231-fd7a006c94b0.html",
+    "method": "quotation",
+    "sha256": "5f222bc8c550fc3fc77d6064453971d530eb4842be81261538f8856a010018d6",
+    "source": "https://web.archive.org/web/20040514131040id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=224&rev=0"
+  },
+  "https://web.archive.org/web/20041221153255id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=206&rev=0": {
+    "cdx_sha1": "VN7H3MFBVIAED5YWWXKV7WYBKSPZ7BDC",
+    "file": "_history/20041221153255-6e0131871eb0.html",
+    "method": "quotation",
+    "sha256": "dbc4611388ae09f7813cd6f84bcb824522dae951d07746d266cf5424759fcbe2",
+    "source": "https://web.archive.org/web/20040514133350id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=206&rev=0"
+  },
+  "https://web.archive.org/web/20041221153536id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=208&rev=0": {
+    "cdx_sha1": "BHQRFUK32SSI5G25WVGNH37TVW3H6PKR",
+    "file": "_history/20041221153536-179430c4c5f3.html",
+    "method": "quotation",
+    "sha256": "4481f453f3762357bdd0318c9018768bb35197027ba236cc81e6a41d30fc1265",
+    "source": "https://web.archive.org/web/20040514133755id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=208&rev=0"
+  },
+  "https://web.archive.org/web/20041221153612id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=255&rev=0": {
+    "cdx_sha1": "SU5ADCITXERICKUGZIXUZPPT4UBSB5VJ",
+    "file": "_history/20041221153612-03b3a4fb156f.html",
+    "method": "quotation",
+    "sha256": "b4af15a687a19e941d356b2f082180f4ce7931b5d52e61d58f818288e8fa5dfe",
+    "source": "https://web.archive.org/web/20041029075530id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=255&rev=0"
+  },
+  "https://web.archive.org/web/20041221153916id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=119&rev=0": {
+    "cdx_sha1": "FPKRQK5JQUG47RRV2Q7VD3WELJT3TL4Z",
+    "file": "_history/20041221153916-bede734b9406.html",
+    "method": "quotation",
+    "sha256": "750e113c74770811936bd2ef1f769370e3d4f1f137920e176b309aef9052ef63",
+    "source": "https://web.archive.org/web/20041027201705id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=119&rev=0"
+  },
+  "https://web.archive.org/web/20041221154005id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=129&rev=0": {
+    "cdx_sha1": "ATSZCWYEFECQ6ER3MYSXDCZRIWHCDFRY",
+    "file": "_history/20041221154005-f060d79bad37.html",
+    "method": "quotation",
+    "sha256": "6916e715c89aa211348c945b59c4d83a7ef1d97052c970ec11dbbe6048490466",
+    "source": "https://web.archive.org/web/20041027204711id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=129&rev=0"
+  },
+  "https://web.archive.org/web/20041221154036id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=241&rev=0": {
+    "cdx_sha1": "2UWKUDQEKW6PNBONAXFBGFELAJOH6M3O",
+    "file": "_history/20041221154036-0e33cfef6711.html",
+    "method": "quotation",
+    "sha256": "6e1553d3210ae4de0eabd483804da7800a380df6a463ec32e32855548c879ea0",
+    "source": "https://web.archive.org/web/20041029065525id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=241&rev=0"
+  },
+  "https://web.archive.org/web/20041222060148id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=52&rev=0": {
+    "cdx_sha1": "5AH2YSU5KT4I7SUIDCZQPWQ6DBXCJM3J",
+    "file": "_history/20041222060148-09a959256ac5.html",
+    "method": "quotation",
+    "sha256": "d1db3a9be8b3099d0661d990d90de91b447e931664e5a2458b0146567b8effe8",
+    "source": "https://web.archive.org/web/20041030010824id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=52&rev=0"
+  },
+  "https://web.archive.org/web/20041222060252id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=300&rev=0": {
+    "cdx_sha1": "UQ6YLFGIFM4LH2DK665OV4ALVJKD5E5T",
+    "file": "_history/20041222060252-8e7d91583200.html",
+    "method": "quotation",
+    "sha256": "eb9cad71af515d51266d39730f6dea3ee7ae5a273a0b8ff252be648c4379cc1e",
+    "source": "https://web.archive.org/web/20040619072638id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=300&rev=0"
+  },
+  "https://web.archive.org/web/20041222060818id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=324&rev=0": {
+    "cdx_sha1": "X5Y4UPUUPGEGJDB3OTCGMLI6FHLFOIDU",
+    "file": "_history/20041222060818-12504c5a8ecf.html",
+    "method": "quotation",
+    "sha256": "89fdf6347c7ec269584829b57ae313b7e9ee5e8cccfe4124da299d0dabab8077",
+    "source": "https://web.archive.org/web/20040620161857id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=324&rev=0"
+  },
+  "https://web.archive.org/web/20041222060822id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=294&rev=0": {
+    "cdx_sha1": "OSTXGOAEI5NOUGMCE5CKEBR52NFU7AIP",
+    "file": "_history/20041222060822-77b9f9249160.html",
+    "method": "quotation",
+    "sha256": "72c28cdd03ff369828abaddf5b6fee687d5e06fffd11bed4c3a216a9b39e1a0b",
+    "source": "https://web.archive.org/web/20040619064558id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=294&rev=0"
+  },
+  "https://web.archive.org/web/20041222060958id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=83&rev=0": {
+    "cdx_sha1": "TACVRCWXOKXPD5NQZ7ICDSKFGMNXCEWC",
+    "file": "_history/20041222060958-a8af8c662d6c.html",
+    "method": "quotation",
+    "sha256": "8d31f1d63a9f8428915bbf35df56b03dedd32d908c94d3f090c8828d27177781",
+    "source": "https://web.archive.org/web/20041030020557id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=83&rev=0"
+  },
+  "https://web.archive.org/web/20041222062232id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=310&rev=0": {
+    "cdx_sha1": "L6JHVLI46J6XGUIOK7UFKWB7PXNMPSXC",
+    "file": "_history/20041222062232-104bfb531996.html",
+    "method": "quotation",
+    "sha256": "9a793eafbaabb300338126bc2e0bab867c29b3d9a3a55ba6d625e45064234cbe",
+    "source": "https://web.archive.org/web/20040619064627id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=310&rev=0"
+  },
+  "https://web.archive.org/web/20041222062257id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=81&rev=0": {
+    "cdx_sha1": "RXD6KE2JQK2CJGJSR45Y7ON2AF37V42T",
+    "file": "_history/20041222062257-55370ddcfe3c.html",
+    "method": "quotation",
+    "sha256": "e057d5395dd805b47288eb79990cc80c470f86d5e6eeb3544ef47fc9928d0efb",
+    "source": "https://web.archive.org/web/20041030015614id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=81&rev=0"
+  },
+  "https://web.archive.org/web/20041222062701id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=321&rev=0": {
+    "cdx_sha1": "Y4SL4PEIXPWTLF4HULB7AFDLJCV4IFGQ",
+    "file": "_history/20041222062701-9eb3aa8ccec0.html",
+    "method": "quotation",
+    "sha256": "4ae5846c3c1c2bbe5a72b0c15f3f265b789e7148ea44bdfcdce5e0beb5311269",
+    "source": "https://web.archive.org/web/20040620161302id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=321&rev=0"
+  },
+  "https://web.archive.org/web/20041222062826id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=299&rev=0": {
+    "cdx_sha1": "IUBNU2WSOKWELXB7RL5OQTQRRMKVMBZO",
+    "file": "_history/20041222062826-93ab0d4f573d.html",
+    "method": "quotation",
+    "sha256": "3169425966a659d5159d38bf8b8e63b0778602eadbdbe0bf95ce254d77c081e0",
+    "source": "https://web.archive.org/web/20041029095539id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=299&rev=0"
+  },
+  "https://web.archive.org/web/20041225155348id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=300&namber=300&rev=1": {
+    "cdx_sha1": "E44PCKDLAOFFJICT7UUJWFHMV775BY56",
+    "file": "_history/20041225155348-9e13d8dc490a.html",
+    "method": "matching_bytes",
+    "sha256": "52ca6ddc1db7f85b8641300d19fbc16304930ecc91b6f17639320661bb0a98ca",
+    "source": "https://web.archive.org/web/20050110121350id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=300&namber=300&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155404id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=322&namber=320&rev=1": {
+    "cdx_sha1": "PUPKDKJBJWLASFHVWQYH5Z55T4YBGPLM",
+    "file": "_history/20041225155404-a90153b38a97.html",
+    "method": "matching_bytes",
+    "sha256": "630a75ed20eef2eebcfe245668d9066feb2b0757d8712491afc2f7bceb2d55fe",
+    "source": "https://web.archive.org/web/20050110121536id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=322&namber=320&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155409id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=325&namber=324&rev=1": {
+    "cdx_sha1": "ENBK6WEZHVQ2LCTQ6EJC3E4RTACQC2DJ",
+    "file": "_history/20041225155409-62be3aa01bf5.html",
+    "method": "matching_bytes",
+    "sha256": "c34a2dac5754a62385a2c4f56409c1ac4c6a2421ecaa3005d2305b20dc2c6002",
+    "source": "https://web.archive.org/web/20050110121355id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=325&namber=324&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155425id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=312&namber=310&rev=1": {
+    "cdx_sha1": "K6FZUARB4INQ46H2CISE6WNBUCZPJU5F",
+    "file": "_history/20041225155425-b0a8084b121e.html",
+    "method": "matching_bytes",
+    "sha256": "b80fec1c706d6071caa135c02600be1cb05b5673c88a350c4e10bfaf6f1cfbfc",
+    "source": "https://web.archive.org/web/20050110121444id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=312&namber=310&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155432id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=304&namber=303&rev=1": {
+    "cdx_sha1": "YOQSURGJBRAZLC5VOADRTK4WSZCPVXQU",
+    "file": "_history/20041225155432-0e6131408fc1.html",
+    "method": "matching_bytes",
+    "sha256": "100568cad6a1a8fa490fce0817afaa2feef62d54067521535bc8612423e10b4f",
+    "source": "https://web.archive.org/web/20050110121612id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=304&namber=303&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155509id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=299&namber=299&rev=1": {
+    "cdx_sha1": "FN2JBFUQ6ZSQGP46Q2JDUWBAAAPQFNRR",
+    "file": "_history/20041225155509-a22fcad3f5e3.html",
+    "method": "matching_bytes",
+    "sha256": "bfef2a12017eecf3da4a6194b93c9c6f9c049c7ed4bc1159a90e3d383767cbf3",
+    "source": "https://web.archive.org/web/20050110121539id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=299&namber=299&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155528id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=326&namber=324&rev=1": {
+    "cdx_sha1": "H5BB5FDRVEEQDFKNY5J6OF2OKWO3QYID",
+    "file": "_history/20041225155528-42d8422ac22e.html",
+    "method": "matching_bytes",
+    "sha256": "c2250af30ea5c4c35c909c46baa92b16eb3060eded5d143d70c5d80bf02d7077",
+    "source": "https://web.archive.org/web/20050110121428id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=326&namber=324&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155548id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=327&namber=320&rev=1": {
+    "cdx_sha1": "UFMROOD3NF4CUMNZ2PIE3VDEXDIC4M6E",
+    "file": "_history/20041225155548-599f61920b85.html",
+    "method": "matching_bytes",
+    "sha256": "946d690320611df15ad1a08d172014761599e8507b4f891162bdd5f9bdb5eb8b",
+    "source": "https://web.archive.org/web/20050110121406id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=327&namber=320&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155557id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=287&namber=284&rev=1": {
+    "cdx_sha1": "GBBTB4I3IDSLBI47DLAY7AQ4C7SENTC2",
+    "file": "_history/20041225155557-27e1bbaff3c3.html",
+    "method": "matching_bytes",
+    "sha256": "2723b3b58bf7d3ca43b9eccb74fd6800eb915700f4927c091559d745261f314f",
+    "source": "https://web.archive.org/web/20050110121630id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=287&namber=284&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041225155604id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=298&namber=298&rev=1": {
+    "cdx_sha1": "ICM6YTKMNHFCNNARLKH3EBBA3TZ4MESZ",
+    "file": "_history/20041225155604-78041d94fc0b.html",
+    "method": "matching_bytes",
+    "sha256": "60f866db84002b7151142fdda384ddfb827805b79f801773caf453589a477856",
+    "source": "https://web.archive.org/web/20050110121547id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=298&namber=298&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041227144405id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=454&namber=453&rev=1": {
+    "cdx_sha1": "ZJYSAFOYIQZXBDLX7FVO4RLEMDDDZ6TK",
+    "file": "_history/20041227144405-197b3102f5cf.html",
+    "method": "quotation",
+    "sha256": "40f122ab424572984fa6368f955252ace7e8ca9c1873fbe1fb876eea6da00eaa",
+    "source": "https://web.archive.org/web/20041111231814id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=454&namber=453&rev=1"
+  },
+  "https://web.archive.org/web/20041227144436id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=58&namber=58&rev=1": {
+    "cdx_sha1": "7QANQCYJCGYNQD5SP72TUFVZDTNGM6QA",
+    "file": "_history/20041227144436-e0f5b21a0dff.html",
+    "method": "matching_bytes",
+    "sha256": "65347751e137dc063daf275ef695fee60868adf721589a2372a288c08e49b5d5",
+    "source": "https://web.archive.org/web/20041227144540id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=62&namber=58&rev=1"
+  },
+  "https://web.archive.org/web/20041227144444id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=458&namber=458&rev=1": {
+    "cdx_sha1": "NEB4E76OWB23B5F45GCBLWAYRS3BHPIN",
+    "file": "_history/20041227144444-18dd2f1d866f.html",
+    "method": "quotation",
+    "sha256": "844eb42c705f73f7a8ce8de00b3606f1d7f15c92426fb656c1f8218f1287cc25",
+    "source": "https://web.archive.org/web/20041221153113id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=458&namber=458&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041227144447id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=461&namber=455&rev=1": {
+    "cdx_sha1": "BP5Q7LTZPSRT7WFHAPKDPJWLKYOXNCGJ",
+    "file": "_history/20041227144447-32e27f194a2d.html",
+    "method": "quotation",
+    "sha256": "bbdf32c83bea8bfb7b872c782621a7878b5ca6474e6e51cf9818ce4615cb7c95",
+    "source": "https://web.archive.org/web/20041227144430id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=461&namber=455&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041227144455id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=60&namber=58&rev=1": {
+    "cdx_sha1": "7QANQCYJCGYNQD5SP72TUFVZDTNGM6QA",
+    "file": "_history/20041227144455-908bac66a5f8.html",
+    "method": "matching_bytes",
+    "sha256": "65347751e137dc063daf275ef695fee60868adf721589a2372a288c08e49b5d5",
+    "source": "https://web.archive.org/web/20041227144540id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=62&namber=58&rev=1"
+  },
+  "https://web.archive.org/web/20041227144459id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=450&namber=450&rev=1": {
+    "cdx_sha1": "HMDYQLZ5GUZ5OX4LNOMGBP7ILSAQ7GT4",
+    "file": "_history/20041227144459-8e1d3dd8b036.html",
+    "method": "quotation",
+    "sha256": "ba6d1db210da05b12448081f839b960141c35d811de434ca37256290a4bc22ab",
+    "source": "https://web.archive.org/web/20041112213625id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=450&namber=450&rev=1"
+  },
+  "https://web.archive.org/web/20041227144507id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=466&namber=466&rev=1&page=0": {
+    "cdx_sha1": "IX6BFS56AEO5CI2P2J3FEPHNAASF5W54",
+    "file": "_history/20041227144507-9e32cedffbee.html",
+    "method": "quotation",
+    "sha256": "056d9ee3a8cccf320c674d217a8840ce8adb118dcf93612b4c94ec4db67806e9",
+    "source": "https://web.archive.org/web/20041212140006id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=466&namber=466&rev=1"
+  },
+  "https://web.archive.org/web/20041227144520id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=463&namber=460&rev=1": {
+    "cdx_sha1": "T6TLBJ2MXMJFQYA2TWQXD6LB4QUWDUOG",
+    "file": "_history/20041227144520-b41da828b530.html",
+    "method": "quotation",
+    "sha256": "5230be117884cc8620a8139061189b2b9ad3c18d9562d4c7442f3267b8cfd841",
+    "source": "https://web.archive.org/web/20041227144451id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=463&namber=460&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20041227144537id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=452&namber=450&rev=1": {
+    "cdx_sha1": "AZXNV533FMLLYZJMXR56BXU43YZW3QVK",
+    "file": "_history/20041227144537-fb4a71de5c6a.html",
+    "method": "quotation",
+    "sha256": "53d1625653407ae8898bf8dee86d55f4f24d2384ad3c4c0d2df4ca5b8ff6142e",
+    "source": "https://web.archive.org/web/20041111230517id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=452&namber=450&rev=1"
+  },
+  "https://web.archive.org/web/20041227144612id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=447&namber=447&rev=1": {
+    "cdx_sha1": "4CDFU3GRKPTLR4YXFHF2N72GZ76VZOCU",
+    "file": "_history/20041227144612-b003781fa1e2.html",
+    "method": "quotation",
+    "sha256": "6ab0bad4f8d7ff3a4c9f23c0bcf2236be56484359e3a355981b42a88da24d1db",
+    "source": "https://web.archive.org/web/20041112022603id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=447&namber=447&rev=1"
+  },
+  "https://web.archive.org/web/20041227144628id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=449&namber=447&rev=1": {
+    "cdx_sha1": "5QX2QKGBNC5NETCDHIQEK235WDJ6VUM2",
+    "file": "_history/20041227144628-45fd72d727fd.html",
+    "method": "quotation",
+    "sha256": "6ae25f9120fc0250219df48130e1cc9630236339462c44e244d5124e27e44735",
+    "source": "https://web.archive.org/web/20041112044535id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=449&namber=447&rev=1"
+  },
+  "https://web.archive.org/web/20041228062353id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=400&rev=0": {
+    "cdx_sha1": "LUNMX3N6HTXFANL5LUB3DY3TN4ANVAWP",
+    "file": "_history/20041228062353-c2d41a299be6.html",
+    "method": "quotation",
+    "sha256": "3bfa518e49480fb0a1b064f9e6638f806e4f8f3a9b3e0d3287835a46bdcf034b",
+    "source": "https://web.archive.org/web/20041029020444id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=400&rev=0"
+  },
+  "https://web.archive.org/web/20041228062406id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=75&namber=74&rev=1": {
+    "cdx_sha1": "R3JEYLZWRZSEVZDNIMKWGVTKWS7I3L25",
+    "file": "_history/20041228062406-5535cdd6ad1a.html",
+    "method": "matching_bytes",
+    "sha256": "1bd948a1768eea88d784be045d6b86a2c97e03c6fc1a55359b31facce40423b0",
+    "source": "https://web.archive.org/web/20041228062445id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=78&namber=74&rev=1"
+  },
+  "https://web.archive.org/web/20041228062410id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=417&rev=0": {
+    "cdx_sha1": "HNZWVOTI7K2GXUVNJ2RC2H5TRSPIAFAU",
+    "file": "_history/20041228062410-31ac18d1b2da.html",
+    "method": "quotation",
+    "sha256": "d3ca37a1b7b41bb008d5569003722c5006d1a6d6b3ad629cf07e95325706cd05",
+    "source": "https://web.archive.org/web/20041029024112id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=417&rev=0"
+  },
+  "https://web.archive.org/web/20041228062439id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=74&namber=74&rev=1": {
+    "cdx_sha1": "R3JEYLZWRZSEVZDNIMKWGVTKWS7I3L25",
+    "file": "_history/20041228062439-da1c7533bbbd.html",
+    "method": "matching_bytes",
+    "sha256": "1bd948a1768eea88d784be045d6b86a2c97e03c6fc1a55359b31facce40423b0",
+    "source": "https://web.archive.org/web/20041228062445id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=78&namber=74&rev=1"
+  },
+  "https://web.archive.org/web/20041228062452id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=394&rev=0": {
+    "cdx_sha1": "THWIPIPQMA3KKJSQ7GD5DMTPRT4JOB4J",
+    "file": "_history/20041228062452-e8a180d3ac29.html",
+    "method": "quotation",
+    "sha256": "1d4104920637f3592c7d38c7328c8b91213132e309c9af56544dc733998f91d7",
+    "source": "https://web.archive.org/web/20041029003647id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=394&rev=0"
+  },
+  "https://web.archive.org/web/20041228062455id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=346&rev=0": {
+    "cdx_sha1": "Y4XB6FVPUQNSHFJ6JNOO4A4ENL4ABQLO",
+    "file": "_history/20041228062455-a0d159c5b322.html",
+    "method": "quotation",
+    "sha256": "cbeaea168a23f2502a176f7d6a49ef5448762c096c86bf9b56d7ef2773b4bf15",
+    "source": "https://web.archive.org/web/20040813115242id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=346&rev=0"
+  },
+  "https://web.archive.org/web/20041228062505id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=343&rev=0": {
+    "cdx_sha1": "FQKNDWD653LVGG7PWCELCFRIYLCULYSN",
+    "file": "_history/20041228062505-61bdb84ccc7d.html",
+    "method": "quotation",
+    "sha256": "0418cfb654ffef77960e2c3ebc9343ff0cab36a461ea2c03180e755e7371030a",
+    "source": "https://web.archive.org/web/20041028230948id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=343&rev=0"
+  },
+  "https://web.archive.org/web/20041228062509id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=342&rev=0": {
+    "cdx_sha1": "5YWZ7XK57MZTKCSMQPNLHNXL4ESCWA6Q",
+    "file": "_history/20041228062509-fcfa302cbc3b.html",
+    "method": "quotation",
+    "sha256": "897c7e04644a0eccfaf963341a5fbd43a47b846a4a696bc788885727a26a83bf",
+    "source": "https://web.archive.org/web/20040620160738id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=342&rev=0"
+  },
+  "https://web.archive.org/web/20041228062550id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=399&rev=0": {
+    "cdx_sha1": "K6B44YUKRCZEJAA6LNVYM2VZ6UYXKMDF",
+    "file": "_history/20041228062550-c6764e137314.html",
+    "method": "quotation",
+    "sha256": "dd0ff91ff7836ea1674642e0b51e8ed38a3137d0220a3cf29f88a6916ea7c426",
+    "source": "https://web.archive.org/web/20041029004644id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=399&rev=0"
+  },
+  "https://web.archive.org/web/20041228062553id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=79&namber=74&rev=1": {
+    "cdx_sha1": "R3JEYLZWRZSEVZDNIMKWGVTKWS7I3L25",
+    "file": "_history/20041228062553-46911f9a7bbb.html",
+    "method": "matching_bytes",
+    "sha256": "1bd948a1768eea88d784be045d6b86a2c97e03c6fc1a55359b31facce40423b0",
+    "source": "https://web.archive.org/web/20041228062445id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=78&namber=74&rev=1"
+  },
+  "https://web.archive.org/web/20041228062559id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=390&rev=0": {
+    "cdx_sha1": "2DLSRMSJCHFWUVRUJEBD6C5U4FZEMXBT",
+    "file": "_history/20041228062559-0e6b7a08418c.html",
+    "method": "quotation",
+    "sha256": "efeb01afb310c459e4410f459a2bd82aef60264591d7262621bfa7aa937b51a4",
+    "source": "https://web.archive.org/web/20041029003133id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=390&rev=0"
+  },
+  "https://web.archive.org/web/20041228062603id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=419&rev=0": {
+    "cdx_sha1": "T36RUTHOOKSXVMY4BUDAXU6VCEHLT26Z",
+    "file": "_history/20041228062603-c93d0857abc8.html",
+    "method": "quotation",
+    "sha256": "011aea7cb7f4f3be1a21146e3d881fb99f0740bde8127efc860a4ba7a1de34ce",
+    "source": "https://web.archive.org/web/20041029025136id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=419&rev=0"
+  },
+  "https://web.archive.org/web/20041228062606id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=9&namber=9&rev=1": {
+    "cdx_sha1": "GABTHZ7J5AVGLVHGUYRREN7HHTZOVHMP",
+    "file": "_history/20041228062606-2bf657a32e4f.html",
+    "method": "matching_bytes",
+    "sha256": "44e62c775b29c9aeab7f3a3d0b4b1f02d2c17a604083c5eee01f8571a540d354",
+    "source": "https://web.archive.org/web/20041227144544id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=70&namber=9&rev=1"
+  },
+  "https://web.archive.org/web/20041228062610id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=76&namber=74&rev=1": {
+    "cdx_sha1": "R3JEYLZWRZSEVZDNIMKWGVTKWS7I3L25",
+    "file": "_history/20041228062610-f6942b9e92c2.html",
+    "method": "matching_bytes",
+    "sha256": "1bd948a1768eea88d784be045d6b86a2c97e03c6fc1a55359b31facce40423b0",
+    "source": "https://web.archive.org/web/20041228062445id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=78&namber=74&rev=1"
+  },
+  "https://web.archive.org/web/20041228062623id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=334&rev=0": {
+    "cdx_sha1": "XJXO5UOYFDVCKQVWE7XY27OKDGNQUKXG",
+    "file": "_history/20041228062623-5299dda8a908.html",
+    "method": "quotation",
+    "sha256": "d71ceca465be8b6d9863ced190ebe6183132939e09327604480b19264e304645",
+    "source": "https://web.archive.org/web/20040620155923id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=334&rev=0"
+  },
+  "https://web.archive.org/web/20041228062627id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=348&rev=0": {
+    "cdx_sha1": "GDSDVYNRGYCATJI25VINJETNTLKYCVPE",
+    "file": "_history/20041228062627-6f9bdb10d0a6.html",
+    "method": "quotation",
+    "sha256": "ab7997b805227c77cac278b06d55a3a6ffd84cff6e34bf337809ff7733bc20d0",
+    "source": "https://web.archive.org/web/20040813114619id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=348&rev=0"
+  },
+  "https://web.archive.org/web/20041228062631id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=351&rev=0": {
+    "cdx_sha1": "TSPWFRVOW6QDZGMOMYI4GJHT6CY24AQR",
+    "file": "_history/20041228062631-5455bbb39bfd.html",
+    "method": "quotation",
+    "sha256": "f5173463921f14887e9ff1f2b80660148c850008bee80fc1a1894895df104163",
+    "source": "https://web.archive.org/web/20040813115320id_/http://century.st:80/bbs2/cf.cgi?mode=all&namber=351&rev=0"
+  },
+  "https://web.archive.org/web/20041228062634id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=337&rev=0": {
+    "cdx_sha1": "JRNXY2WGURUPKCTMFOAYOD4LCJ6YUIB4",
+    "file": "_history/20041228062634-2f8ecea7faf3.html",
+    "method": "quotation",
+    "sha256": "e76b1933c2d6cd074feab80c9281a6d16bbc03b532efb24b0ce7a29d86dffd34",
+    "source": "https://web.archive.org/web/20040620160526id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=337&rev=0"
+  },
+  "https://web.archive.org/web/20041228062639id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=358&rev=0": {
+    "cdx_sha1": "V3GLUM7Q4P7JCV6MBA2RGLAZY6QJVZEG",
+    "file": "_history/20041228062639-dd9acaa2b7ef.html",
+    "method": "quotation",
+    "sha256": "b9e1cdc0203d9c2f473e5d29c2c928d68ab1b5109069f66cbd01504ccfac50b3",
+    "source": "https://web.archive.org/web/20041029000305id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=358&rev=0"
+  },
+  "https://web.archive.org/web/20041228062646id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=407&rev=0": {
+    "cdx_sha1": "I6DMEBZCH5UBJBFCJSY3K5JUXSHECXFS",
+    "file": "_history/20041228062646-720962ac1e16.html",
+    "method": "quotation",
+    "sha256": "d82e11b2d6aa9df09739c60d5194243c34b424776a13286eebca8dbb8a3bc55d",
+    "source": "https://web.archive.org/web/20041029021927id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=407&rev=0"
+  },
+  "https://web.archive.org/web/20041228062651id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=412&rev=0": {
+    "cdx_sha1": "QMQYPXVZQ6I3LVRXDU33MP7AISTAZDYR",
+    "file": "_history/20041228062651-8f9505761fb1.html",
+    "method": "quotation",
+    "sha256": "78418b959b9e80cc5a0711319332c8f0b1c28209a1a43dba5942f28c94a599f8",
+    "source": "https://web.archive.org/web/20041029023235id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=412&rev=0"
+  },
+  "https://web.archive.org/web/20041228062655id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=77&namber=74&rev=1": {
+    "cdx_sha1": "R3JEYLZWRZSEVZDNIMKWGVTKWS7I3L25",
+    "file": "_history/20041228062655-8c3a16a1672c.html",
+    "method": "matching_bytes",
+    "sha256": "1bd948a1768eea88d784be045d6b86a2c97e03c6fc1a55359b31facce40423b0",
+    "source": "https://web.archive.org/web/20041228062445id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=78&namber=74&rev=1"
+  },
+  "https://web.archive.org/web/20041228062719id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=368&rev=0": {
+    "cdx_sha1": "EH5RGBSVHJHTYER43R2X6FJEI6XLZ63K",
+    "file": "_history/20041228062719-7ff1b8e9f9bf.html",
+    "method": "quotation",
+    "sha256": "9a7847b0b15310e58639fd04040a9399b5fd3a727951ae84cdf450deeb80ed70",
+    "source": "https://web.archive.org/web/20041029001157id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&namber=368&rev=0"
+  },
+  "https://web.archive.org/web/20041228222346id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=473&namber=472&rev=1&page=0": {
+    "cdx_sha1": "USCOCVJFCWZBLSKKBJSF26EQ22QGOSFD",
+    "file": "_history/20041228222346-d4d415c6a5fe.html",
+    "method": "quotation",
+    "sha256": "76e38dfb1f2adcbd724d633e332fafc0025b508b567b9f7d4a939634455ed271",
+    "source": "https://web.archive.org/web/20041212135423id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=473&namber=472&rev=1"
+  },
+  "https://web.archive.org/web/20041228222358id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=470&namber=469&rev=1&page=0": {
+    "cdx_sha1": "26FDK7LSSORSPPPHIAVJ6BV2RTT3OABJ",
+    "file": "_history/20041228222358-161ca0ac4cba.html",
+    "method": "quotation",
+    "sha256": "e942cfeb674dc1e6e6712a1156889c7cb51a06ff902b95a6f92ce4ef8ae14fca",
+    "source": "https://web.archive.org/web/20041212142210id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=470&namber=469&rev=1"
+  },
+  "https://web.archive.org/web/20041228222406id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=472&namber=472&rev=1&page=0": {
+    "cdx_sha1": "75YU74EULD4YKEEMUJAJAYH5L7G6F56Y",
+    "file": "_history/20041228222406-b227e897052d.html",
+    "method": "quotation",
+    "sha256": "e4ffc68b13dec6994d4b9d137aef91169ef6584f4506d935b0a739b07802972c",
+    "source": "https://web.archive.org/web/20041212142756id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=472&namber=472&rev=1"
+  },
+  "https://web.archive.org/web/20041228222413id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=474&namber=472&rev=1&page=0": {
+    "cdx_sha1": "2AMRUK7J25BL2OSJBE2WMCKTWWSTPADZ",
+    "file": "_history/20041228222413-a80e85ae7093.html",
+    "method": "quotation",
+    "sha256": "8410efd1ae196b4065b251e52d0ba46a307cf3e60370c2c3f3b4368c1a796046",
+    "source": "https://web.archive.org/web/20041212142318id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=474&namber=472&rev=1"
+  },
+  "https://web.archive.org/web/20041228222441id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=469&namber=469&rev=1&page=0": {
+    "cdx_sha1": "VWSFRNCDOFLJB346Q2AXFCBQJRFKVS2X",
+    "file": "_history/20041228222441-c9ef359aa2ea.html",
+    "method": "quotation",
+    "sha256": "94decf0b551f0d9179587a464dbd3b03d7092b7ceb1c8ad71aed121c8cc015d7",
+    "source": "https://web.archive.org/web/20041212135942id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=469&namber=469&rev=1"
+  },
+  "https://web.archive.org/web/20050110121300id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=297&namber=294&rev=1&page=0": {
+    "cdx_sha1": "JJADA55BSKWERCSD5PJGMWYUGL7HEHSK",
+    "file": "_history/20050110121300-8522f7a9674f.html",
+    "method": "quotation",
+    "sha256": "2613ad56e86ca1a7b17fb9a028ee7ae47d632b039c482bf4001dea5c79159884",
+    "source": "https://web.archive.org/web/20041225155333id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=297&namber=294&rev=1"
+  },
+  "https://web.archive.org/web/20050110121321id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=288&namber=284&rev=1&page=0": {
+    "cdx_sha1": "BXCYGYHBEXHP7L5MLZVGW5EZNMCBS4MQ",
+    "file": "_history/20050110121321-88c34744d51a.html",
+    "method": "quotation",
+    "sha256": "c664653fd98edd9b3e4f7ab783b6c58a49728d2860b4e4431eeb5e6ff20b46be",
+    "source": "https://web.archive.org/web/20041225155600id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=288&namber=284&rev=1"
+  },
+  "https://web.archive.org/web/20050110121440id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=308&namber=303&rev=1&page=0": {
+    "cdx_sha1": "KSL2BCZFK7T2UAVKXDPTJABVPHQA6SFN",
+    "file": "_history/20050110121440-f4e9cd7a84c0.html",
+    "method": "quotation",
+    "sha256": "e06c63a8bd8763e6fb91d1d6ed76315c60c93b82f7d404f285ab05f7ade0c857",
+    "source": "https://web.archive.org/web/20041225155440id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=308&namber=303&rev=1"
+  },
+  "https://web.archive.org/web/20050110121450id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=295&namber=294&rev=1&page=0": {
+    "cdx_sha1": "HRPTZ5IAHTXWBNNAPBNTIVIHKZJ3UNE4",
+    "file": "_history/20050110121450-904c46139c63.html",
+    "method": "matching_bytes",
+    "sha256": "f6635219fd3926e8805d96e9fd407cf7cbc45de8523719758ed11f4239b22374",
+    "source": "https://web.archive.org/web/20041225155344id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=295&namber=294&rev=1"
+  },
+  "https://web.archive.org/web/20050110121457id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=310&namber=310&rev=1&page=0": {
+    "cdx_sha1": "U2PDFAU4677CUU7RLU36B62CIYBYGHJI",
+    "file": "_history/20050110121457-bd2b9c8e037f.html",
+    "method": "quotation",
+    "sha256": "8302c9a70cfc815b0cbab6e8cc461156ad80ed044b976f77e3563febff12269c",
+    "source": "https://web.archive.org/web/20041225155400id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=310&namber=310&rev=1"
+  },
+  "https://web.archive.org/web/20050110121501id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=324&namber=324&rev=1&page=0": {
+    "cdx_sha1": "PGKWTPJ4BGLRDM34GHD62JUEGF5SAPS7",
+    "file": "_history/20050110121501-09d028c74888.html",
+    "method": "quotation",
+    "sha256": "69faa0773a174520913ffeb835bf3ae21aff9c890f34cc81f4fcf74f12309e55",
+    "source": "https://web.archive.org/web/20041225155445id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=324&namber=324&rev=1"
+  },
+  "https://web.archive.org/web/20050110121506id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=301&namber=300&rev=1&page=0": {
+    "cdx_sha1": "INDHNGGCQSIHRL5Y2I472CGVUPYEFH4P",
+    "file": "_history/20050110121506-cda703ed6c97.html",
+    "method": "matching_bytes",
+    "sha256": "01c989b6d7e3ad2254a47aeb8db678944f8c21290d662f45935c543fe619f799",
+    "source": "https://web.archive.org/web/20041225155505id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=301&namber=300&rev=1"
+  },
+  "https://web.archive.org/web/20050110121513id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=291&namber=291&rev=1&page=0": {
+    "cdx_sha1": "RAY4FH7NVF6XHB3U4L3BR7M3C27DQGK3",
+    "file": "_history/20050110121513-c33bca0a7a0a.html",
+    "method": "matching_bytes",
+    "sha256": "c5c38c90c6f2548281ffa134fb0c0dee27d231560e59ef5d43024abc25b0cad4",
+    "source": "https://web.archive.org/web/20041225155324id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=291&namber=291&rev=1"
+  },
+  "https://web.archive.org/web/20050110121517id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=323&namber=321&rev=1&page=0": {
+    "cdx_sha1": "GQL4B6ZAZUE2IAVCO252JNBX43MHUUVH",
+    "file": "_history/20050110121517-74899ead2334.html",
+    "method": "matching_bytes",
+    "sha256": "64fdc2d35c6ecdc68c4d8bf16f5a27c5751146c8f28395f9d84e26c56eee954d",
+    "source": "https://web.archive.org/web/20041225155305id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=323&namber=321&rev=1"
+  },
+  "https://web.archive.org/web/20050110121543id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=284&namber=284&rev=1&page=0": {
+    "cdx_sha1": "ERK3KTW2SYFO3REFNTRYOT65PUMLRU27",
+    "file": "_history/20050110121543-0c96f14a9049.html",
+    "method": "quotation",
+    "sha256": "6dca31bf857d0fc870e1d15fe48bd12a68dd8cd58bf260988b2868b73fbe32e3",
+    "source": "https://web.archive.org/web/20041225155249id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=284&namber=284&rev=1"
+  },
+  "https://web.archive.org/web/20050110121551id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=307&namber=299&rev=1&page=0": {
+    "cdx_sha1": "QKLYWWSYQL7ZNETONIQLGNJSQPPSQJ2B",
+    "file": "_history/20050110121551-12977553143f.html",
+    "method": "quotation",
+    "sha256": "b88e44f0577c8bbcd7f7345d6c0d08200c7252a77dde022b42c2ceca4abc4bca",
+    "source": "https://web.archive.org/web/20041225155521id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=307&namber=299&rev=1"
+  },
+  "https://web.archive.org/web/20050110121602id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=290&namber=284&rev=1&page=0": {
+    "cdx_sha1": "Z726CGTTACKASEK4KNMRF3EPTST5DR2C",
+    "file": "_history/20050110121602-9f9b07a792aa.html",
+    "method": "quotation",
+    "sha256": "669a4f429ce1ebefa698c57cc1909c5660340cea0e9156ee15da292bb71880c3",
+    "source": "https://web.archive.org/web/20041225155553id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=290&namber=284&rev=1"
+  },
+  "https://web.archive.org/web/20050110121618id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=306&namber=303&rev=1&page=0": {
+    "cdx_sha1": "U7N7HFIKSSWQ43ZC4VCO6KUB63KYSA5C",
+    "file": "_history/20050110121618-4f7c32686081.html",
+    "method": "quotation",
+    "sha256": "3499cc69a80143d1cbb449f26b24f2f915b84667560b88d9b643f08466700ced",
+    "source": "https://web.archive.org/web/20041225155428id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=306&namber=303&rev=1"
+  },
+  "https://web.archive.org/web/20050110121643id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=303&namber=303&rev=1&page=0": {
+    "cdx_sha1": "CQG47XJQBQZEKDG7BLPX4HVOCIE7FTWD",
+    "file": "_history/20050110121643-afab720d1322.html",
+    "method": "quotation",
+    "sha256": "7b48b5a76ad6793bf196a42127279dfbbb123fb5a3afe4aeac044d5f2264e606",
+    "source": "https://web.archive.org/web/20041225155513id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=303&namber=303&rev=1"
+  },
+  "https://web.archive.org/web/20050110121656id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=320&namber=320&rev=1&page=0": {
+    "cdx_sha1": "ADMJA2B7FURBM3VMCQLVB5XPWBMUBA5G",
+    "file": "_history/20050110121656-d87c33a5caf3.html",
+    "method": "quotation",
+    "sha256": "d8097152bfcef8efa089acf081c8fc2ce0540faf653ec08facf081b9febf8e32",
+    "source": "https://web.archive.org/web/20041225155517id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=320&namber=320&rev=1"
+  },
+  "https://web.archive.org/web/20050110121730id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=305&namber=303&rev=1&page=0": {
+    "cdx_sha1": "NQS3TRE763HQCU2YBSNJZJ6G6KKNRBXA",
+    "file": "_history/20050110121730-1994e9912709.html",
+    "method": "matching_bytes",
+    "sha256": "b332d86e2741c95b3acee4fcfe2fe7259b700f905f782d48b199feda8bf59bd1",
+    "source": "https://web.archive.org/web/20041225155416id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=305&namber=303&rev=1"
+  },
+  "https://web.archive.org/web/20050110121733id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=289&namber=284&rev=1&page=0": {
+    "cdx_sha1": "4M2WIEQFHKYBHEGXFDRQJ7WGUVU3NDXO",
+    "file": "_history/20050110121733-7d0b951cbb17.html",
+    "method": "quotation",
+    "sha256": "62e91b84a5206e6552f27bb00cc267e57121724388503b954a69983a1ad5f080",
+    "source": "https://web.archive.org/web/20041225155257id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=289&namber=284&rev=1"
+  },
+  "https://web.archive.org/web/20050110201113id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=333&namber=331&rev=1&page=0": {
+    "cdx_sha1": "YFEHL6XWA4SDV3JJ5VK5DREGKO56OGNQ",
+    "file": "_history/20050110201113-dc569231cd07.html",
+    "method": "quotation",
+    "sha256": "99ddc3b11c98c43a01b75476119bd064dc7e3aab6fa3ef1e8082657f8b9d2898",
+    "source": "https://web.archive.org/web/20041225155453id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=333&namber=331&rev=1"
+  },
+  "https://web.archive.org/web/20050110201147id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=334&namber=334&rev=1&page=0": {
+    "cdx_sha1": "KCVTP2LPD236TLZHL27RUBZYID7KZN2G",
+    "file": "_history/20050110201147-f13a5a1ea806.html",
+    "method": "quotation",
+    "sha256": "1a706c7d10ebe8b441f8b94ced0ce0a88cbd18bc7ba6873c850747e350223bcf",
+    "source": "https://web.archive.org/web/20041225155500id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=334&namber=334&rev=1"
+  },
+  "https://web.archive.org/web/20050110201152id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=341&namber=334&rev=1&page=0": {
+    "cdx_sha1": "7IFCX6ULGMTFKKXL3XT27JRCATO36S6N",
+    "file": "_history/20050110201152-d5b6d81dfecd.html",
+    "method": "quotation",
+    "sha256": "f91cec7c5121a73ed8f466a41c0bf245360d558b3f837a78abf4e103d544fdb2",
+    "source": "https://web.archive.org/web/20041226083002id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=341&namber=334&rev=1"
+  },
+  "https://web.archive.org/web/20050110201215id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=331&namber=331&rev=1&page=0": {
+    "cdx_sha1": "DDJ5LYJIOQKBQLYIODTEGY53SPAR4PYP",
+    "file": "_history/20050110201215-af3cec7dd08e.html",
+    "method": "matching_bytes",
+    "sha256": "14e2a7b6fc140d9c945a64f8fd11a961861e126ce634ea6740cd99d376189c63",
+    "source": "https://web.archive.org/web/20041225155449id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=331&namber=331&rev=1"
+  },
+  "https://web.archive.org/web/20050110201219id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=336&namber=334&rev=1&page=0": {
+    "cdx_sha1": "CNVCMFEY7KL34TQPOFHGOEGO7LGPFX37",
+    "file": "_history/20050110201219-c2d6a7999356.html",
+    "method": "quotation",
+    "sha256": "cb2741c365e49f2da66a9beb3a77dfe1ee8794e32855847bbd585835fab46b15",
+    "source": "https://web.archive.org/web/20041226082844id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=336&namber=334&rev=1"
+  },
+  "https://web.archive.org/web/20050110201223id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=340&namber=334&rev=1&page=0": {
+    "cdx_sha1": "ACVTP6P2LLNPQKCIHKQKRPASGVVSMLWR",
+    "file": "_history/20050110201223-55c502181298.html",
+    "method": "quotation",
+    "sha256": "99e73cf577cbc8b520a5b050e22b4a8d5bf77376ad477ac1e2b984af92269236",
+    "source": "https://web.archive.org/web/20041226083005id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=340&namber=334&rev=1"
+  },
+  "https://web.archive.org/web/20050110201227id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=328&namber=320&rev=1&page=0": {
+    "cdx_sha1": "4YNKHIWY4KHPEFXP2P5HQ6PII3MHJIVL",
+    "file": "_history/20050110201227-f79a08678ffc.html",
+    "method": "quotation",
+    "sha256": "77e7211c8c733b38e78420b2ba7d1bd67187b8b5dd7921cfffd757a0b1568778",
+    "source": "https://web.archive.org/web/20041225155537id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=328&namber=320&rev=1"
+  },
+  "https://web.archive.org/web/20050110201250id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=329&namber=324&rev=1&page=0": {
+    "cdx_sha1": "TVQAJ5HWKDV6A7MNTKSNBBBM6PXVQTSW",
+    "file": "_history/20050110201250-241b7fb746d0.html",
+    "method": "quotation",
+    "sha256": "d54a9176b100e85d846a0ad1eba778b32ba68b7d68951e01322c9e2f6f25468a",
+    "source": "https://web.archive.org/web/20041225155413id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=329&namber=324&rev=1"
+  },
+  "https://web.archive.org/web/20050110202608id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=351&namber=351&rev=1&page=0": {
+    "cdx_sha1": "7QAYOLLXDH5FS3SW754A7H3TULL3PZ2G",
+    "file": "_history/20050110202608-19f80c2af842.html",
+    "method": "quotation",
+    "sha256": "872859c942ecf25777c320794608bd63709237995023e26e96d25b7c5c6eeaa0",
+    "source": "https://web.archive.org/web/20041226082746id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=351&namber=351&rev=1"
+  },
+  "https://web.archive.org/web/20050110202632id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=369&namber=368&rev=1&page=0": {
+    "cdx_sha1": "CFVSQQQ5FKP2EKZVFCU63BYSCUD2S52Q",
+    "file": "_history/20050110202632-8f24562cb737.html",
+    "method": "quotation",
+    "sha256": "cecdc1b22eda476eb940c65fa65fad92e295dcd813cbd9f60075b2b55769dc16",
+    "source": "https://web.archive.org/web/20041226083009id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=369&namber=368&rev=1"
+  },
+  "https://web.archive.org/web/20050110202754id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=349&namber=348&rev=1&page=0": {
+    "cdx_sha1": "ASVCZREFU4DH47S2UEFSYUGHYYE44SKM",
+    "file": "_history/20050110202754-867c2c44f5de.html",
+    "method": "quotation",
+    "sha256": "9158fd0f445c448deb86998cc611ad0c912376a26bf7ec617625070be70f9ccd",
+    "source": "https://web.archive.org/web/20041226082852id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=349&namber=348&rev=1"
+  },
+  "https://web.archive.org/web/20050110202759id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=361&namber=358&rev=1&page=0": {
+    "cdx_sha1": "SAMTEIS24UJ6S3AETUUH53XPOUGLFASS",
+    "file": "_history/20050110202759-3becb22be775.html",
+    "method": "quotation",
+    "sha256": "348edc7cf79bb0d8ce929cf149613344557ec1c36c53d1ae0973021d754b60a6",
+    "source": "https://web.archive.org/web/20041226082820id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=361&namber=358&rev=1"
+  },
+  "https://web.archive.org/web/20050110202853id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=347&namber=346&rev=1&page=0": {
+    "cdx_sha1": "GUSEICQMNJ3RMBUD4BZVLG657TDF37V3",
+    "file": "_history/20050110202853-c9d4edd634ce.html",
+    "method": "quotation",
+    "sha256": "2ca0462075224e43779a76438e06020f32fda58e4a8d2a3007a669df7d0350b0",
+    "source": "https://web.archive.org/web/20041226082840id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=347&namber=346&rev=1"
+  },
+  "https://web.archive.org/web/20050110202913id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=350&namber=348&rev=1&page=0": {
+    "cdx_sha1": "2M7PMLCIF7YQC3ONQLBHNAQV7ULNTJ63",
+    "file": "_history/20050110202913-ef7f898fd84c.html",
+    "method": "quotation",
+    "sha256": "5126b66b960114a3d420b078ef87263605c86aab861c13a4da5a4c1f96b75f93",
+    "source": "https://web.archive.org/web/20041226082857id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=350&namber=348&rev=1"
+  },
+  "https://web.archive.org/web/20050110202952id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=343&namber=343&rev=1&page=0": {
+    "cdx_sha1": "7SSJCURCXACVB5KVYLN5QFBQRY4WADWB",
+    "file": "_history/20050110202952-c28e36a99730.html",
+    "method": "matching_bytes",
+    "sha256": "cb349171a49bfd1ea974d847af7bf6702e872f34238131086b068f164cf265c7",
+    "source": "https://web.archive.org/web/20041226082924id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=343&namber=343&rev=1"
+  },
+  "https://web.archive.org/web/20050110203004id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=352&namber=351&rev=1&page=0": {
+    "cdx_sha1": "UE67KTLM7W3XPSZXFZBNWM7XOLTIRPKN",
+    "file": "_history/20050110203004-e802bd65113f.html",
+    "method": "quotation",
+    "sha256": "da5f2f48ad808a87dff0afcfc4f481c3a6b0e1a64ce51ed8d84b9e9dcbb97eb7",
+    "source": "https://web.archive.org/web/20041226082916id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=352&namber=351&rev=1"
+  },
+  "https://web.archive.org/web/20050110203028id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=348&namber=348&rev=1&page=0": {
+    "cdx_sha1": "UGSUA2JU44H26QO4OPEY25CJVB7GG47K",
+    "file": "_history/20050110203028-71dcdc983865.html",
+    "method": "quotation",
+    "sha256": "4de4a1999228bd8915a1d2e73bd3b286ad752a4e0a354bdd6bb7fbe7ecb0294f",
+    "source": "https://web.archive.org/web/20041226082848id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=348&namber=348&rev=1"
+  },
+  "https://web.archive.org/web/20050110203036id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=353&namber=348&rev=1&page=0": {
+    "cdx_sha1": "6YLSN7TVSMCPBFWQHMMV6DFFKXKBPPPS",
+    "file": "_history/20050110203036-10de236a101a.html",
+    "method": "quotation",
+    "sha256": "ccdb77da74406fbf79da2bb8564272b9502ee8cc8383a6e1a0a136e0fa77c202",
+    "source": "https://web.archive.org/web/20041226082901id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=353&namber=348&rev=1"
+  },
+  "https://web.archive.org/web/20050110203053id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=354&namber=351&rev=1&page=0": {
+    "cdx_sha1": "4DRUXJWKDYQVEVE35QBEEAAJWSOEL7JC",
+    "file": "_history/20050110203053-0eb13806edaf.html",
+    "method": "quotation",
+    "sha256": "a4f75fa1a3d1f2e2bf318387863cb18cd0989d784b413356c399b4f4b1200f91",
+    "source": "https://web.archive.org/web/20041226082905id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=354&namber=351&rev=1"
+  },
+  "https://web.archive.org/web/20050110203058id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=378&namber=358&rev=1&page=0": {
+    "cdx_sha1": "MW2PGXVHJBVCY2ND73RMSN2SMWEM5YFF",
+    "file": "_history/20050110203058-d8d73f588576.html",
+    "method": "quotation",
+    "sha256": "f1f475f774fa16b10f0323217285fb65d549171618a178d44313181f4057c3bd",
+    "source": "https://web.archive.org/web/20041226083021id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=378&namber=358&rev=1"
+  },
+  "https://web.archive.org/web/20050110203112id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=368&namber=368&rev=1&page=0": {
+    "cdx_sha1": "6EKOEPCQABDZCX2YUB2RK6MUOGOPJRAX",
+    "file": "_history/20050110203112-d231b2461a20.html",
+    "method": "quotation",
+    "sha256": "692d0dd561bdee31b60c460f580cdd97306b244b6440f3d3aecf2eec9971bca7",
+    "source": "https://web.archive.org/web/20041226082829id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=368&namber=368&rev=1"
+  },
+  "https://web.archive.org/web/20050111061212id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=396&namber=398&rev=1&page=0": {
+    "cdx_sha1": "BNX3AA5FB5TY33BSWDJGGSUONFQYJQJD",
+    "file": "_history/20050111061212-9952dc8526c1.html",
+    "method": "matching_bytes",
+    "sha256": "4ca80bf4307112c4a58bf7b3fbb44d76a9341ac51cb0c491c743c264e250e68a",
+    "source": "https://web.archive.org/web/20050111061626id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=397&namber=398&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061220id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=424&namber=425&rev=1&page=0": {
+    "cdx_sha1": "QSPZSUCJAXG423DGP7RB6LDPAZUKDJAK",
+    "file": "_history/20050111061220-50a5326ab19a.html",
+    "method": "matching_bytes",
+    "sha256": "2ea0227356f1e476d7335b63f6e413d25954df64adb1395cd2c210948198c8d4",
+    "source": "https://web.archive.org/web/20050111061559id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=423&namber=425&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061234id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=427&namber=430&rev=1&page=0": {
+    "cdx_sha1": "6HXVDFY6ZUDGQBGTVDNFLMUNYBDW7JUI",
+    "file": "_history/20050111061234-d61f101c7347.html",
+    "method": "matching_bytes",
+    "sha256": "4200dbbaf06f41ecb2e3d519b710552f3565b4d54b09e4ec45f1beec7fae5ba1",
+    "source": "https://web.archive.org/web/20050111061458id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=426&namber=430&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061258id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=410&namber=411&rev=1&page=0": {
+    "cdx_sha1": "TMBJXKC2GSGET5FRWENLJYDORNW7LVQN",
+    "file": "_history/20050111061258-eb24ef4e217e.html",
+    "method": "matching_bytes",
+    "sha256": "3dd16ebbadbeea40cef9876923f4b6466ff4180424d148503badc2f406f674a4",
+    "source": "https://web.archive.org/web/20050111061402id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=407&namber=411&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061302id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=386&namber=389&rev=1&page=10": {
+    "cdx_sha1": "YEZEHJAC2EJ4BWVF6H6HLACP474ZQCCK",
+    "file": "_history/20050111061302-407d970208cc.html",
+    "method": "matching_bytes",
+    "sha256": "090b52ed4ded5bef2e6c4f1977f6acff9432369b28cf88aa0cd956f19acd2142",
+    "source": "https://web.archive.org/web/20050111061538id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=388&namber=389&rev=1&page=10"
+  },
+  "https://web.archive.org/web/20050111061306id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=414&namber=416&rev=1&page=0": {
+    "cdx_sha1": "7GUFELHNSJJYRYPXGT6RLAZYLL4AVQHM",
+    "file": "_history/20050111061306-3b23ebb85144.html",
+    "method": "matching_bytes",
+    "sha256": "de3626fe085fa0ca1a6304c80c0caeaba10eeb40c49d0282c883e51704094ad4",
+    "source": "https://web.archive.org/web/20050111061634id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=413&namber=416&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061311id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=398&namber=398&rev=1&page=0": {
+    "cdx_sha1": "BNX3AA5FB5TY33BSWDJGGSUONFQYJQJD",
+    "file": "_history/20050111061311-b1a2c11e9b4d.html",
+    "method": "matching_bytes",
+    "sha256": "4ca80bf4307112c4a58bf7b3fbb44d76a9341ac51cb0c491c743c264e250e68a",
+    "source": "https://web.archive.org/web/20050111061626id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=397&namber=398&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061315id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=409&namber=411&rev=1&page=0": {
+    "cdx_sha1": "TMBJXKC2GSGET5FRWENLJYDORNW7LVQN",
+    "file": "_history/20050111061315-daa88da874b8.html",
+    "method": "matching_bytes",
+    "sha256": "3dd16ebbadbeea40cef9876923f4b6466ff4180424d148503badc2f406f674a4",
+    "source": "https://web.archive.org/web/20050111061402id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=407&namber=411&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061335id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=390&namber=393&rev=1&page=0": {
+    "cdx_sha1": "LBSXGAMG6XW6SMJMCOTSXHOSVZ77LPSA",
+    "file": "_history/20050111061335-101f555c0175.html",
+    "method": "matching_bytes",
+    "sha256": "7d78e392b91bcd8c20d721e1a5489bbb00102f4e9ee0e2f1f4a3cb0253580493",
+    "source": "https://web.archive.org/web/20050111061407id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=392&namber=393&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061338id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=418&namber=422&rev=1&page=0": {
+    "cdx_sha1": "E6GA52MJ7MXKL4SZQ4EQQ5F7GPOQFU6X",
+    "file": "_history/20050111061338-bc6cac62b3d7.html",
+    "method": "matching_bytes",
+    "sha256": "4560939311b835fb68379e92423d4d881fbdba15f4221f0dbac933d0a3c4d640",
+    "source": "https://web.archive.org/web/20050111061622id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=417&namber=422&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061342id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=393&namber=393&rev=1&page=0": {
+    "cdx_sha1": "LBSXGAMG6XW6SMJMCOTSXHOSVZ77LPSA",
+    "file": "_history/20050111061342-f536a2764c1f.html",
+    "method": "matching_bytes",
+    "sha256": "7d78e392b91bcd8c20d721e1a5489bbb00102f4e9ee0e2f1f4a3cb0253580493",
+    "source": "https://web.archive.org/web/20050111061407id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=392&namber=393&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061346id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=395&namber=398&rev=1&page=0": {
+    "cdx_sha1": "BNX3AA5FB5TY33BSWDJGGSUONFQYJQJD",
+    "file": "_history/20050111061346-9e01591b0a75.html",
+    "method": "matching_bytes",
+    "sha256": "4ca80bf4307112c4a58bf7b3fbb44d76a9341ac51cb0c491c743c264e250e68a",
+    "source": "https://web.archive.org/web/20050111061626id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=397&namber=398&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061350id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=394&namber=398&rev=1&page=0": {
+    "cdx_sha1": "BNX3AA5FB5TY33BSWDJGGSUONFQYJQJD",
+    "file": "_history/20050111061350-57b924fe5e23.html",
+    "method": "matching_bytes",
+    "sha256": "4ca80bf4307112c4a58bf7b3fbb44d76a9341ac51cb0c491c743c264e250e68a",
+    "source": "https://web.archive.org/web/20050111061626id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=397&namber=398&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061354id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=412&namber=416&rev=1&page=0": {
+    "cdx_sha1": "7GUFELHNSJJYRYPXGT6RLAZYLL4AVQHM",
+    "file": "_history/20050111061354-4c786c4e7aa7.html",
+    "method": "matching_bytes",
+    "sha256": "de3626fe085fa0ca1a6304c80c0caeaba10eeb40c49d0282c883e51704094ad4",
+    "source": "https://web.archive.org/web/20050111061634id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=413&namber=416&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061358id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=400&namber=403&rev=1&page=0": {
+    "cdx_sha1": "4YSU2SHM5FD4PSJVRBQO5VIJC5QHSF4T",
+    "file": "_history/20050111061358-7c742b7d6575.html",
+    "method": "matching_bytes",
+    "sha256": "5749363a8d274e85860956344b6008ac9c0a8904fa7ae4acb03718a10d36715e",
+    "source": "https://web.archive.org/web/20050111061522id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=402&namber=403&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061410id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=408&namber=408&rev=1&page=0": {
+    "cdx_sha1": "KU3J4JAIBC62YJDRLACSFZRLKFL2B5AI",
+    "file": "_history/20050111061410-098c731a0235.html",
+    "method": "matching_bytes",
+    "sha256": "df1e162158acbb6ffd6bbfe69e4714b58c899a8a29c3f1eab812d502bd6efbcc",
+    "source": "https://web.archive.org/web/20050111061609id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=399&namber=408&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061414id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=406&namber=408&rev=1&page=0": {
+    "cdx_sha1": "KU3J4JAIBC62YJDRLACSFZRLKFL2B5AI",
+    "file": "_history/20050111061414-d37df32475b7.html",
+    "method": "matching_bytes",
+    "sha256": "df1e162158acbb6ffd6bbfe69e4714b58c899a8a29c3f1eab812d502bd6efbcc",
+    "source": "https://web.archive.org/web/20050111061609id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=399&namber=408&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061430id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=416&namber=416&rev=1&page=0": {
+    "cdx_sha1": "7GUFELHNSJJYRYPXGT6RLAZYLL4AVQHM",
+    "file": "_history/20050111061430-b2f773e04c01.html",
+    "method": "matching_bytes",
+    "sha256": "de3626fe085fa0ca1a6304c80c0caeaba10eeb40c49d0282c883e51704094ad4",
+    "source": "https://web.archive.org/web/20050111061634id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=413&namber=416&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061446id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=422&namber=422&rev=1&page=0": {
+    "cdx_sha1": "E6GA52MJ7MXKL4SZQ4EQQ5F7GPOQFU6X",
+    "file": "_history/20050111061446-eb4a7c9de72a.html",
+    "method": "matching_bytes",
+    "sha256": "4560939311b835fb68379e92423d4d881fbdba15f4221f0dbac933d0a3c4d640",
+    "source": "https://web.archive.org/web/20050111061622id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=417&namber=422&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061447id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=425&namber=425&rev=1&page=0": {
+    "cdx_sha1": "QSPZSUCJAXG423DGP7RB6LDPAZUKDJAK",
+    "file": "_history/20050111061447-6174cb5023b7.html",
+    "method": "matching_bytes",
+    "sha256": "2ea0227356f1e476d7335b63f6e413d25954df64adb1395cd2c210948198c8d4",
+    "source": "https://web.archive.org/web/20050111061559id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=423&namber=425&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061450id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=404&namber=408&rev=1&page=0": {
+    "cdx_sha1": "KU3J4JAIBC62YJDRLACSFZRLKFL2B5AI",
+    "file": "_history/20050111061450-9c3fb3651b35.html",
+    "method": "matching_bytes",
+    "sha256": "df1e162158acbb6ffd6bbfe69e4714b58c899a8a29c3f1eab812d502bd6efbcc",
+    "source": "https://web.archive.org/web/20050111061609id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=399&namber=408&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061454id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=401&namber=408&rev=1&page=0": {
+    "cdx_sha1": "KU3J4JAIBC62YJDRLACSFZRLKFL2B5AI",
+    "file": "_history/20050111061454-49b1f1813ace.html",
+    "method": "matching_bytes",
+    "sha256": "df1e162158acbb6ffd6bbfe69e4714b58c899a8a29c3f1eab812d502bd6efbcc",
+    "source": "https://web.archive.org/web/20050111061609id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=399&namber=408&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061502id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=429&namber=430&rev=1&page=0": {
+    "cdx_sha1": "6HXVDFY6ZUDGQBGTVDNFLMUNYBDW7JUI",
+    "file": "_history/20050111061502-a23e2e147f43.html",
+    "method": "matching_bytes",
+    "sha256": "4200dbbaf06f41ecb2e3d519b710552f3565b4d54b09e4ec45f1beec7fae5ba1",
+    "source": "https://web.archive.org/web/20050111061458id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=426&namber=430&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061506id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=432&namber=438&rev=1&page=0": {
+    "cdx_sha1": "7EKYCO4F7ZU3ANKD4M3KZ56GVW5234BU",
+    "file": "_history/20050111061506-2980ee1735e6.html",
+    "method": "matching_bytes",
+    "sha256": "8f3cc5bf78dfe28746eaab30e3b993585dac2e326ec5f6ddd3e7be5c674fda49",
+    "source": "https://web.archive.org/web/20050111061530id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=433&namber=438&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061510id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=391&namber=393&rev=1&page=0": {
+    "cdx_sha1": "LBSXGAMG6XW6SMJMCOTSXHOSVZ77LPSA",
+    "file": "_history/20050111061510-2bdf41358c7d.html",
+    "method": "matching_bytes",
+    "sha256": "7d78e392b91bcd8c20d721e1a5489bbb00102f4e9ee0e2f1f4a3cb0253580493",
+    "source": "https://web.archive.org/web/20050111061407id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=392&namber=393&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061514id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=385&namber=389&rev=1&page=10": {
+    "cdx_sha1": "YEZEHJAC2EJ4BWVF6H6HLACP474ZQCCK",
+    "file": "_history/20050111061514-ca0c0d728cc5.html",
+    "method": "matching_bytes",
+    "sha256": "090b52ed4ded5bef2e6c4f1977f6acff9432369b28cf88aa0cd956f19acd2142",
+    "source": "https://web.archive.org/web/20050111061538id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=388&namber=389&rev=1&page=10"
+  },
+  "https://web.archive.org/web/20050111061519id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=403&namber=403&rev=1&page=0": {
+    "cdx_sha1": "4YSU2SHM5FD4PSJVRBQO5VIJC5QHSF4T",
+    "file": "_history/20050111061519-189f7b66399c.html",
+    "method": "matching_bytes",
+    "sha256": "5749363a8d274e85860956344b6008ac9c0a8904fa7ae4acb03718a10d36715e",
+    "source": "https://web.archive.org/web/20050111061522id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=402&namber=403&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061527id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=420&namber=421&rev=1&page=0": {
+    "cdx_sha1": "GD55GDX3XOQZ4QJG76CG2IX5SNFUOFWR",
+    "file": "_history/20050111061527-9a30c284de10.html",
+    "method": "matching_bytes",
+    "sha256": "2910dfac91d7fe7942fa0eadd644ef771df050f8f8d917c9548858aef8a92569",
+    "source": "https://web.archive.org/web/20050111061442id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=419&namber=421&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061534id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=387&namber=389&rev=1&page=10": {
+    "cdx_sha1": "YEZEHJAC2EJ4BWVF6H6HLACP474ZQCCK",
+    "file": "_history/20050111061534-9ecbb3168cc9.html",
+    "method": "matching_bytes",
+    "sha256": "090b52ed4ded5bef2e6c4f1977f6acff9432369b28cf88aa0cd956f19acd2142",
+    "source": "https://web.archive.org/web/20050111061538id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=388&namber=389&rev=1&page=10"
+  },
+  "https://web.archive.org/web/20050111061543id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=430&namber=430&rev=1&page=0": {
+    "cdx_sha1": "6HXVDFY6ZUDGQBGTVDNFLMUNYBDW7JUI",
+    "file": "_history/20050111061543-6933eedfffef.html",
+    "method": "matching_bytes",
+    "sha256": "4200dbbaf06f41ecb2e3d519b710552f3565b4d54b09e4ec45f1beec7fae5ba1",
+    "source": "https://web.archive.org/web/20050111061458id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=426&namber=430&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061554id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=421&namber=421&rev=1&page=0": {
+    "cdx_sha1": "GD55GDX3XOQZ4QJG76CG2IX5SNFUOFWR",
+    "file": "_history/20050111061554-66c886eb8e19.html",
+    "method": "matching_bytes",
+    "sha256": "2910dfac91d7fe7942fa0eadd644ef771df050f8f8d917c9548858aef8a92569",
+    "source": "https://web.archive.org/web/20050111061442id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=419&namber=421&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061601id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=415&namber=416&rev=1&page=0": {
+    "cdx_sha1": "7GUFELHNSJJYRYPXGT6RLAZYLL4AVQHM",
+    "file": "_history/20050111061601-d51c46523515.html",
+    "method": "matching_bytes",
+    "sha256": "de3626fe085fa0ca1a6304c80c0caeaba10eeb40c49d0282c883e51704094ad4",
+    "source": "https://web.archive.org/web/20050111061634id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=413&namber=416&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061606id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=428&namber=430&rev=1&page=0": {
+    "cdx_sha1": "6HXVDFY6ZUDGQBGTVDNFLMUNYBDW7JUI",
+    "file": "_history/20050111061606-1931bc273aa1.html",
+    "method": "matching_bytes",
+    "sha256": "4200dbbaf06f41ecb2e3d519b710552f3565b4d54b09e4ec45f1beec7fae5ba1",
+    "source": "https://web.archive.org/web/20050111061458id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=426&namber=430&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111061619id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=389&namber=389&rev=1&page=10": {
+    "cdx_sha1": "YEZEHJAC2EJ4BWVF6H6HLACP474ZQCCK",
+    "file": "_history/20050111061619-c226df655dd5.html",
+    "method": "matching_bytes",
+    "sha256": "090b52ed4ded5bef2e6c4f1977f6acff9432369b28cf88aa0cd956f19acd2142",
+    "source": "https://web.archive.org/web/20050111061538id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=388&namber=389&rev=1&page=10"
+  },
+  "https://web.archive.org/web/20050111061630id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=411&namber=411&rev=1&page=0": {
+    "cdx_sha1": "TMBJXKC2GSGET5FRWENLJYDORNW7LVQN",
+    "file": "_history/20050111061630-b35602c73b01.html",
+    "method": "matching_bytes",
+    "sha256": "3dd16ebbadbeea40cef9876923f4b6466ff4180424d148503badc2f406f674a4",
+    "source": "https://web.archive.org/web/20050111061402id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=407&namber=411&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111150142id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=443&namber=445&rev=1&page=0": {
+    "cdx_sha1": "NE327DCM2E7744PWWEGNZJAD4DEPYAOC",
+    "file": "_history/20050111150142-c88f2af480fb.html",
+    "method": "matching_bytes",
+    "sha256": "aef1458d665ab796f92ea0370346d4a2ebe61bab6f1573cab4538d6a26059c10",
+    "source": "https://web.archive.org/web/20050111150422id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=434&namber=445&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111150154id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=437&namber=445&rev=1&page=0": {
+    "cdx_sha1": "NE327DCM2E7744PWWEGNZJAD4DEPYAOC",
+    "file": "_history/20050111150154-715af8ff478c.html",
+    "method": "matching_bytes",
+    "sha256": "aef1458d665ab796f92ea0370346d4a2ebe61bab6f1573cab4538d6a26059c10",
+    "source": "https://web.archive.org/web/20050111150422id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=434&namber=445&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111150252id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=438&namber=438&rev=1&page=0": {
+    "cdx_sha1": "7EKYCO4F7ZU3ANKD4M3KZ56GVW5234BU",
+    "file": "_history/20050111150252-2eea1c7cb414.html",
+    "method": "matching_bytes",
+    "sha256": "8f3cc5bf78dfe28746eaab30e3b993585dac2e326ec5f6ddd3e7be5c674fda49",
+    "source": "https://web.archive.org/web/20050111061530id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=433&namber=438&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111150256id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=446&namber=446&rev=1&page=0": {
+    "cdx_sha1": "I6G33WBPATIIRHW4WRNPT2C5CIU6JPCZ",
+    "file": "_history/20050111150256-081b5debf278.html",
+    "method": "matching_bytes",
+    "sha256": "53bbc3e2c1ee51ac3fdb7cf1a89fa8ad485b964b7aac2200630889d120951915",
+    "source": "https://web.archive.org/web/20050111150307id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=439&namber=446&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111150429id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=441&namber=446&rev=1&page=0": {
+    "cdx_sha1": "I6G33WBPATIIRHW4WRNPT2C5CIU6JPCZ",
+    "file": "_history/20050111150429-3b65149be4bc.html",
+    "method": "matching_bytes",
+    "sha256": "53bbc3e2c1ee51ac3fdb7cf1a89fa8ad485b964b7aac2200630889d120951915",
+    "source": "https://web.archive.org/web/20050111150307id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=439&namber=446&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111151852id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=90&namber=52&rev=1&page=0": {
+    "cdx_sha1": "24BL5C2QEWOJMMMEHUZ5GXBN3FTGAN4V",
+    "file": "_history/20050111151852-6fdfe4ed1f5d.html",
+    "method": "quotation",
+    "sha256": "16b727bcbf0eea6bfc595b9bbe0e0d8e361ce806a5513f8dec2541754f0cd7c3",
+    "source": "https://web.archive.org/web/20041228062447id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=90&namber=52&rev=1"
+  },
+  "https://web.archive.org/web/20050111151907id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=57&namber=51&rev=1&page=5": {
+    "cdx_sha1": "EB6YJL4VLNFPO6ZIAUP7KQ22BWSTLEJN",
+    "file": "_history/20050111151907-0d4263677aab.html",
+    "method": "matching_bytes",
+    "sha256": "507e414b3bda4fb64d4750834c0bd3c782681dbd3f97de8d04de254c987da684",
+    "source": "https://web.archive.org/web/20050111151845id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=55&namber=51&rev=1&page=5"
+  },
+  "https://web.archive.org/web/20050111152528id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=83&namber=83&rev=1&page=0": {
+    "cdx_sha1": "5K4IHOWFFRUDXEM2SK2K2SABNEWV2AC4",
+    "file": "_history/20050111152528-db1ac48f9441.html",
+    "method": "matching_bytes",
+    "sha256": "9b67865e84abce55826d16ee7d01eab37859bcd190ffd2fe64cf24138ce0e7e5",
+    "source": "https://web.archive.org/web/20050112021906id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=85&namber=83&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111152536id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=82&namber=81&rev=1&page=0": {
+    "cdx_sha1": "DUVIWH7NNC6AT3MW523WTUOGBOL3UIFA",
+    "file": "_history/20050111152536-35d0a93e76c3.html",
+    "method": "matching_bytes",
+    "sha256": "ea47ff696ed8e4e5d6c9ffac46ca86fd828e2517a1b1508e44cc660d0e398cba",
+    "source": "https://web.archive.org/web/20050111152452id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=84&namber=81&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050111152602id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=81&namber=81&rev=1&page=0": {
+    "cdx_sha1": "DUVIWH7NNC6AT3MW523WTUOGBOL3UIFA",
+    "file": "_history/20050111152602-c7e7dcefe8a7.html",
+    "method": "matching_bytes",
+    "sha256": "ea47ff696ed8e4e5d6c9ffac46ca86fd828e2517a1b1508e44cc660d0e398cba",
+    "source": "https://web.archive.org/web/20050111152452id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=84&namber=81&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050112021914id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=87&namber=83&rev=1&page=0": {
+    "cdx_sha1": "5K4IHOWFFRUDXEM2SK2K2SABNEWV2AC4",
+    "file": "_history/20050112021914-8d3d2ac9d0e1.html",
+    "method": "matching_bytes",
+    "sha256": "9b67865e84abce55826d16ee7d01eab37859bcd190ffd2fe64cf24138ce0e7e5",
+    "source": "https://web.archive.org/web/20050112021906id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=85&namber=83&rev=1&page=0"
+  },
+  "https://web.archive.org/web/20050112031432id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=340&namber=334&rev=0&page=0": {
+    "cdx_sha1": "GQ4SQBP3AVS3FQ2VXZYVTR5LZC2EFEOK",
+    "file": "_history/20050112031432-a8bcdf706fad.html",
+    "method": "quotation",
+    "sha256": "35247df342107d7a89e279892015926f7e41bf1c07ca4fc6510aa6a9f8b72c1f",
+    "source": "https://web.archive.org/web/20040713014030id_/http://www.century.st:80/bbs2/cf.cgi?mode=all&mo=340&namber=334&rev=0&page=0"
+  },
+  "https://web.archive.org/web/20050120095150id_/http://www.century.st:80/bbs/index.cgi?H=tp&page=&no=0": {
+    "cdx_sha1": "53JUPAM6OTIVYPFZ2GVP6SW56JFKVG2H",
+    "file": "_history/20050120095150-11ab00c814c3.html",
+    "method": "matching_bytes",
+    "sha256": "4ff31e8ccc5065ddfb0aa849a4c257711a152f9755d2179755e49d688b9c125c",
+    "source": "https://web.archive.org/web/20050120095340id_/http://www.century.st:80/bbs/index.cgi?H=tp&page=0&no=0"
+  },
+  "https://web.archive.org/web/20050306042223id_/http://www.century.st:80/index.shtml": {
+    "cdx_sha1": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "file": "_history/20050306042223-a8e59c7a3638.html",
+    "method": "matching_bytes",
+    "sha256": "b06355e5b05e9a17f40d4f81701bf36f000ad04a5f6e38f4589826975b185783",
+    "source": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/"
+  },
+  "https://web.archive.org/web/20050309005747id_/http://www.century.st:80/fc/": {
+    "cdx_sha1": "BZN5SJUWEHZY2BNRV262R6NUS7AXEYAL",
+    "file": "_history/20050309005747-0be05684f8b5.html",
+    "method": "matching_bytes",
+    "sha256": "267f83f088f59bd9aa878ba7709053ce520340a79cf65cf39c63b74f352bf93b",
+    "source": "https://web.archive.org/web/20050306041452id_/http://www.century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20050326030504id_/http://www.century.st:80/fc/": {
+    "cdx_sha1": "BZN5SJUWEHZY2BNRV262R6NUS7AXEYAL",
+    "file": "_history/20050326030504-4297bc1c67ad.html",
+    "method": "matching_bytes",
+    "sha256": "267f83f088f59bd9aa878ba7709053ce520340a79cf65cf39c63b74f352bf93b",
+    "source": "https://web.archive.org/web/20050306041452id_/http://www.century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20050411025314id_/http://www.century.st:80/fc/": {
+    "cdx_sha1": "BZN5SJUWEHZY2BNRV262R6NUS7AXEYAL",
+    "file": "_history/20050411025314-0d531a9d3753.html",
+    "method": "matching_bytes",
+    "sha256": "267f83f088f59bd9aa878ba7709053ce520340a79cf65cf39c63b74f352bf93b",
+    "source": "https://web.archive.org/web/20050306041452id_/http://www.century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20051101081435id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051101081435-d0afa59e34f7.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051101081435id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051101081435-1f84e6262f99.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051101081435id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051101081435-ab49fe00d164.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051101081758id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051101081758-c6ab9eddbc15.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051101081759id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051101081759-0bd93ad21952.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051101081805id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051101081805-3a1f1cfdc396.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051101081823id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051101081823-395fe9d9b668.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051101081823id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051101081823-ec336aadc6c5.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051101081823id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051101081823-eea24e5cefca.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051125173214id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051125173214-2528541a1fad.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051125173219id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051125173219-9b1a3af42c0d.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126170826id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126170826-5f19b8b02484.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126170829id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126170829-035ef99a7798.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171024id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171024-cdd2b78b4910.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171024id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171024-8edf0ea658aa.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171028id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171028-21f32dc6fe01.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171028id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171028-e7fe3c6588a3.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171029id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171029-5e5437b2d15e.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171050id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171050-6e090b4bf207.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171050id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171050-6af0ebb282e6.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171051id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171051-1d96e2cd1250.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171054id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171054-d49d290cb6d3.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171054id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171054-0be43dd996c4.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171056id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171056-9800d27a20ed.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171100id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171100-d38c1111dbad.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171100id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171100-f84dc6b47f79.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171103id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171103-69ab7578d42f.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171104id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171104-8f699aa0f22b.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171109-72b35a808633.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171113id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171113-79baf7600a95.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171116id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171116-0180b54e4146.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171117id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171117-73bd7a91a081.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171121id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171121-def25ce23487.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171135id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171135-fc6ce4378f01.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171149id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171149-c9431b8badc1.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171150id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171150-5f54435e1fde.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171150id_/http://www.century.st/bbs/Icon/new.gif": {
+    "cdx_sha1": "O6VZWAZYRLWWJHNKCKA23P435RCLCYHG",
+    "file": "_history/20051126171150-2be126a2ba3f.gif",
+    "method": "gif_lf",
+    "sha256": "d1dce84c0036ed0333f56ca04e5ff521f361da66327ce8e01229b172f9d79c3d",
+    "source": "https://web.archive.org/web/20051126171226id_/http://www.century.st/bbs/Icon/new.gif"
+  },
+  "https://web.archive.org/web/20051126171201id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171201-c2b0ec2eec4f.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171217id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171217-4f734ed03561.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171222id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171222-f8c2fde7aa32.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171223id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171223-c62cb4ba44bd.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171225id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171225-0bf8d1e14386.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171229id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171229-96cbc03efd53.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171305id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171305-4b0d2232972a.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171310id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171310-115ee9473ed3.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171328id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171312id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171312-e2ce63265472.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171315id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171315-1f2c50d5584d.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171328id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171320id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171320-0ad4622fe916.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171344id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051126171344-64b2e1e9ef00.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171328id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051126171344id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051126171344-a414e0b09e5f.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051126171345id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171345-90c938a4ce45.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051126171354id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051126171354-a331bc8cb774.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051127080752id_/http://www.century.st/bbs/Icon/list.gif": {
+    "cdx_sha1": "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR",
+    "file": "_history/20051127080752-90a74903b7c9.gif",
+    "method": "gif_lf",
+    "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+    "source": "https://web.archive.org/web/20051126171328id_/http://www.century.st/bbs/Icon/list.gif"
+  },
+  "https://web.archive.org/web/20051127080752id_/http://www.century.st/bbs/Icon/uph.gif": {
+    "cdx_sha1": "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD",
+    "file": "_history/20051127080752-36ffc4363673.gif",
+    "method": "gif_lf",
+    "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+    "source": "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/uph.gif"
+  },
+  "https://web.archive.org/web/20051127080813id_/http://www.century.st/bbs/Icon/hed.gif": {
+    "cdx_sha1": "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U",
+    "file": "_history/20051127080813-315bfa06489d.gif",
+    "method": "gif_lf",
+    "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+    "source": "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+  },
+  "https://web.archive.org/web/20051225095950id_/http://www.century.st:80/fc/": {
+    "cdx_sha1": "VG6CNXYGQUWNXPMYRKIEONJJPYY45LSR",
+    "file": "_history/20051225095950-0e5923f7fe2d.html",
+    "method": "matching_bytes",
+    "sha256": "8907b27445c2b54747c6e27c6c9e0792f8593ea46c6bd22c51d82f01be325dba",
+    "source": "https://web.archive.org/web/20060206214918id_/http://www.century.st:80/fc/index.shtml"
+  },
+  "https://web.archive.org/web/20060215131552id_/http://www.century.st:80/index.shtml": {
+    "cdx_sha1": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "file": "_history/20060215131552-47fae3957d34.html",
+    "method": "matching_bytes",
+    "sha256": "b06355e5b05e9a17f40d4f81701bf36f000ad04a5f6e38f4589826975b185783",
+    "source": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/"
+  },
+  "https://web.archive.org/web/20160809000220id_/http://century.st/index.shtml": {
+    "cdx_sha1": "ZG3MMK3KJZLB6HMFGVGV4ULPHUJJE74R",
+    "file": "_history/20160809000220-58b9f24449de.html",
+    "method": "matching_bytes",
+    "sha256": "88c3e79da43d70b6bae98cd3dd079fe36e42d913fa27a4141a8e224f6ac3d5ae",
+    "source": "https://web.archive.org/web/20231003125053id_/http://century.st/"
+  },
+  "https://web.archive.org/web/20221006163239id_/http://century.st/index.shtml": {
+    "cdx_sha1": "ZG3MMK3KJZLB6HMFGVGV4ULPHUJJE74R",
+    "file": "_history/20221006163239-4ed1b329244c.html",
+    "method": "matching_bytes",
+    "sha256": "88c3e79da43d70b6bae98cd3dd079fe36e42d913fa27a4141a8e224f6ac3d5ae",
+    "source": "https://web.archive.org/web/20231003125053id_/http://century.st/"
+  },
+  "https://web.archive.org/web/20221006172325id_/http://century.st/fc/": {
+    "cdx_sha1": "BRVXKC42E26DJRQKKYUVRHENH5ASXQS2",
+    "file": "_history/20221006172325-27a2fccc1fc8.html",
+    "method": "matching_bytes",
+    "sha256": "175db8d8fa399adbadd0af61119f15cd2ed72e380cb12d96b5c3af87fea78fbc",
+    "source": "https://web.archive.org/web/20210226205303id_/http://century.st/fc/index.shtml"
+  }
+}

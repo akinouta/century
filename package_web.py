@@ -10,7 +10,7 @@ from release import files, package
 def export(site, directory):
     check_sources(ROOT, expanded=True)
     directory.mkdir(parents=True, exist_ok=True)
-    name = "Century-wayback-2.zip"
+    name = "Century-wayback-3.zip"
     if (directory / name).exists():
         raise FileExistsError(directory / name)
     entries = {"Century/" + p.relative_to(site).as_posix(): p for p in files(site / "public")}
@@ -24,17 +24,21 @@ def export(site, directory):
         "quotation-sources.json",
         "recovery.json",
         "unmatched.json",
+        "verified-dates.json",
     ):
         entries["Century/" + leaf] = site / leaf
     for leaf in (
         "rebuild_web.py",
         "archived_banner.py",
+        "archival_matches.py",
+        "common_archive.py",
         "build_history.py",
         "history.py",
         "web_server.py",
         "test_web.py",
         "original.sha256",
         "WEBSITE.md",
+        "WEBSITE-v0.md",
         "package_web.py",
         "wayback.py",
         "quotes.py",
@@ -48,7 +52,7 @@ def export(site, directory):
     for file in files(ROOT / "supplement"):
         entries["Century/rebuild-tools/" + file.relative_to(ROOT).as_posix()] = file
     checksum = package(directory / name, entries)
-    (directory / "Century-wayback-2.sha256").write_text(checksum, encoding="ascii")
+    (directory / "Century-wayback-3.sha256").write_text(checksum, encoding="ascii")
 
 
 if __name__ == "__main__":

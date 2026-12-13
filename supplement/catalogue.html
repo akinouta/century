@@ -51,11 +51,17 @@ li time small{font:12px/1.7 Arial,sans-serif;color:#24604d}li time .warn{color:#
 <nav aria-label="选择资料集">
 <button id="current">现站页面 <small></small></button><button id="past">历史快照 <small></small></button>
 <button id="recovered">失效页补档 <small></small></button>
-<button id="added">全部增补 <small></small></button><button id="latest">本轮快照 <small></small></button><button id="pictures">历史图片 <small></small></button>
+<button id="added">增补原件 <small></small></button><button id="latest">本轮快照 <small></small></button>
+<button id="verifiedDates">补齐日期 <small></small></button><button id="pictures">历史图片 <small></small></button>
 </nav>
 <p id="hint"></p>
 <p id="highlights" hidden>
-<a href="forum.html#scope=latest">本轮新增论坛正文</a>
+<a href="bbs/sakidori.html" lang="ja">先取りBBS</a>
+<a href="aichat/index.html">聊天室原版</a>
+<a href="#view=common">Common Crawl 存档</a>
+<a href="#view=common&amp;q=livemenu.htm">历年演出菜单</a>
+<a href="#view=round2">第二轮快照</a>
+<a href="forum.html#scope=latest">最近补回的发言</a>
 <a href="#view=past&amp;q=mode%3Dran">历年发言排行</a>
 <a id="hawaiians">2003 年 12 月 23 日演出 · 旧版</a>
 <a href="#view=pictures&amp;q=250x250.swf">两版宣传图</a>
@@ -77,14 +83,21 @@ const historyRows = rows.filter(r=>r[1])
 const currentRows = rows.filter(r=>!r[1])
 const recoveredRows = historyRows.filter(r=>r[5])
 const addedRows=historyRows.filter(r=>r[6].startsWith('new'))
-const latestRows=historyRows.filter(r=>r[6]==='new-round2')
+const round2Rows=historyRows.filter(r=>r[6]==='new-round2')
+const commonRows=historyRows.filter(r=>r[6]==='new-common')
+const latestRows=historyRows.filter(r=>r[6]==='new-round3'||r[6]==='new-common')
+const verifiedRows=historyRows.filter(r=>r[6].startsWith('date-'))
+$('verifiedDates').querySelector('small').textContent=verifiedRows.length
 $('latest').querySelector('small').textContent=latestRows.length
-const hawaiians=latestRows.find(row=>row[4].endsWith('/l031223.htm'))
+const hawaiians=round2Rows.find(row=>row[4].endsWith('/l031223.htm'))
 if(hawaiians)$('hawaiians').href=hawaiians[2]
 else $('hawaiians').hidden=true
 const pictureRows=historyRows.filter(r=>/\.(gif|jpe?g|png|ico)$/i.test(r[2]))
-const sets={live:currentRows,past:historyRows,recovered:recoveredRows,added:addedRows,latest:latestRows,pictures:pictureRows}
-const sources={'v0':'v0 存档','new-gif':'首轮 · 回放原件','v0-gif':'v0 · 回放原件','new-decoded':'首轮 · 已核对解压内容','new':'首轮增补','new-round2':'第二轮增补','verified':'本地还原 · 已核验','same':'同内容复用','new-diff':'新取回 · 摘要不符','v0-diff':'v0 · 摘要不符'}
+const sets={live:currentRows,past:historyRows,recovered:recoveredRows,added:addedRows,latest:latestRows,pictures:pictureRows,verifiedDates:verifiedRows,round2:round2Rows,common:commonRows}
+const sources={
+  'date-matching_bytes':'同摘要复用','date-quotation':'引用页复用','date-gif_lf':'已核验 GIF 复用',
+  'new-round3':'第三轮 · Wayback','new-common':'Common Crawl',
+  'v0':'v0 存档','new-gif':'首轮 · 回放原件','v0-gif':'v0 · 回放原件','new-decoded':'首轮 · 已核对解压内容','new':'首轮增补','new-round2':'第二轮增补','verified':'本地还原 · 已核验','same':'同内容复用','new-diff':'新取回 · 摘要不符','v0-diff':'v0 · 摘要不符'}
 $('added').querySelector('small').textContent=addedRows.length
 $('pictures').querySelector('small').textContent=pictureRows.length
 $('current').querySelector('small').textContent=currentRows.length
@@ -143,22 +156,28 @@ function reset(view, state=new URLSearchParams()) {
   const recovered=view==='recovered'
   list=Object.hasOwn(sets,view)?sets[view]:currentRows
   const past=list!==currentRows
-  for(const name of ['added','latest','pictures'])$(name).setAttribute('aria-pressed',view===name)
+  for(const name of ['added','latest','pictures','verifiedDates'])$(name).setAttribute('aria-pressed',view===name)
   page=Number(state.get('p'))||1
   $('past').setAttribute('aria-pressed',view==='past')
   $('recovered').setAttribute('aria-pressed',recovered)
   $('current').setAttribute('aria-pressed',!past)
-  $('highlights').hidden=view!=='latest'
-  $('hint').textContent=view==='latest'
+  $('highlights').hidden=!['latest','round2','common','verifiedDates'].includes(view)
+  $('hint').textContent=view==='verifiedDates'
+    ? '这些地址或日期有独立的档案索引记录。通过整份文件的 SHA-1 校验后，复用已存的原件或本地还原件。它们单独列出，不计入新下载数量。'
+    : view==='common'
+    ? '从 Common Crawl 原始 ARC 与 WARC 数据中提取，已核对网址、时间、HTTP 状态和正文摘要。日期按 UTC 显示。'
+    : view==='latest'
+    ? '第三轮直接取得的历史记录，来源和抓取日期见每条记录右侧。部分旧论坛入口只是相同讨论串的不同引用页。'
+    : view==='round2'
     ? '第二轮从 Internet Archive 直接取回的快照，已核对抓取时间与完整内容摘要。可按文件名、日期或原网址筛选。'
     : view==='added'
-    ? '两轮从 Internet Archive 取回的响应，按抓取日（UTC）排列。部分是同一讨论串的不同入口或空白表单。摘要不符的响应单独标明。'
+    ? '从 Internet Archive 和 Common Crawl 取回的响应，按抓取日（UTC）排列。部分是同一讨论串的不同入口或空白表单。'
     : view==='pictures'
     ? '点击缩略图可查看原尺寸图片。部分 GIF 另有“已核验 GIF”链接，文件末尾补回一个换行字节后与档案索引一致。Flash 仅展示内嵌静态图。'
     : recovered
-    ? '这些地址在现站已失效。下列快照取自 Internet Archive，按抓取日（UTC）排列，同一地址可能有多个版本，部分内容仍有缺失。'
+    ? '这些地址在现站已失效。下列快照取自 Internet Archive 和 Common Crawl，按抓取日（UTC）排列，同一地址可能有多个版本，部分内容仍有缺失。'
     : past
-    ? '日期为 Internet Archive 抓取日（UTC）。同内容复用表示同址文件的 SHA-1 和该日索引一致。本地还原的引用页已按整页 SHA-1 核验。摘要不符的文件仅作参考。'
+    ? '日期为 Internet Archive 或 Common Crawl 抓取日（UTC）。同内容复用表示同址文件的 SHA-1 和该日索引一致。本地还原的引用页已按整页 SHA-1 核验。摘要不符的文件仅作参考。'
     : '可按演出地点、曲名或文件名查找。单页打开时不含原站的上下导航框，请从首页进入完整视图。'
   $('section').replaceChildren(new Option('全部分类',''))
   for(const group of new Set(list.map(r=>r[0]))) $('section').add(new Option(group,group))
@@ -175,7 +194,7 @@ $('controls').oninput=()=>{page=1;show()}
 $('current').onclick=()=>reset('live')
 $('past').onclick=()=>reset('past')
 $('recovered').onclick=()=>reset('recovered')
-for(const name of ['added','latest','pictures'])$(name).onclick=()=>reset(name)
+for(const name of ['added','latest','pictures','verifiedDates'])$(name).onclick=()=>reset(name)
 $('prev').onclick=()=>{page--;show();$('controls').scrollIntoView()}
 $('next').onclick=()=>{page++;show();$('controls').scrollIntoView()}
 function load(){

@@ -16,7 +16,7 @@ from playwright.sync_api import sync_playwright
 
 from collect import HOME, charset
 from rebuild_web import ROOT, check_sources, rebuild
-from wayback import digest
+from wayback import digest, index
 from web_server import serve
 
 
@@ -61,6 +61,22 @@ class Website(unittest.TestCase):
                 client.get("bbs2/cf1.cgi").content, (self.public / "bbs2/index.html").read_bytes()
             )
 
+    def test_early_bookmarks(self):
+        with serve(self.root) as base, httpx.Client(base_url=base, trust_env=False) as client:
+            pages = {
+                "mode=res&namber=24&page=0&no=1": "topic=24",
+                "mode=res&namber=46&page=40&RES=1-3&H=tp&no=1": "scope=listing&q=%2346",
+            }
+            for query, fragment in pages.items():
+                response = client.get("bbs/index.cgi?" + query)
+                self.assertEqual(response.status_code, 302)
+                self.assertEqual(
+                    response.headers["location"], "/forum.html#board=early&" + fragment
+                )
+            self.assertEqual(
+                client.get("bbs/index.cgi?mode=res&namber=999999&no=1").status_code, 404
+            )
+
     def test_qa_targets(self):
         links = self.sources["question_links"]
         ids = set()
@@ -74,7 +90,7 @@ class Website(unittest.TestCase):
                 content = (self.public / path).read_bytes()
                 self.assertEqual(content.count(('id="' + fragment + '"').encode()), 1)
         self.assertEqual(len(ids), 104)
-        self.assertEqual(sum(map(len, links.values())), 357)
+        self.assertEqual(sum(map(len, links.values())), 377)
 
     def test_extended_sources(self):
         report = json.loads((self.root / "recovery.json").read_text())
@@ -83,6 +99,11 @@ class Website(unittest.TestCase):
         self.assertEqual(len(latest), report["round2_responses"])
         self.assertTrue(all(m["received_sha1_base32"] == m["cdx_sha1"] for m in latest))
         responses.extend(latest)
+        third_path = ROOT / "supplement/round3.json"
+        third = json.loads(third_path.read_text()) if third_path.is_file() else []
+        self.assertEqual(len(third), report["round3_responses"])
+        self.assertTrue(all(m["received_sha1_base32"] == m["cdx_sha1"] for m in third))
+        responses.extend(third)
         received = {m["url"] for m in responses}
         old = {m["url"] for m in json.loads((ROOT / "archive/history.json").read_text())}
         inferred = json.loads((self.root / "quotation-sources.json").read_text())
@@ -93,7 +114,13 @@ class Website(unittest.TestCase):
         self.assertTrue((old | received | inferred.keys()).isdisjoint(reused))
         self.assertEqual(report["new_responses"], len(received))
         self.assertEqual(
-            report["historical_entries"], len(old) + len(received) + len(inferred) + len(reused)
+            report["historical_entries"],
+            len(old)
+            + len(received)
+            + len(inferred)
+            + len(reused)
+            + report["verified_dates"]
+            + report["common_crawl_records"],
         )
         self.assertEqual(
             report["new_matching_cdx"],
@@ -118,6 +145,57 @@ class Website(unittest.TestCase):
         )
         self.assertTrue(any(m["original_url"].endswith("/pastinfo.htm") for m in responses))
         self.assertTrue(any(m["capture_utc"] == "20170408135234" for m in responses))
+
+    def test_evidence_for_additional_dates(self):
+        rows = index()
+        report = json.loads((self.root / "recovery.json").read_text())
+        dates = json.loads((self.root / "verified-dates.json").read_text())
+        self.assertEqual(len(dates), report["verified_dates"])
+        self.assertGreaterEqual(len(dates), 334)
+        for url, entry in dates.items():
+            self.assertEqual(rows[url][5], entry["cdx_sha1"])
+            self.assertEqual(rows[entry["source"]][5], entry["cdx_sha1"])
+            self.assertNotEqual(url, entry["source"])
+            self.assertTrue((self.public / entry["file"]).is_file())
+        assignments = [set(dates)]
+        for leaf in ("quotation-sources", "identical-sources"):
+            assignments.append(set(json.loads((self.root / (leaf + ".json")).read_text())))
+        for path in (
+            "archive/history.json",
+            "supplement/additional.json",
+            "supplement/round2.json",
+            "supplement/round3.json",
+        ):
+            if (ROOT / path).is_file():
+                assignments.append({r["url"] for r in json.loads((ROOT / path).read_text())})
+        outstanding = json.loads((self.root / "unmatched.json").read_text())
+        assignments.append({url for urls in outstanding.values() for url in urls})
+        self.assertEqual(set(rows), set.union(*assignments))
+        self.assertEqual(len(rows), sum(map(len, assignments)))
+
+    def test_common_crawl_sources(self):
+        from common_archive import load_common_archive
+
+        with TemporaryDirectory() as folder:
+            common = load_common_archive(ROOT, Path(folder))
+            report = json.loads((self.root / "recovery.json").read_text())
+            self.assertEqual(len(common), report["common_crawl_records"])
+            self.assertEqual(report["common_crawl_collections"], 130)
+            self.assertEqual(report["common_crawl_pending"] + len(common), 2366)
+            self.assertEqual(
+                report["common_crawl_leading_crlf"],
+                sum(m["leading_crlf"] for m, _ in common.values()),
+            )
+            self.assertEqual(report["public_page_captures"], 277)
+            self.assertTrue(
+                {"20100209002234", "20120128011605", "20120520055624"}.issubset(
+                    {m["capture_utc"] for m, _ in common.values()}
+                )
+            )
+            for meta, src in common.values():
+                self.assertEqual(digest(src.read_bytes()), meta["cdx_sha1"])
+                self.assertTrue((self.public / meta["file"]).is_file())
+                self.assertIn("#bytes=", meta["url"])
 
     def test_gif_reconstructions(self):
         report = json.loads((self.root / "recovery.json").read_text())
@@ -166,7 +244,9 @@ class Website(unittest.TestCase):
             (self.public / "_assets/posts.js").read_text().split("=", 1)[1].removesuffix(";\n")
         )
         self.assertEqual(sum(p[11] for p in posts), report["round2_new_posts"])
-        self.assertEqual(len(posts) - report["round2_new_posts"], 6225)
+        self.assertEqual(sum(p[12] for p in posts), report["round3_new_posts"])
+        self.assertEqual(len(posts) - report["round3_new_posts"], 6263)
+        self.assertEqual(len(posts) - report["round2_new_posts"] - report["round3_new_posts"], 6225)
         self.assertTrue(any(p[0] == "ai" and p[1] == 5760 and p[11] for p in posts))
         self.assertEqual(report["directory_only"], len(directory))
         self.assertEqual(
@@ -199,7 +279,19 @@ class Website(unittest.TestCase):
             self.assertIn("発言ランク", page.decode(charset(page)))
         menu = (self.public / "bbs/index.html").read_bytes()
         desktop = self.routes["captures"]["/bbs/index.cgi?mode=ran&no=0"]
-        self.assertIn((".." + desktop).encode(), menu)
+        # The 2006 entrance links to the closest preserved ranking.
+        # The bare CGI route independently resolves to its latest snapshot.
+        self.assertTrue(
+            any(
+                ("../" + m["file"]).encode() in menu
+                for m in ranks
+                if "/bbs/index.cgi" in m["original_url"]
+            )
+        )
+        self.assertIn(
+            "発言ランク",
+            (self.public / desktop.lstrip("/")).read_bytes().decode("cp932", "replace"),
+        )
         self.assertIn("/bbs/ibbsk.cgi?mode=ran&no=0", self.routes["captures"])
 
     def test_forum_index(self):
@@ -207,12 +299,17 @@ class Website(unittest.TestCase):
         posts = json.loads(js.removeprefix("window.centuryPosts=").removesuffix(";\n"))
         report = json.loads((self.root / "recovery.json").read_text())
         self.assertEqual(len(posts), report["posts_total"])
+        self.assertEqual(sum(p[13] for p in posts), report["suspected_ads"])
+        self.assertEqual(len(posts) - report["suspected_ads"], report["visible_posts"])
+        self.assertEqual(sum(p[12] and not p[13] for p in posts), report["round3_discussion_posts"])
+        self.assertGreaterEqual(report["visible_by_board"]["early"], 325)
+        self.assertTrue(any(p[0] == "early" and p[1] == 567 and not p[13] for p in posts))
         self.assertGreater(report["new_posts"], 700)
         self.assertEqual(sum(not p[9] for p in posts), 5470)
         self.assertEqual(len({(p[0], p[1]) for p in posts}), len(posts))
         self.assertEqual(sum(p[0] == "ai" and p[2] == 1 for p in posts), 13)
         snapshots = {}
-        for _, number, _, _, _, _, body, path, _, _, count, _ in posts:
+        for _, number, _, _, _, _, body, path, _, _, count, _, _, _ in posts:
             self.assertTrue(body.strip())
             self.assertNotIn("\ufffd", body)
             self.assertGreater(count, 0)
@@ -230,18 +327,34 @@ class Website(unittest.TestCase):
             page.on("pageerror", lambda error: errors.append(str(error)))
             page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
             page.goto(base + "archive.html#view=added")
-            self.assertIn(str(report["new_responses"]), page.locator("#report").inner_text())
+            self.assertIn(
+                str(report["new_responses"] + report["common_crawl_records"]),
+                page.locator("#report").inner_text(),
+            )
             page.locator("#latest").click()
-            self.assertIn(str(report["round2_responses"]), page.locator("#report").inner_text())
+            self.assertIn(
+                str(report["round3_responses"] + report["common_crawl_records"]),
+                page.locator("#report").inner_text(),
+            )
             self.assertTrue(page.locator("#highlights").is_visible())
             self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
+            page.locator("#verifiedDates").click()
+            self.assertIn(str(report["verified_dates"]), page.locator("#report").inner_text())
+            self.assertGreater(page.locator("#results li").count(), 0)
+            page.get_by_text("Common Crawl 存档", exact=True).click()
+            page.locator(
+                "#report", has_text=f"共 {report['common_crawl_records']} 条记录"
+            ).wait_for()
             page.locator("#pictures").click()
             page.locator(".thumb").first.wait_for()
             self.assertTrue(page.locator(".thumb").first.evaluate("i=>i.naturalWidth>0"))
             page.get_by_text("论坛全文检索", exact=True).click()
             page.locator("article").first.wait_for()
             page.locator("#scope").select_option("latest")
-            self.assertIn(str(report["round2_new_posts"]), page.locator("#report").inner_text())
+            self.assertIn(
+                str(report["round3_discussion_posts"]),
+                page.locator("#report").inner_text(),
+            )
             page.locator("#scope").select_option("listing")
             self.assertIn(str(report["directory_only"]), page.locator("#report").inner_text())
             self.assertTrue(page.locator("#year").is_hidden())
@@ -251,8 +364,11 @@ class Website(unittest.TestCase):
             page.locator('a[href$="#listing-1"]').click()
             page.locator("#listing-1").wait_for(state="attached")
             page.goto(base + "forum.html")
+            page.locator("#scope").select_option("ads")
+            self.assertIn(str(report["suspected_ads"]), page.locator("#report").inner_text())
             page.locator("#scope").select_option("new")
-            self.assertIn(str(report["new_posts"]), page.locator("#report").inner_text())
+            self.assertIn(str(report["visible_new_posts"]), page.locator("#report").inner_text())
+            page.locator('[data-board="ai"]').click()
             page.locator("#q").fill("#1")
             self.assertEqual(page.locator("article").count(), 1)
             page.get_by_text("同一讨论串 #1", exact=True).click()
@@ -263,6 +379,16 @@ class Website(unittest.TestCase):
             page.locator('a[href$="#post-1"]').first.click()
             page.locator("#post-1").wait_for(state="attached")
             self.assertIn("とりあえず使ってみてください", page.locator("body").inner_text())
+            page.goto(base + "bbs/index.cgi?mode=res&namber=46&page=40&RES=1-3&H=tp&no=1")
+            page.locator('a[href$="#listing-46"]').wait_for()
+            self.assertEqual(page.locator("h2").inner_text(), "松山ツアー")
+            self.assertEqual(page.locator("article .body").count(), 0)
+            page.goto(base + "bbs/index.cgi?no=1")
+            self.assertIn("先取りBBS", page.locator("body").inner_text())
+            page.locator('a[href$="board=early&topic=24"]').first.click()
+            page.locator("#focus").wait_for()
+            self.assertIn("On The Street", page.locator("article").first.inner_text())
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
             page.goto(base + "forum.html#board=qa&q=ツバサニュース")
             self.assertIn("ツバサニュース", page.locator("article").first.inner_text())
             self.assertEqual(errors, [])
@@ -321,8 +447,8 @@ class Website(unittest.TestCase):
             body = page.frame_locator("frame[name=a]")
             for item, expected in (
                 ("☆aibbs☆", "2006年5月26日"),
-                ("※注意事項※", "2004年12月5日"),
-                ("☆先取りBBS☆", "保存できませんでした"),
+                ("※注意事項※", "aibbsをみんなで楽しく使うための注意事項です"),
+                ("☆先取りBBS☆", "先取りBBSの投稿を読む"),
                 ("☆Q&A掲示板☆", "2004年12月5日"),
             ):
                 nav.get_by_text("BBS", exact=True).click()
@@ -335,7 +461,14 @@ class Website(unittest.TestCase):
             self.assertTrue(page.frame(name="a").url.endswith("#topic-475"))
             self.assertIn("ツバサニュースはどの様に", body.locator("body").inner_text())
             nav.get_by_text("CHAT", exact=True).click()
-            body.frame_locator("frame[name=menu]").get_by_text("2004年のチャット記録").click()
+            rooms = body.frame_locator("frame[name=rooms]")
+            menu = body.frame_locator("frame[name=menu]")
+            rooms.get_by_text("入室する前に少しだけ").first.wait_for()
+            menu.get_by_text("CHAT講座", exact=True).click()
+            rooms.get_by_text("チャットってなあに？").first.wait_for()
+            menu.get_by_text("1.カワシマニア", exact=True).click()
+            rooms.get_by_text("保存版では入室できません").first.wait_for()
+            menu.get_by_text("2004年のチャット記録").click()
             body.frame_locator("frame[name=down]").get_by_text(
                 "参加者", exact=False
             ).first.wait_for()

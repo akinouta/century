@@ -44,11 +44,12 @@ def listings(entry):
     raw = body_for(entry)
     page = raw.decode(charset(raw), "replace")
     if url.path in ("/bbs/", "/bbs/index.cgi"):
+        board = "early" if parse_qs(url.query).get("no") == ["1"] else "ai"
         for n, title, when, count, name in AI_ROW.findall(page):
             # The board clipped some titles at a byte limit, even halfway through
             # a Shift_JIS character. Keep the ellipsis and only complete characters.
             title = re.sub(r"\ufffd(?=\.\.$)", "", title)
-            yield "ai", int(n), int(n), text(title), text(name), when, int(count), "created"
+            yield board, int(n), int(n), text(title), text(name), when, int(count), "created"
     elif url.path == "/bbs2/cf.cgi":
         for n, title, count, name, when in QA_ROW.findall(page):
             yield "qa", int(n), int(n), text(title), text(name), when, int(count), "updated"
@@ -104,7 +105,7 @@ def build_listings(past, posts, public):
             n = str(r["number"]).encode()
             if r["kind"] == "mobile":
                 marker = b"No" + n + b"<br>"
-            elif r["board"] == "ai":
+            elif r["board"] in ("ai", "early"):
                 marker = "└#".encode("cp932") + n + "　".encode("cp932")
             else:
                 titles = re.findall(rb'<img [^>]*alt="TOPIC">\s*([^<]*)</a>', raw)

@@ -1,5 +1,6 @@
 """Index only messages present in the public, read-only forum captures."""
 
+import json
 import re
 from collections import Counter
 from html import unescape
@@ -8,6 +9,7 @@ from urllib.parse import parse_qs, urlsplit
 from build_site import body_for
 from collect import charset
 from forum_listings import build_listings
+from web_server import request_key
 
 AI = re.compile(r"■(\d+)</td>")
 QA = re.compile(r"<font color=#FB8D64>\[(\d+)\]</font>")
@@ -28,7 +30,7 @@ def field(pattern, block):
 
 def desktop(text, board, mode):
     # Delimit posts by the number in their display header, never a quote form or edit link.
-    parts = (AI if board == "ai" else QA).split(text)
+    parts = (AI if board in ("ai", "early") else QA).split(text)
     parent = None
     if board == "qa" and mode == "all":
         # Some reversed listings link quotes to the last reply number rather than the root.
@@ -45,7 +47,7 @@ def desktop(text, board, mode):
         if not when:
             continue
         date = when[1].replace("/", "-") + " " + when[2]
-        if board == "ai":
+        if board in ("ai", "early"):
             title = field(r"<b>　(.*?)</b>", block)
             name = field(r"投稿者/\s*(.*?)\s*<small>", block)
             thread = field(r"namber=(\d+)&mode=res[^>]*?&IN=", block)
@@ -88,8 +90,8 @@ def read_posts(entry):
         yield from mobile(raw.decode(charset(raw), "replace"), parse_qs(u.query))
         return
     if u.path in ("/bbs/", "/bbs/index.cgi"):
-        board = "ai"
-    elif u.path == "/bbs2/cf.cgi" and mode in ("alk", "all"):
+        board = "early" if parse_qs(u.query).get("no") == ["1"] else "ai"
+    elif u.path == "/bbs2/cf.cgi" and mode in ("alk", "all", "n_w"):
         board = "qa"
     else:
         return
@@ -97,10 +99,29 @@ def read_posts(entry):
     yield from desktop(raw.decode(charset(raw), "replace"), board, mode)
 
 
+def suspected_ad(post):
+    board, number, _, date, title, author, body = post[:7]
+    # Keep normal concert reports and links intact. These off-topic
+    # promotions on the spoiler board were identified in the original text.
+    if board == "early":
+        return number in (445, 1064, 1314, 1323)
+    return (
+        board == "ai"
+        and date.startswith(("2017-", "2018-"))
+        and bool(
+            re.search(
+                r"https?://|www[.]|ブランド|コピー|偽物|販売",
+                title + " " + author + " " + body,
+                re.I,
+            )
+        )
+    )
+
+
 def collect_posts(past, old):
     chosen = {}
     previous = set()
-    prior_round = set()
+    first_seen = {}
     counts = Counter()
     for url, entry in sorted(past.items()):
         meta = entry[0]
@@ -111,8 +132,7 @@ def collect_posts(past, old):
             ident = board, n
             if url in old:
                 previous.add(ident)
-            if meta.get("batch") != 2:
-                prior_round.add(ident)
+            first_seen[ident] = min(first_seen.get(ident, 3), meta.get("batch", 1))
             if ident not in seen:
                 counts[ident] += 1
                 seen.add(ident)
@@ -133,13 +153,99 @@ def collect_posts(past, old):
                 chosen[ident] = rank, post
     data = []
     for ident, (_, post) in chosen.items():
-        data.append([*post, ident not in previous, counts[ident], ident not in prior_round])
+        data.append(
+            [
+                *post,
+                ident not in previous,
+                counts[ident],
+                first_seen[ident] == 2,
+                first_seen[ident] == 3,
+                suspected_ad(post),
+            ]
+        )
     data.sort(key=lambda p: (len(p[3]) == 19, p[3], p[0], p[1]), reverse=True)
     return data
 
 
+def wire_early_board(public, past, posts, listings):
+    """Preserve the original topic links and offer the joined, read-only thread."""
+    landing = public / "bbs/sakidori.html"
+    if not landing.is_file():
+        return
+    counts = Counter(p[2] for p in posts if p[0] == "early" and not p[13])
+    listed = {r["number"] for r in listings if r["board"] == "early"}
+    # Keep real capture routes first. Short bookmarks can omit the page
+    # and display style. A directory-only topic must open the original
+    # listing record, never an unrelated page or a blank response form.
+    routes_file = public.parent / "routes.json"
+    routes = json.loads(routes_file.read_text())
+    destinations = routes["captures"]
+    readers = {}
+    for n in counts.keys() | listed:
+        anchor = f"topic={n}" if n in counts else f"scope=listing&q=%23{n}"
+        dest = "/forum.html#board=early&" + anchor
+        readers[n] = dest
+        for suffix in ("", "&page=0", "&page="):
+            key = request_key(f"/bbs/index.cgi?mode=res&namber={n}&no=1" + suffix)
+            destinations.setdefault(key, dest)
+    pages = [landing]
+    for entry in past.values():
+        meta = entry[0]
+        u = urlsplit(meta["original_url"])
+        q = parse_qs(u.query)
+        if u.path == "/bbs/index.cgi" and q.get("no") == ["1"] and not q.get("mode"):
+            pages.append(public / meta["file"])
+            for query in re.findall(
+                rb'href="\./index.cgi\?(mode=res&namber=[0-9&=A-Za-z_-]+)"', body_for(entry)
+            ):
+                params = parse_qs(query.decode("ascii"))
+                if params.get("no") != ["1"] or not params.keys() <= {
+                    "mode",
+                    "namber",
+                    "page",
+                    "RES",
+                    "H",
+                    "no",
+                }:
+                    continue
+                number = params["namber"][0]
+                if number.isdecimal() and int(number) in readers:
+                    key = request_key("/bbs/index.cgi?" + query.decode("ascii"))
+                    destinations.setdefault(key, readers[int(number)])
+    routes_file.write_text(json.dumps(routes, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
+    for page in pages:
+        raw = page.read_bytes()
+        codec = charset(raw)
+
+        def link(m, codec=codec):
+            n = int(m[1])
+            if n in counts:
+                anchor = f"topic={n}"
+                label = f"保存分を読む（{counts[n]}件）"
+            elif n in listed:
+                anchor = f"scope=listing&amp;q=%23{n}"
+                label = "目録のみ"
+            else:
+                return m[0]
+            item = f'<a target="_top" href="../forum.html#board=early&amp;{anchor}">{label}</a>　'
+            return item.encode(codec) + m[0]
+
+        raw = re.sub("└#".encode(codec) + rb"(\d+)" + "　".encode(codec), link, raw)
+        for caption, href in (
+            ("記事検索", "../forum.html#board=early"),
+            ("過去ログ", "../archive.html#view=past&amp;category=先取りBBS"),
+        ):
+            url = href.replace("先取りBBS", "%E5%85%88%E5%8F%96%E3%82%8ABBS")
+            disabled = (
+                '<a aria-disabled="true" title="閲覧専用・リンク先未収録">' + caption + "</a>"
+            )
+            target = '<a href="' + url + '" target="_top" title="復元版">' + caption + "</a>"
+            raw = raw.replace(disabled.encode(codec), target.encode(codec))
+        page.write_bytes(raw)
+    (public / "bbs/missing.html").write_bytes(landing.read_bytes())
+
+
 def publish(root, site, past, old, new, copies, stats):
-    import json
     from collections import defaultdict
 
     from build_site import write
@@ -147,9 +253,16 @@ def publish(root, site, past, old, new, copies, stats):
     public = site / "public"
     posts = collect_posts(past, old)
     listings = build_listings(past, posts, public)
+    wire_early_board(public, past, posts, listings)
     stats["directory_only"] = len(listings)
     stats["directory_topics"] = sum(r["thread"] == r["number"] for r in listings)
     stats["round2_new_posts"] = sum(p[11] for p in posts)
+    stats["round3_new_posts"] = sum(p[12] for p in posts)
+    stats["suspected_ads"] = sum(p[13] for p in posts)
+    stats["visible_posts"] = sum(not p[13] for p in posts)
+    stats["visible_by_board"] = dict(Counter(p[0] for p in posts if not p[13]))
+    stats["visible_new_posts"] = sum(p[9] and not p[13] for p in posts)
+    stats["round3_discussion_posts"] = sum(p[12] and not p[13] for p in posts)
     stats["posts_by_board"] = dict(Counter(p[0] for p in posts))
     stats["additional_posts_by_board"] = dict(Counter(p[0] for p in posts if p[9]))
     stats["posts_total"] = len(posts)
@@ -168,7 +281,7 @@ def publish(root, site, past, old, new, copies, stats):
             n = str(number).encode()
             if len(date) != 19:
                 at = b"]-" + n + b"/"
-            elif board == "ai":
+            elif board in ("ai", "early"):
                 at = "■".encode("cp932") + n + b"</td>"
             else:
                 at = b"[" + n + b"]</font>"
@@ -254,6 +367,10 @@ def publish(root, site, past, old, new, copies, stats):
         kind = "same" if address in copies else "new" if address in new else "v0"
         if m.get("batch") == 2 and address in new:
             kind = "new-round2"
+        if m.get("batch") == 3 and address in new:
+            kind = "new-round3"
+        if "common_crawl" in m:
+            kind = "new-common"
         if "derived_from" in m:
             kind = "verified"
         if m["cdx_sha1"] != m["received_sha1_base32"]:
@@ -263,6 +380,8 @@ def publish(root, site, past, old, new, copies, stats):
                 kind += "-decoded"
             else:
                 kind += "-diff"
+        if "verified_date" in m:
+            kind = "date-" + m["verified_date"]
         provenance[m["file"]] = kind
     for row in catalogue:
         if row[1]:

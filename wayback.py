@@ -9,13 +9,15 @@ from email.utils import parsedate_to_datetime
 from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 from PIL import Image
 
+from archival_matches import resolve_dates
 from archived_banner import BANNERS, is_banner
 from build_history import file_for, key, original
 from build_site import body_for, pack, read_cache
+from common_archive import load_common_archive
 from history import records, replay
 from quotes import verified
 from restore import extract
@@ -38,6 +40,53 @@ def index(root=ROOT):
                 if address in rows and rows[address][5] != row[5]:
                     raise ValueError(f"Conflicting CDX records for {address}")
                 rows[address] = row
+    # Additional public search logs, help and chat views. Some source indexes
+    # provide only URL, timestamp, HTTP status and digest.
+    additional = root / "supplement/public-pages.cdx.json"
+    if additional.is_file():
+        for url, stamp, code, checksum in json.loads(additional.read_text())[1:]:
+            parts = urlsplit(url)
+            params = parse_qs(parts.query)
+            mode = params.get("mode", [""])[0]
+            # The site announced a switch to members only on 2007-04-27.
+            # Only archived public reading and index pages before that day.
+            dictionary = stamp < "20070427000000" and (
+                parts.path in ("/dic/", "/dic/bg.gif", "/dic/zitenstyle.css", "/dic/zitentop.html")
+                or (
+                    parts.path == "/dic/index.cgi"
+                    and params.get("action", [""])[0]
+                    in ("", "view", "aiu_k", "aiu_i", "bun_i", "bun_k", "kosin_i", "kosin_k")
+                    and params.keys() <= {"action", "data", "g"}
+                )
+            )
+            public = (
+                dictionary
+                or parts.path in ("/bbs/isrch.cgi", "/bbs2/cfs.cgi")
+                and mode in ("", "log")
+                or parts.path == "/chat/color.php"
+                and parts.query in ("color", "color2")
+                or parts.path == "/fc/join/form2.shtml"
+                and not parts.query
+                or parts.path == "/bbs/ibbsk.cgi"
+                and mode == "new"
+                or parts.path == "/bbs2/cf.cgi"
+                and mode in ("new", "n_w")
+            )
+            if (
+                parts.hostname not in ("century.st", "www.century.st")
+                or not public
+                or code != "200"
+                or len(checksum) != 32
+            ):
+                raise ValueError("Unexpected supplementary address")
+            mime = {"/dic/zitenstyle.css": "text/css", "/dic/bg.gif": "image/gif"}.get(
+                parts.path, "text/html"
+            )
+            row = ["", stamp, url, mime, code, checksum, "-"]
+            address = replay(row)
+            if address in rows:
+                raise ValueError("Duplicate public page")
+            rows[address] = row
     return rows
 
 
@@ -68,7 +117,7 @@ def validate(entry, row):
 
 
 def save_downloads(cache, dest, root=ROOT, *, merge=False, label="additional"):
-    if label not in {"additional", "round2"}:
+    if label not in {"additional", "round2", "round3"}:
         raise ValueError("Unexpected preservation set")
     if dest.resolve() == (root / "archive").resolve() or any(dest.glob(label + ".*")):
         raise FileExistsError("Choose a fresh output directory")
@@ -78,8 +127,8 @@ def save_downloads(cache, dest, root=ROOT, *, merge=False, label="additional"):
     for url, pair in read_cache(cache).items():
         if pair[0]["status"] != 200:
             continue
-        if not validate(pair, rows[url]) and label == "round2":
-            raise ValueError("Round 2 requires a matching CDX digest")
+        if not validate(pair, rows[url]) and label != "additional":
+            raise ValueError("The indexed payload must match exactly")
         files[url] = file_for(url, pair[0], render_banners=True)
         raw[url] = pair
     with TemporaryDirectory() as temp:
@@ -131,11 +180,19 @@ def extend(root, cache, live, past):
     for meta, _ in latest.values():
         meta["batch"] = 2
     new.update(latest)
+    third = {}
+    if (root / "supplement/round3.json").exists():
+        third = extract(root / "supplement", "round3", cache)
+        if third.keys() & new.keys():
+            raise ValueError("Round 3 overlaps earlier responses")
+        for meta, _ in third.values():
+            meta["batch"] = 3
+        new.update(third)
     if past.keys() & new.keys():
         raise ValueError("Duplicate replay URL from v0")
     for url, pair in new.items():
-        if not validate(pair, rows[url]) and url in latest:
-            raise ValueError("Round 2 requires a matching CDX digest")
+        if not validate(pair, rows[url]) and (url in latest or url in third):
+            raise ValueError("The indexed payload must match exactly")
         if file_for(url, pair[0], render_banners=True) != pair[0]["file"]:
             raise ValueError("Unexpected file path")
     # The expanded catalogue displays inert JPEGs for both archived Flash editions.
@@ -191,11 +248,35 @@ def extend(root, cache, live, past):
     available.update(reconstructed)
     verified_gifs = gif_copies(past, rows)
     available.update(verified_gifs)
+    dates = resolve_dates(past, rows, verified_gifs, cache)
     all_keys = {r[5] for r in rows.values()}
     original_index = json.loads((root / "archive/sources.cdx.json").read_text())[1:]
     v0_keys = {r[5] for r in original_index}
     missing = [r for r in rows.values() if r[5] not in available]
+    common = load_common_archive(root, cache)
+    past.update(common)
+    coverage = json.loads((root / "supplement/common-crawl-coverage.json").read_text())
+    supplemental = json.loads((root / "supplement/public-pages.cdx.json").read_text())[1:]
     stats = {
+        "round3_responses": len(third),
+        "round3_by_path": dict(
+            Counter(urlsplit(m["original_url"]).path for m, _ in third.values())
+        ),
+        "public_page_captures": len(supplemental),
+        "unmatched_public_page_digests": len({r[3] for r in supplemental} - available),
+        "common_crawl_collections": len(coverage["collections"]),
+        "common_crawl_pending": len(coverage["pending"]),
+        "common_crawl_records": len(common),
+        "common_crawl_new_sha256": len(
+            {m["sha256"] for m, _ in common.values()}
+            - {m["sha256"] for u, (m, _) in past.items() if u not in common}
+            - {m["sha256"] for m, _ in live.values()}
+        ),
+        "common_crawl_leading_crlf": sum(m["leading_crlf"] for m, _ in common.values()),
+        "common_crawl_digests": len({m["cdx_sha1"] for m, _ in common.values()}),
+        "common_crawl_only_digests": len({m["cdx_sha1"] for m, _ in common.values()} - all_keys),
+        "indexed_captures": len(rows),
+        "unmatched_captures": len(missing),
         "digest_verified_reconstructions": len(recipes),
         "verified_gifs": verified_gifs,
         "matched_in_warc": len(all_keys & raw_matches),
@@ -223,6 +304,8 @@ def extend(root, cache, live, past):
             Counter(urlsplit(r[2]).path for d, r in {r[5]: r for r in missing}.items())
         ),
         "matched_same_url_extra_dates": len(copies),
+        "verified_dates": len(dates),
+        "verified_date_methods": dict(Counter(item["method"] for item in dates.values())),
         "historical_entries": len(past),
     }
     stats["banner_bitmaps"] = [
@@ -238,7 +321,7 @@ def extend(root, cache, live, past):
     outstanding = {}
     for row in missing:
         outstanding.setdefault(row[5], []).append(replay(row))
-    return stats, copies, new, old, recipes, outstanding
+    return stats, copies, new, old, recipes, outstanding, dates
 
 
 if __name__ == "__main__":
@@ -248,6 +331,6 @@ if __name__ == "__main__":
     parser.add_argument(
         "--merge", action="store_true", help="Include current supplement in a fresh directory"
     )
-    parser.add_argument("--label", choices=["additional", "round2"], default="additional")
+    parser.add_argument("--label", choices=["additional", "round2", "round3"], default="additional")
     args = parser.parse_args()
     save_downloads(args.cache, args.destination, merge=args.merge, label=args.label)

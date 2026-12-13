@@ -1,0 +1,302 @@
+{
+  "endpoint": "https://archive.org/wayback/available",
+  "query": {
+    "url": "address",
+    "timestamp": "stamp"
+  },
+  "topics": [
+    {
+      "number": 46,
+      "title": "松山ツアー",
+      "reply_count": 3,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=46&page=40&RES=1-3&H=tp&no=1",
+      "listing": "_history/20170526053432-421a9b202523.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2017-22/segments/1495463608642.30/warc/CC-MAIN-20170526051657-20170526071657-00209.warc.gz#bytes=86044046-86047746",
+      "stamp": "20170526053432",
+      "checked": "2026-12-13T12:11:24.223803+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=46&page=40&RES=1-3&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20170526053432"
+      }
+    },
+    {
+      "number": 58,
+      "title": "福岡のライブ",
+      "reply_count": 11,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=58&page=40&RES=1-11&H=tp&no=1",
+      "listing": "_history/20190319005417-1acc0b92994f.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319013522-00081.warc.gz#bytes=39948296-39952037",
+      "stamp": "20190319005417",
+      "checked": "2026-12-13T12:12:21.752001+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=58&page=40&RES=1-11&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005417"
+      }
+    },
+    {
+      "number": 111,
+      "title": "長野ツアー",
+      "reply_count": 5,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=111&page=40&RES=1-5&H=tp&no=1",
+      "listing": "_history/20190319005417-1acc0b92994f.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319013522-00081.warc.gz#bytes=39948296-39952037",
+      "stamp": "20190319005417",
+      "checked": "2026-12-13T12:13:35.830423+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=111&page=40&RES=1-5&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005417"
+      }
+    },
+    {
+      "number": 128,
+      "title": "宇都宮ツアー",
+      "reply_count": 4,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=128&page=40&RES=1-4&H=tp&no=1",
+      "listing": "_history/20190319005417-1acc0b92994f.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319013522-00081.warc.gz#bytes=39948296-39952037",
+      "stamp": "20190319005417",
+      "checked": "2026-12-13T12:13:56.701354+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=128&page=40&RES=1-4&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005417"
+      }
+    },
+    {
+      "number": 137,
+      "title": "2005/5/28　盛岡ツアー",
+      "reply_count": 9,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=137&page=40&RES=1-9&H=tp&no=1",
+      "listing": "_history/20190319005417-1acc0b92994f.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319013522-00081.warc.gz#bytes=39948296-39952037",
+      "stamp": "20190319005417",
+      "checked": "2026-12-13T12:13:04.462923+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=137&page=40&RES=1-9&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005417"
+      }
+    },
+    {
+      "number": 144,
+      "title": "2005/6/2 札幌ツアー",
+      "reply_count": 17,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=144&page=40&RES=1-17&H=tp&no=1",
+      "listing": "_history/20190319005417-1acc0b92994f.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319013522-00081.warc.gz#bytes=39948296-39952037",
+      "stamp": "20190319005417",
+      "checked": "2026-12-13T12:11:53.619494+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=144&page=40&RES=1-17&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005417"
+      }
+    },
+    {
+      "number": 146,
+      "title": "函館ツアー",
+      "reply_count": 7,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=146&page=20&RES=1-7&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:13:14.789561+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=146&page=20&RES=1-7&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 259,
+      "title": "最後の言葉　・　川嶋あい",
+      "reply_count": 13,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=259&page=20&RES=1-13&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:12:08.801942+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=259&page=20&RES=1-13&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505",
+        "error": {
+          "code": "timeout",
+          "message": "client timeout at 5.0 seconds"
+        }
+      }
+    },
+    {
+      "number": 298,
+      "title": "映画「最後の言葉」",
+      "reply_count": 1,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=298&page=20&RES=1-1&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:14:54.783171+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=298&page=20&RES=1-1&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 302,
+      "title": "スペースワールド（カウントダウン）",
+      "reply_count": 10,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=302&page=20&RES=1-10&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:12:32.914940+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=302&page=20&RES=1-10&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 313,
+      "title": "X'masコンサートツアー2005",
+      "reply_count": 9,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=313&page=20&RES=1-9&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:12:43.315058+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=313&page=20&RES=1-9&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 363,
+      "title": "ピチレモン、空色のアルバム",
+      "reply_count": 1,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=363&page=20&RES=1-1&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:14:43.377386+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=363&page=20&RES=1-1&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 365,
+      "title": "GROOVE FROM K・WESTあいちゃん卒業か？",
+      "reply_count": 5,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=365&page=20&RES=1-5&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:13:25.381774+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=365&page=20&RES=1-5&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 381,
+      "title": "ニューアルバム「サンキュー」",
+      "reply_count": 9,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=381&page=20&RES=1-9&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:12:53.720060+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=381&page=20&RES=1-9&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 402,
+      "title": "大阪公演について",
+      "reply_count": 1,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=402&page=20&RES=1-1&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:14:32.790544+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=402&page=20&RES=1-1&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 451,
+      "title": "「最後の言葉」コミック版",
+      "reply_count": 4,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=451&page=20&RES=1-4&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:13:46.266258+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=451&page=20&RES=1-4&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 558,
+      "title": "「最後の言葉」「16歳の白い地図」文庫版",
+      "reply_count": 2,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=558&page=20&RES=1-2&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:14:22.389025+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=558&page=20&RES=1-2&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    },
+    {
+      "number": 573,
+      "title": "シングル「大切な約束」",
+      "reply_count": 3,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=573&page=20&RES=1-3&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:14:11.886140+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=573&page=20&RES=1-3&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505",
+        "error": {
+          "code": "timeout",
+          "message": "client timeout at 5.0 seconds"
+        }
+      }
+    },
+    {
+      "number": 659,
+      "title": "ＮＨＫシブヤらいぶ館公開収録（12/5）",
+      "reply_count": 0,
+      "address": "http://century.st/bbs/index.cgi?mode=res&namber=659&page=20&RES=1-9&H=tp&no=1",
+      "listing": "_history/20190319005505-f7bfadb654d2.html",
+      "source": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-13/segments/1552912201812.2/warc/CC-MAIN-20190318232014-20190319014014-00207.warc.gz#bytes=45370962-45375950",
+      "stamp": "20190319005505",
+      "checked": "2026-12-13T12:14:56.791862+00:00",
+      "result": {
+        "url": "http://century.st/bbs/index.cgi?mode=res&namber=659&page=20&RES=1-9&H=tp&no=1",
+        "archived_snapshots": {},
+        "timestamp": "20190319005505"
+      }
+    }
+  ]
+}

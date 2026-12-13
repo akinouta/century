@@ -48,7 +48,10 @@ def queue(outstanding, cache):
         ROOT / "archive/history.json",
         ROOT / "supplement/additional.json",
         ROOT / "supplement/round2.json",
+        ROOT / "supplement/round3.json",
     ):
+        if not source.is_file():
+            continue
         for meta in json.loads(source.read_text()):
             seen.add(meta["url"])
             retrieved.add(meta["received_sha1_base32"])
