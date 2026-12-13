@@ -36,10 +36,17 @@ strong{color:#165843;background:#e4f3ed;font-weight:500;padding:0 5px;font-size:
 .tools{font-size:13px;gap:6px 20px}
 .tools button{font-size:inherit;color:var(--blue);padding:1px 0;background:none;border:none;text-decoration:underline;text-underline-offset:3px}
 #guide a{display:inline-block;margin-right:15px}strong.missing{background:#faf0d8;color:#805712}#guide{margin:12px 0;font-size:13px}mark{background:#fdefaf;color:inherit}
+.menu-history{border-left:2px solid var(--line);padding-left:12px}
+.menu-history p{display:grid;grid-template-columns:88px minmax(0,1fr) auto;align-items:baseline;gap:8px;font-size:13px}
+.menu-history small,.menu-history a{font-variant-numeric:tabular-nums}
 details{font-size:13px;margin-top:10px}summary{color:var(--blue);cursor:pointer}details p{margin:10px 0}footer{justify-content:center;margin:23px 0}
 #focus{border-left:4px solid var(--gold);background:#f0f4fc;padding:10px 15px;margin-top:14px}
 #focus a{float:right}
 #note{border-top:1px solid var(--line);margin-top:28px;padding-top:15px;font-size:13px}
+@media(max-width:500px){
+.menu-history p{grid-template-columns:1fr auto;gap:3px 5px}
+.menu-history span{grid-row:2;grid-column:1/3}
+}
 @media(max-width:670px){
 main{padding:17px 15px 40px}header{flex-wrap:wrap;gap:13px;padding-bottom:11px}header img{width:108px}
 header aside a{padding:5px 8px;font-size:13px}header div{width:100%;order:3}
@@ -59,7 +66,8 @@ select{flex:1;padding:6px}time{margin:0}.body{font-size:15px}.meta{gap:4px 9px}
 <select id="year" aria-label="发帖年份"><option value="">全部年份</option></select>
 <select id="scope" aria-label="收录范围"><option value="">全部讨论</option><option value="new">全部增补</option><option value="latest">最近补回</option><option value="listing">仅存目录</option><option value="ads">疑似广告</option>
 <option value="compact">新补主题目录</option><option value="refs">编号线索</option>
-<option value="versions">多个正文版本</option><option value="listingAds">疑似广告目录</option></select>
+<option value="versions">多个正文版本</option><option value="listingAds">疑似广告目录</option>
+<option value="topics">讨论串目录</option></select>
 </form>
 <p id="guide"></p>
 <div id="focus" hidden></div>
@@ -73,6 +81,7 @@ select{flex:1;padding:6px}time{margin:0}.body{font-size:15px}.meta{gap:4px 9px}
 <script src="_assets/listings.js"></script>
 <script src="_assets/references.js"></script>
 <script src="_assets/revisions.js"></script>
+<script src="_assets/menus.js"></script>
 <script>
 const $=id=>document.getElementById(id), posts=window.centuryPosts, size=16
 const boardName=b=>({ai:'aibbs',early:'先取りBBS',qa:'Q&A'})[b]
@@ -81,7 +90,17 @@ const yearOf=p=>p[3].length===19?p[3].slice(0,4):'unknown'
 const norm=s=>s.normalize('NFKC').toLowerCase()
 const revisions=window.centuryRevisions
 const older=p=>revisions[p[0]+'/'+p[1]]||[]
-const words=posts.map(p=>norm([p[3],p[4],p[5],p[6],...older(p).map(v=>v.body)].join(' ')))
+const menus=window.centuryMenus
+const historyOf=p=>menus[p[0]+'/'+p[1]]||[]
+const subjects=p=>[p[4],...historyOf(p).map(v=>v.title)]
+const words=posts.map(p=>norm([p[3],p[5],p[6],...subjects(p),...older(p).map(v=>v.body)].join(' ')))
+const leaders=posts.filter(p=>p[1]===p[2]&&!p[13])
+const sizes=new Map()
+for(const p of posts){
+  if(!p[2]||p[13])continue
+  const key=p[0]+'/'+p[2]
+  sizes.set(key,(sizes.get(key)||0)+1)
+}
 const listings=window.centuryListings,refs=window.centuryReferences
 const ordinary=listings.filter(r=>!r.suspected)
 const compact=ordinary.filter(r=>r.kind==='compact')
@@ -90,10 +109,11 @@ const refWords=refs.map(r=>norm([labels[r.kind],r.title,r.author,r.label,r.via_t
 const ads=posts.filter(p=>p[13]).length
 const additional=posts.filter(p=>p[9]&&!p[13]).length
 const hasThird=posts.some(p=>p[12])
-const recent=p=>hasThird?p[12]:p[11]
+const hasFifth=posts.some(p=>p[14]&&!p[13])
+const recent=p=>hasFifth?p[14]:hasThird?p[12]:p[11]
 const latest=posts.filter(p=>recent(p)&&!p[13]).length
 const listingWords=listings.map(r=>norm([r.time,r.title,r.author,...(r.versions||[]).map(v=>v.title)].join(' ')))
-const threads=new Set(posts.filter(p=>p[2]&&!p[13]).map(p=>p[0]+'/'+p[2]))
+const threads=sizes
 const stampText=s=>[s.slice(0,4),s.slice(4,6),s.slice(6,8)].join('-')
 $('summary').textContent='默认显示 '+(posts.length-ads).toLocaleString('zh-CN')+' 条，最近补回 '+latest+' 条正文'
 $('scope').options[1].textContent='全部增补 · '+additional
@@ -104,6 +124,7 @@ $('scope').options[5].textContent='新补主题目录 · '+compact.length
 $('scope').options[6].textContent='编号线索 · '+refs.length
 $('scope').options[7].textContent='多个正文版本 · '+Object.keys(revisions).length
 $('scope').options[8].textContent='疑似广告目录 · '+(listings.length-ordinary.length)
+$('scope').options[9].textContent='讨论串目录 · '+leaders.length
 for(const y of new Set(posts.map(yearOf))) $('year').add(new Option(y==='unknown'?'原帖未标年份':y+' 年',y))
 for(const tab of tabs){
   const b=tab.dataset.board
@@ -117,12 +138,45 @@ function highlight(target,text,term){
   if(at<0){target.textContent=text;return}
   target.replaceChildren(text.slice(0,at),el('mark',text.slice(at,at+term.length)),text.slice(at+term.length))
 }
+function menuVersions(p,term,expanded){
+  const rows=historyOf(p)
+  if(!rows.length)return null
+  const group=el('details','')
+  group.className='menu-history'
+  group.append(el('summary',rows.length===1?'查看原目录':'核对历次标题和回复数 · '+rows.length+' 种记录'))
+  for(const v of rows){
+    const text=el('span',''),line=el('p','')
+    text.lang='ja'
+    highlight(text,v.title,term)
+    line.append(link(stampText(v.stamp),v.source+'#'+v.anchor),text,el('small',v.reply_count+' 条回复'))
+    group.append(line)
+  }
+  group.open=expanded||!!(term&&!norm(p[4]).includes(term)&&rows.some(v=>norm(v.title).includes(term)))
+  return group
+}
+function topicItem(p,term){
+  const [b,n,t,date,title,author]=p
+  const item=el('article',''),meta=el('div',''),tools=el('div','')
+  meta.className='meta';tools.className='tools'
+  meta.append(el('small',boardName(b)+'  #'+n),el('span',author),el('time',date))
+  const heading=el('h2','')
+  heading.lang='ja'
+  highlight(heading,title,term)
+  const target='#board='+b+'&topic='+t
+  tools.append(link('连读已存的 '+sizes.get(b+'/'+t)+' 条发言',target),link('首帖原页',p[7]+'#post-'+n))
+  const rows=historyOf(p)
+  if(rows.length)tools.append(el('small',stampText(rows[0].stamp)+' 的目录标有 '+rows[0].reply_count+' 条回复'))
+  item.append(meta,heading,tools)
+  const history=menuVersions(p,term,term==='#'+n||term===String(n))
+  if(history)item.append(history)
+  return item
+}
 function article(p,term){
   const [b,n,t,date,title,author,body,path,stamp,extra]=p
   const item=el('article',''),meta=el('div',''),tools=el('div','')
   meta.className='meta'; tools.className='tools'
   meta.append(el('small',boardName(b)+'  #'+n),el('span',author))
-  if(extra)meta.append(el('strong',p[12]?'第三轮增补':p[11]?'第二轮增补':'首轮增补'))
+  if(extra)meta.append(el('strong',p[14]?'第五轮增补':p[12]?'第三轮增补':p[11]?'第二轮增补':'首轮增补'))
   meta.append(el('time',date.length===19?date:'手机版 · '+date+'（年份未标）'))
   const heading=el('h2',''),content=el('div','')
   heading.lang='ja';content.lang='ja';content.className='body'
@@ -143,6 +197,10 @@ function article(p,term){
   if(t&&!topic&&!p[13])tools.append(link('同一讨论串 #'+t,'#board='+b+'&topic='+t))
   tools.append(link('原页快照 · '+stampText(stamp),path+'#post-'+n))
   item.append(meta,heading,content,tools)
+  if(n===t&&!p[13]){
+    const history=menuVersions(p,term,false)
+    if(history)item.append(history)
+  }
   for(const v of older(p)){
     const other=el('details',''),text=el('div','')
     other.append(el('summary','查看较早正文 · '+stampText(v.stamp)))
@@ -165,18 +223,24 @@ function directoryItem(r,term){
   else meta.append(el('time',({created:'创建',updated:'更新',mobile:'手机版'})[r.kind]+' · '+r.time))
   const title=el('h2','')
   title.lang='ja'
-  highlight(title,r.title,term)
+  highlight(title,r.full_title||r.title,term)
+  if(r.full_title){
+    const full=r.versions.find(v=>v.title===r.full_title)
+    const credit=el('p','原列表写作「'+r.title+'」　')
+    credit.append(link('完整标题出处 · '+stampText(full.stamp),full.source+'#'+full.anchor))
+    item.append(meta,title,credit)
+  }else item.append(meta,title)
   if(r.reply_count!==null)tools.append(el('small','当时显示 '+r.reply_count+' 条回复'))
   if(threads.has(r.board+'/'+r.thread))tools.append(link('同串已存正文','#board='+r.board+'&topic='+r.thread))
   tools.append(link('原目录 · '+stampText(r.stamp),r.source+'#listing-'+r.number))
-  item.append(meta,title,tools)
+  item.append(tools)
   if(r.versions?.length){
     const previous=el('details','')
     previous.append(el('summary','其他日期的标题或回复数 · '+r.versions.length))
     for(const v of r.versions){
       const caption=stampText(v.stamp)+'　'+v.title+'（'+v.reply_count+' 条回复）'
       const line=el('p','')
-      line.append(link(caption,v.source+'#listing-'+r.number))
+      line.append(link(caption,v.source+'#'+(v.anchor||'listing-'+r.number)))
       previous.append(line)
       if(term&&norm(v.title).includes(term)&&!norm(r.title).includes(term))previous.open=true
     }
@@ -215,17 +279,20 @@ function matches(n,haystack,term){
 }
 function render(){
   const term=norm($('q').value.trim()),year=$('year').value,scope=$('scope').value
-  const evidence=scope==='refs'
+  const evidence=scope==='refs',topics=scope==='topics'
   const directory=['compact','listing','listingAds'].includes(scope)
   const inList=r=>scope==='listingAds'?r.suspected:!r.suspected&&(scope!=='compact'||r.kind==='compact')
-  const inScope=p=>scope==='versions'?older(p).length:scope==='ads'?p[13]:!p[13]&&(!scope||(scope==='latest'?recent(p):p[9]))
+  const inScope=p=>topics?p[1]===p[2]&&!p[13]:scope==='versions'?older(p).length:scope==='ads'?p[13]:!p[13]&&(!scope||(scope==='latest'?recent(p):p[9]))
   $('year').hidden=directory||evidence
-  $('q').placeholder=evidence?'搜索编号、来源或转贴文字':directory?'搜索目录中的标题、昵称或 #编号':'搜索日文标题、正文、昵称或 #编号'
+  $('q').placeholder=topics?'搜索历次主题标题、发帖人或 #编号':evidence?'搜索编号、来源或转贴文字':directory?'搜索目录中的标题、昵称或 #编号':'搜索日文标题、正文、昵称或 #编号'
   const onBoard=p=>!board||board===p[0]
   const scopeLink=s=>'#scope='+s+'&board='+encodeURIComponent(board)
   const guide=$('guide')
   const counts={compact:compact.filter(r=>!board||board===r.board).length,refs:refs.filter(r=>!board||board===r.board).length}
-  if(evidence){
+  if(topics){
+    topic=''
+    guide.textContent='按首帖时间排列。已存发言包含首帖，回复数沿用原目录。点日期可以核对当时的标题和数量，每种组合保留最近一次快照。'
+  }else if(evidence){
     topic=''
     guide.textContent='这些编号出现在原站的转贴、删除公告、发言或手机版导航里。没有独立原页，不计入正文或目录数。'
   }else if(directory){
@@ -248,6 +315,7 @@ function render(){
     const pending=ordinary.filter(r=>!board||board===r.board).length
     const path={ai:'bbs/index.html',qa:'bbs2/index.html',early:'bbs/sakidori.html'}[board]||'bbs/sakidori.html'
     guide.replaceChildren(link(boardName(board||'early')+' 原版',path))
+    guide.append(link('讨论串目录 · '+leaders.filter(onBoard).length,scopeLink('topics')))
     if(counts.compact)guide.append(link('新补主题目录 · '+counts.compact,scopeLink('compact')))
     if(counts.refs)guide.append(link('编号线索 · '+counts.refs,scopeLink('refs')))
     if(posts.some(p=>onBoard(p)&&older(p).length))guide.append(link('多个正文版本',scopeLink('versions')))
@@ -264,7 +332,7 @@ function render(){
     ? refs.filter((r,i)=>(!board||r.board===board)&&matches(r.number,refWords[i],term))
     : directory?listings.filter((r,i)=>inList(r)&&(!board||r.board===board)&&matches(r.number,listingWords[i],term))
     : posts.filter((p,i)=>(!board||p[0]===board)&&(!year||year===yearOf(p))&&
-      (!topic||String(p[2])===topic)&&inScope(p)&&matches(p[1],words[i],term))
+      (!topic||String(p[2])===topic)&&inScope(p)&&matches(p[1],topics?norm([p[5],...subjects(p)].join(' ')):words[i],term))
   let empty='没有匹配记录，请调整搜索条件。'
   if(!scope&&!topic&&/^#?\d+$/.test(term)){
     const n=Number(term.replace('#',''))
@@ -281,8 +349,8 @@ function render(){
   if(topic)$('focus').replaceChildren(link('返回版面','#board='+board),'讨论串 #'+topic+'　按编号排列')
   const pages=Math.max(1,Math.ceil(selected.length/size))
   page=Math.min(pages,Math.max(1,page))
-  $('report').replaceChildren(el('span',selected.length?'找到 '+selected.length+(evidence?' 条编号线索':directory?' 条目录记录':' 条帖子'):empty),link('清除筛选','#board='))
-  $('results').replaceChildren(...selected.slice((page-1)*size,page*size).map(p=>evidence?referenceItem(p,term):directory?directoryItem(p,term):article(p,term)))
+  $('report').replaceChildren(el('span',selected.length?'找到 '+selected.length+(topics?' 个讨论串':evidence?' 条编号线索':directory?' 条目录记录':' 条帖子'):empty),link('清除筛选','#board='))
+  $('results').replaceChildren(...selected.slice((page-1)*size,page*size).map(p=>topics?topicItem(p,term):evidence?referenceItem(p,term):directory?directoryItem(p,term):article(p,term)))
   $('position').textContent=page+' / '+pages
   $('prev').disabled=page===1;$('next').disabled=page===pages
   window.history.replaceState(null,'','#'+new URLSearchParams({board,year,scope,q:$('q').value,topic,p:page}))

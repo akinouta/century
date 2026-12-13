@@ -10,6 +10,7 @@ from build_site import body_for
 from collect import charset
 from forum_evidence import index_evidence
 from forum_listings import build_listings
+from forum_topics import restore_topics
 from web_server import request_key
 
 AI = re.compile(r"■(\d+)</td>")
@@ -134,7 +135,7 @@ def collect_posts(past, old):
             ident = board, n
             if url in old:
                 previous.add(ident)
-            first_seen[ident] = min(first_seen.get(ident, 3), meta.get("batch", 1))
+            first_seen[ident] = min(first_seen.get(ident, 5), meta.get("batch", 1))
             if ident not in seen:
                 counts[ident] += 1
                 seen.add(ident)
@@ -169,6 +170,7 @@ def collect_posts(past, old):
                 first_seen[ident] == 2,
                 first_seen[ident] == 3,
                 suspected_ad(post),
+                first_seen[ident] == 5,
             ]
         )
     data.sort(key=lambda p: (len(p[3]) == 19, p[3], p[0], p[1]), reverse=True)
@@ -272,10 +274,13 @@ def publish(root, site, past, old, new, copies, stats):
     stats["posts_with_revisions"] = len(revisions)
     listings = build_listings(past, posts, public)
     hints = index_evidence(past, posts, listings, site, stats, revisions)
+    menus = restore_topics(site, past, posts, listings, hints, stats)
     wire_early_board(public, past, posts, listings)
     stats["directory_only"] = len(listings)
     stats["directory_topics"] = sum(r["thread"] == r["number"] for r in listings)
     stats["round2_new_posts"] = sum(p[11] for p in posts)
+    stats["round5_new_posts"] = sum(p[14] for p in posts)
+    stats["round5_discussion_posts"] = sum(p[14] and not p[13] for p in posts)
     stats["round3_new_posts"] = sum(p[12] for p in posts)
     stats["suspected_ads"] = sum(p[13] for p in posts)
     stats["visible_posts"] = sum(not p[13] for p in posts)
@@ -369,6 +374,7 @@ def publish(root, site, past, old, new, copies, stats):
     write(public / "_assets/posts.js", js("centuryPosts", posts))
     write(public / "_assets/listings.js", js("centuryListings", listings))
     write(public / "_assets/references.js", js("centuryReferences", hints))
+    write(public / "_assets/menus.js", js("centuryMenus", menus))
     write(public / "_assets/revisions.js", js("centuryRevisions", revisions))
     asset = public / "_assets/catalogue.js"
     catalogue = json.loads(asset.read_text().split("=", 1)[1].strip().removesuffix(";"))
@@ -392,6 +398,8 @@ def publish(root, site, past, old, new, copies, stats):
             kind = "new-round2"
         if m.get("batch") == 3 and address in new:
             kind = "new-round3"
+        if m.get("batch") == 5 and address in new:
+            kind = "new-round5"
         if "common_crawl" in m:
             kind = "new-common"
         if "derived_from" in m:

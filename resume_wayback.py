@@ -49,6 +49,7 @@ def queue(outstanding, cache):
         ROOT / "supplement/additional.json",
         ROOT / "supplement/round2.json",
         ROOT / "supplement/round3.json",
+        ROOT / "supplement/round5.json",
     ):
         if not source.is_file():
             continue
@@ -75,6 +76,25 @@ def queue(outstanding, cache):
     return sorted(jobs)
 
 
+def request_forms(address):
+    """Try the recorded replay and the public site's equivalent URL forms.
+
+    Some Alexa records only replay with an explicit :80. Others resolve using
+    the site's alternate www spelling. Neither a redirect nor a nearby timestamp
+    is accepted, and every response must also match the indexed digest.
+    """
+    prefix, original = address.split("id_/", 1)
+    site = urlsplit(original)
+    yield address
+    if site.scheme != "http" or site.hostname not in ("www.century.st", "century.st"):
+        return
+    other = "www.century.st" if site.hostname == "century.st" else "century.st"
+    for host in (site.hostname, other):
+        candidate = prefix + "id_/" + site._replace(netloc=host).geturl()
+        if candidate != address:
+            yield candidate
+
+
 def fetch(cache, manifest, limit):
     cache.mkdir(parents=True, exist_ok=True)
     pending = queue(json.loads(manifest.read_text()), cache)
@@ -83,39 +103,44 @@ def fetch(cache, manifest, limit):
     with httpx.Client(
         verify=ssl.create_default_context(), timeout=35, headers=HEADERS, follow_redirects=False
     ) as client:
-        for number, (_, address, row) in enumerate(pending[:limit]):
-            if number:
-                time.sleep(2)
-            # The same HTTP origin without its default port often replays successfully.
-            request = address.replace(":80/", "/", 1)
-            try:
-                result = client.get(request)
-            except httpx.HTTPError as e:
-                print("Network error", e, flush=True)
-                failures += 1
-                if failures >= 2:
+        started = False
+        for _, address, row in pending[:limit]:
+            for request in request_forms(address):
+                if started:
+                    time.sleep(2)
+                started = True
+                try:
+                    result = client.get(request)
+                except httpx.HTTPError as e:
+                    print("Network error", e, flush=True)
+                    failures += 1
+                    if failures >= 2:
+                        return
                     break
-                continue
-            if result.status_code in (429, 502, 503, 504):
-                print(
-                    "Pause", result.status_code, result.headers.get("retry-after", ""), flush=True
-                )
+                if result.status_code in (403, 429, 502, 503, 504):
+                    print(
+                        "Pause",
+                        result.status_code,
+                        result.headers.get("retry-after", ""),
+                        flush=True,
+                    )
+                    return
+                failures = 0
+                stamp = result.headers.get("memento-datetime")
+                if (
+                    result.status_code != 200
+                    or not stamp
+                    or digest(result.content) != row[5]
+                    or parsedate_to_datetime(stamp).strftime("%Y%m%d%H%M%S") != row[1]
+                ):
+                    print("Skip", result.status_code, request, flush=True)
+                    continue
+                headers = {key: value for key, value in result.headers.items() if key in PRESERVE}
+                meta = store(cache, address, result.content, 200, headers)
+                meta["requested_url"] = request
+                (cache / (alias(address) + ".json")).write_text(json.dumps(meta))
+                print("Saved", address, flush=True)
                 break
-            failures = 0
-            stamp = result.headers.get("memento-datetime")
-            if (
-                result.status_code != 200
-                or not stamp
-                or digest(result.content) != row[5]
-                or parsedate_to_datetime(stamp).strftime("%Y%m%d%H%M%S") != row[1]
-            ):
-                print("Skip", result.status_code, address, flush=True)
-                continue
-            headers = {key: value for key, value in result.headers.items() if key in PRESERVE}
-            meta = store(cache, address, result.content, 200, headers)
-            meta["requested_url"] = request
-            (cache / (alias(address) + ".json")).write_text(json.dumps(meta))
-            print("Saved", address, flush=True)
 
 
 if __name__ == "__main__":

@@ -43,8 +43,14 @@ def index(root=ROOT):
     # Additional public search logs, help and chat views. Some source indexes
     # provide only URL, timestamp, HTTP status and digest.
     additional = root / "supplement/public-pages.cdx.json"
-    if additional.is_file():
-        for url, stamp, code, checksum in json.loads(additional.read_text())[1:]:
+    for source in (additional, root / "supplement/round5.cdx.json"):
+        if not source.is_file():
+            continue
+        for original_row in json.loads(source.read_text())[1:]:
+            if source == additional:
+                url, stamp, code, checksum = original_row
+            else:
+                _, stamp, url, _, code, checksum, _ = original_row
             parts = urlsplit(url)
             params = parse_qs(parts.query)
             mode = params.get("mode", [""])[0]
@@ -83,6 +89,10 @@ def index(root=ROOT):
                 parts.path, "text/html"
             )
             row = ["", stamp, url, mime, code, checksum, "-"]
+            if source != additional:
+                if original_row[3] != mime:
+                    raise ValueError("Unexpected MIME type for " + url)
+                row = original_row
             address = replay(row)
             if address in rows:
                 raise ValueError("Duplicate public page")
@@ -116,8 +126,19 @@ def validate(entry, row):
     return actual == row[5]
 
 
+def verified_background(pair, row):
+    # The Internet Archive returns this GIF without its original terminal LF.
+    # Keep the observed transfer verbatim. The corrected copy is produced
+    # independently by gif_copies, only on a full CDX match.
+    return (
+        urlsplit(row[2]).path == "/dic/bg.gif"
+        and row[3] == "image/gif"
+        and digest(body_for(pair) + b"\n") == row[5]
+    )
+
+
 def save_downloads(cache, dest, root=ROOT, *, merge=False, label="additional"):
-    if label not in {"additional", "round2", "round3"}:
+    if label not in {"additional", "round2", "round3", "round5"}:
         raise ValueError("Unexpected preservation set")
     if dest.resolve() == (root / "archive").resolve() or any(dest.glob(label + ".*")):
         raise FileExistsError("Choose a fresh output directory")
@@ -127,7 +148,11 @@ def save_downloads(cache, dest, root=ROOT, *, merge=False, label="additional"):
     for url, pair in read_cache(cache).items():
         if pair[0]["status"] != 200:
             continue
-        if not validate(pair, rows[url]) and label != "additional":
+        if (
+            not validate(pair, rows[url])
+            and label != "additional"
+            and not (label == "round5" and verified_background(pair, rows[url]))
+        ):
             raise ValueError("The indexed payload must match exactly")
         files[url] = file_for(url, pair[0], render_banners=True)
         raw[url] = pair
@@ -188,10 +213,23 @@ def extend(root, cache, live, past):
         for meta, _ in third.values():
             meta["batch"] = 3
         new.update(third)
+    fifth = {}
+    if (root / "supplement/round5.json").exists():
+        fifth = extract(root / "supplement", "round5", cache)
+        if fifth.keys() & new.keys():
+            raise ValueError("Round 5 overlaps earlier responses")
+        for meta, _ in fifth.values():
+            meta["batch"] = 5
+        new.update(fifth)
     if past.keys() & new.keys():
         raise ValueError("Duplicate replay URL from v0")
     for url, pair in new.items():
-        if not validate(pair, rows[url]) and (url in latest or url in third):
+        if not validate(pair, rows[url]) and (
+            url in latest
+            or url in third
+            or url in fifth
+            and not verified_background(pair, rows[url])
+        ):
             raise ValueError("The indexed payload must match exactly")
         if file_for(url, pair[0], render_banners=True) != pair[0]["file"]:
             raise ValueError("Unexpected file path")
@@ -258,6 +296,11 @@ def extend(root, cache, live, past):
     coverage = json.loads((root / "supplement/common-crawl-coverage.json").read_text())
     supplemental = json.loads((root / "supplement/public-pages.cdx.json").read_text())[1:]
     stats = {
+        "round5_responses": len(fifth),
+        "round5_by_path": dict(
+            Counter(urlsplit(m["original_url"]).path for m, _ in fifth.values())
+        ),
+        "round5_exact": sum(m["cdx_sha1"] == m["received_sha1_base32"] for m, _ in fifth.values()),
         "round3_responses": len(third),
         "round3_by_path": dict(
             Counter(urlsplit(m["original_url"]).path for m, _ in third.values())
@@ -331,6 +374,8 @@ if __name__ == "__main__":
     parser.add_argument(
         "--merge", action="store_true", help="Include current supplement in a fresh directory"
     )
-    parser.add_argument("--label", choices=["additional", "round2", "round3"], default="additional")
+    parser.add_argument(
+        "--label", choices=["additional", "round2", "round3", "round5"], default="additional"
+    )
     args = parser.parse_args()
     save_downloads(args.cache, args.destination, merge=args.merge, label=args.label)

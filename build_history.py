@@ -16,6 +16,7 @@ from lxml import html
 from archived_banner import banner_bitmap, is_banner
 from build_site import ATTR, body_for, convert, pack, read_cache, write
 from collect import HOME, alias, charset
+from dictionary_archive import dictionary_page
 from history import thread_id
 
 
@@ -71,6 +72,8 @@ def category(url, past):
     if past:
         if path in ("/", "/indexa.shtml", "/index.shtml", "/b.htm"):
             return "历代首页"
+        if path.startswith("/dic/"):
+            return "川嶋あい辞典"
         if path.startswith("/bbs/"):
             return "先取りBBS" if parse_qs(urlsplit(url).query).get("no") == ["1"] else "aibbs"
         if path.startswith("/bbs2/"):
@@ -271,6 +274,11 @@ def build(past, out, save_warc=False, *, render_banners=False):
             ):
                 raise ValueError("Unexpected decoded payload " + addr)
         if file.endswith(".html"):
+            if urlsplit(url).path == "/dic/index.cgi":
+                # The archive preserved the dictionary CGIs without an encoding.
+                # Its parent frame declares EUC-JP. Do not apply the main BBS
+                # Shift_JIS default to the archived dictionary.
+                content = dictionary_page(content)
             title = title_for(url, content, True)
             content = convert(content, url, file, lookup, historical=True)
             if "common_crawl" in pair[0] and urlsplit(url).path.startswith("/bbs/"):

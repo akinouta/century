@@ -1,4 +1,5 @@
 {
+  "additional_directory_versions": 14,
   "additional_posts_by_board": {
     "ai": 1104,
     "early": 400
@@ -27,29 +28,47 @@
   "compact_appearances": 311,
   "compact_suspected_ads": 32,
   "compact_topics": 163,
+  "dictionary_categories": {
+    "その他": 21,
+    "事件": 13,
+    "人物": 73,
+    "名言": 30,
+    "名詞": 53,
+    "役職": 8,
+    "流行語": 6
+  },
+  "dictionary_dates": 431,
+  "dictionary_group_links": 150,
+  "dictionary_index_only": 1,
+  "dictionary_menu_variants": 28,
+  "dictionary_split_anchors": 6,
+  "dictionary_versions": 212,
+  "dictionary_words": 204,
   "digest_verified_reconstructions": 462,
   "directory_only": 444,
   "directory_topics": 434,
   "directory_visible": 412,
-  "historical_entries": 6417,
-  "indexed_captures": 5842,
-  "indexed_digests": 4717,
-  "matched_digests": 2941,
-  "matched_in_warc": 2464,
-  "matched_same_url_extra_dates": 857,
+  "full_directory_titles": 4,
+  "historical_entries": 7419,
+  "indexed_captures": 6062,
+  "indexed_digests": 4737,
+  "matched_digests": 3728,
+  "matched_in_warc": 3250,
+  "matched_same_url_extra_dates": 1059,
   "mobile_only": 1,
   "new_by_type": {
     "application/x-shockwave-flash": 1,
-    "image/gif": 18,
+    "image/gif": 19,
     "image/jpeg": 14,
-    "text/html": 1537,
+    "text/css": 1,
+    "text/html": 2322,
     "text/plain": 1
   },
-  "new_content_sha256": 1492,
-  "new_matched_v0_digests": 1905,
-  "new_matching_cdx": 1552,
+  "new_content_sha256": 2279,
+  "new_matched_v0_digests": 2410,
+  "new_matching_cdx": 2338,
   "new_posts": 1504,
-  "new_responses": 1571,
+  "new_responses": 2358,
   "posted_dates": [
     "2003-09-12 22:22:19",
     "2018-07-24 18:28:41"
@@ -83,33 +102,54 @@
   "round3_discussion_posts": 396,
   "round3_new_posts": 711,
   "round3_responses": 0,
-  "suspected_ads": 315,
-  "threads_with_posts": 960,
-  "unmatched_by_path": {
+  "round5_by_path": {
     "/bbs/ibbsk.cgi": 23,
-    "/bbs/index.cgi": 1514,
+    "/bbs/index.cgi": 505,
     "/bbs/isrch.cgi": 14,
     "/bbs2/cf.cgi": 3,
     "/bbs2/cfs.cgi": 2,
     "/chat/color.php": 2,
+    "/dic/": 1,
     "/dic/bg.gif": 1,
-    "/dic/index.cgi": 214,
+    "/dic/index.cgi": 230,
     "/dic/zitenstyle.css": 1,
     "/dic/zitentop.html": 1,
-    "/fc/join/form2.shtml": 1
+    "/fc/join/form2.shtml": 4
   },
-  "unmatched_captures": 1791,
-  "unmatched_digests": 1776,
-  "unmatched_public_page_digests": 262,
-  "unmatched_v0_digests": 1514,
+  "round5_discussion_posts": 0,
+  "round5_exact": 786,
+  "round5_new_posts": 0,
+  "round5_responses": 787,
+  "suspected_ads": 315,
+  "threads_with_posts": 960,
+  "topic_menu_links": 2482,
+  "topic_menu_routes": 1143,
+  "topic_menu_rows": 6795,
+  "topics_with_changes": 174,
+  "topics_with_menus": 610,
+  "unmatched_by_path": {
+    "/bbs/index.cgi": 1009
+  },
+  "unmatched_captures": 1009,
+  "unmatched_digests": 1009,
+  "unmatched_public_page_digests": 0,
+  "unmatched_v0_digests": 1009,
   "v0_snapshot_responses": 827,
   "verified_date_methods": {
     "gif_lf": 55,
-    "matching_bytes": 133,
+    "matching_bytes": 146,
     "quotation": 146
   },
-  "verified_dates": 334,
+  "verified_dates": 347,
   "verified_gifs": {
+    "3T5NXCWNBR6OU24GEXSBSHGN37F66A2C": {
+      "append_hex": "0a",
+      "file": "_history/3T5NXCWNBR6OU24GEXSBSHGN37F66A2C-verified.gif",
+      "sha256": "eecbe9d81fcf8aa67935952fe0454c7ff4b45d9be0c6f812245fa7000756d195",
+      "sources": [
+        "https://web.archive.org/web/20051125173230id_/http://www.century.st/dic/bg.gif"
+      ]
+    },
     "44ATOMQBD7AIWWEFC5UOLZPFJSXPFKAX": {
       "append_hex": "0a",
       "file": "_history/44ATOMQBD7AIWWEFC5UOLZPFJSXPFKAX-verified.gif",

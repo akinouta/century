@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,noarchive">
+<title>川嶋あい辞典 · Century 公开存档</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192443;--blue:#18388c;--line:#d9dfed;--grey:#56637a}
+body{margin:0;border-top:5px solid var(--blue);background:#fcfdff;color:var(--ink);font:15px/1.65 Arial,"Noto Sans CJK SC",sans-serif}
+main{max-width:990px;margin:auto;padding:30px 30px 80px}
+header,nav,form,.bar,footer,.tools,h2{display:flex;align-items:center;flex-wrap:wrap;gap:9px 17px}
+header{margin-bottom:24px;gap:14px 24px}
+header img{display:block;width:150px}
+h1,h2,h3,p{margin:0}
+h1{font-size:25px;letter-spacing:.06em}
+header p,small,.bar,.tools,.help{font-size:13px;color:var(--grey)}
+nav{margin-left:auto;gap:9px}
+a,summary{color:var(--blue);cursor:pointer;text-underline-offset:3px}
+nav a{border:1px solid var(--blue);text-decoration:none;padding:6px 11px;font-size:14px}
+nav a.primary{background:var(--blue);color:white}
+form{gap:10px}
+input,button,select{font:inherit;color:inherit;background:white;padding:8px 12px;border:1px solid #b2bed7;border-radius:3px;min-width:0;cursor:pointer}
+input{cursor:text;flex:1;min-width:150px}
+button:disabled{cursor:default;color:#9aa5bc}
+.bar{margin:14px 0 8px;justify-content:space-between}
+#results{border-top:2px solid var(--blue)}
+article{padding:18px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+h2{font-size:19px;line-height:1.5;gap:3px 12px}
+h2 a{text-decoration:none}
+h2 a:hover{text-decoration:underline}
+h2 small{font-size:14px;font-weight:400}
+h2 span{background:#e8eefb;color:#254a94;font-size:12px;font-weight:500;padding:1px 7px}
+h2 b{font-size:12px;color:#956300;background:#fff1cf;font-weight:500;padding:1px 7px}
+article p{margin:8px 0;white-space:pre-line}
+.tools{gap:5px 17px;margin-top:8px}
+details{margin:13px 0;border-left:3px solid #edb72f;padding:1px 0 1px 15px}
+summary{font-size:14px}
+section{margin:12px 0}
+h3{font-size:14px;color:var(--blue)}
+ul{margin:4px 0 8px;padding-left:21px}
+li{white-space:pre-line;margin:4px 0}
+mark{background:#ffeba8;color:inherit}
+footer{justify-content:center;margin:22px 0}
+.help{padding-top:13px;border-top:1px solid var(--line)}
+@media(max-width:700px){
+main{padding:18px 15px 55px}header{gap:12px 17px;margin-bottom:18px}
+header img{width:108px}header div{flex:1}h1{font-size:20px}nav{margin:0}
+input{flex-basis:100%}select{flex:1}h2{font-size:17px}.tools{gap:6px 13px}
+}
+</style>
+<main>
+<header>
+<a href="index.html"><img src="img/HPcentury-2.gif" alt="Century"></a>
+<div><h1 lang="ja">川嶋あい辞典</h1><p id="summary"></p></div>
+<nav><a href="2004/dic/index.html" class="primary">日文原版 ↗</a><a href="archive.html#view=past&amp;category=川嶋あい辞典">历史目录</a><a href="forum.html">论坛</a></nav>
+</header>
+<form id="filters" role="search">
+<input type="search" id="q" aria-label="搜索辞典" placeholder="输入词名、读音、日文正文或 #编号">
+<select id="cat" aria-label="原站分类"><option value="">全部分类</option></select>
+<select id="mode" aria-label="收录范围"><option value="">全部词条</option><option value="multiple">多个版本</option><option value="listed">仅存目录</option></select>
+</form>
+<div class="bar"><span id="report" role="status"></span><a href="#q=">清除筛选</a></div>
+<div id="results"></div>
+<footer><button id="prev">上一页</button><small id="page"></small><button id="next">下一页</button></footer>
+<p class="help">资料取自 2007 年 4 月 27 日前公开的辞典快照，保留当时的分类、署名与个人意见。快照日期按 UTC 标注。词条链接可打开对应的日文原页，旧站的写入和管理功能已停用。</p>
+<noscript>搜索需要 JavaScript。也可直接打开上方的日文原版。</noscript>
+</main>
+<script src="_assets/dictionary.js"></script>
+<script>
+const $=id=>document.getElementById(id),rows=window.centuryDictionary
+const norm=s=>s.normalize('NFKC').toLowerCase()
+const day=s=>s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6,8)
+const main=r=>r.versions[0]||r.menu
+const needle=v=>[v.name,v.reading,v.category,...v.sections.flat(2)].join(' ')
+const corpus=rows.map(r=>norm([r.menu?.name,...r.versions.map(needle)].join(' ')))
+const terms=rows.filter(r=>r.versions.length)
+$('summary').textContent=terms.length+' 个词条 · '+(rows.length-terms.length)+' 个仅存目录'
+const el=(tag,name='')=>{const node=document.createElement(tag);node.textContent=name;return node}
+function link(text,href){const a=el('a',text);a.href=href;return a}
+function hit(node,text,q){
+  const pos=q?text.toLowerCase().indexOf(q):-1
+  if(pos<0)node.textContent=text
+  else node.append(text.slice(0,pos),el('mark',text.slice(pos,pos+q.length)),text.slice(pos+q.length))
+}
+for(const c of new Set(terms.map(r=>main(r).category)))$('cat').add(new Option(c,c))
+let page=1
+const size=18
+function content(v,q,open,older){
+  const group=el('details')
+  group.open=open
+  group.append(el('summary',(older?'较早版本':'查看释义和留言')+' · '+day(v.stamp)))
+  for(const [heading,lines] of v.sections){
+    const section=el('section'),list=el('ul')
+    section.lang='ja'
+    for(const text of lines){
+      const item=el('li')
+      hit(item,text,q)
+      list.append(item)
+    }
+    section.append(el('h3',heading),list)
+    group.append(section)
+  }
+  if(v.split_links.length)group.append(el('p','原站的自动链接拆开了日文字符。此处移除错位标签，文字字节保持原样。'))
+  group.append(link('打开这份原页',v.source))
+  return group
+}
+function card(r,q,single){
+  const item=el('article'),h=el('h2'),v=main(r)
+  h.lang='ja'
+  const title=link('','#q=%23'+r.number)
+  hit(title,v.name,q)
+  h.append(title)
+  if(r.versions.length){
+    h.append(el('small',v.reading),el('span',v.category))
+    if(r.versions.length>1)h.append(el('b',r.versions.length+' 个版本'))
+  }else h.append(el('b','仅存目录'))
+  h.append(el('small','#'+r.number))
+  item.append(h)
+  const tools=el('div')
+  tools.className='tools'
+  if(r.versions.length){
+    if(!single){
+      const lines=v.sections.flatMap(s=>s[1])
+      const line=lines.find(s=>q&&norm(s).includes(q))||lines[0]||''
+      const start=q?Math.max(0,norm(line).indexOf(q)-45):0
+      const intro=el('p')
+      intro.lang='ja'
+      hit(intro,(start?'…':'')+line.slice(start,start+122)+(line.length>start+122?'…':''),q)
+      item.append(intro)
+    }
+    for(const [i,version] of r.versions.entries()){
+      const open=single||$('mode').value==='multiple'||!!(q&&norm(needle(version)).includes(q)&&!norm(v.name).includes(q))
+      item.append(content(version,q,open,i>0))
+    }
+    tools.append(link('原页快照 · '+day(v.stamp),v.source))
+  }else item.append(el('p','在当时的日文目录中找到了这个名称，尚未取得该词条的正文。'))
+  if(r.menu){
+    const anchor='#term-'+r.number
+    tools.append(link('原目录 · '+day(r.menu.stamp),r.menu.source+anchor))
+    if(!r.versions.length&&r.menu.category)tools.append(link('原站分类 · '+r.menu.category,r.menu.category_source+anchor))
+    if(r.older_menus.length||!r.versions.length){
+      const dates=el('details')
+      dates.append(el('summary','原目录的更新记录 · '+(r.older_menus.length+1)))
+      dates.open=single&&!r.versions.length
+      for(const entry of [r.menu,...r.older_menus]){
+        const row=el('p')
+        row.append(link(day(entry.stamp),entry.source+anchor),'　'+entry.name+' ('+entry.count+') ('+entry.updated+')')
+        dates.append(row)
+      }
+      item.append(dates)
+    }
+  }
+  item.append(tools)
+  return item
+}
+function render(){
+  const q=norm($('q').value.trim()),cat=$('cat').value,mode=$('mode').value
+  const filtered=rows.filter((r,i)=>(!cat||main(r).category===cat)&&(!mode||(mode==='listed'?!r.versions.length:r.versions.length>1))&&
+    (/^#\d+$/.test(q)?Number(q.slice(1))===r.number:corpus[i].includes(q)))
+  const end=Math.max(1,Math.ceil(filtered.length/size))
+  page=Math.min(end,Math.max(1,page))
+  $('report').textContent=filtered.length?'找到 '+filtered.length+' 个词条':'没有匹配的词条，请调整筛选条件。'
+  $('results').replaceChildren(...filtered.slice((page-1)*size,page*size).map(r=>card(r,q,filtered.length===1)))
+  $('prev').disabled=page===1;$('next').disabled=page===end;$('page').textContent=page+' / '+end
+  history.replaceState(null,'','#'+new URLSearchParams({q:$('q').value,cat,mode,p:page}))
+}
+function load(){
+  const params=new URLSearchParams(location.hash.slice(1))
+  for(const id of ['q','cat','mode'])$(id).value=params.get(id)||''
+  page=parseInt(params.get('p'),10)||1
+  render()
+}
+$('filters').onsubmit=e=>e.preventDefault()
+$('filters').oninput=()=>{page=1;render()}
+$('prev').onclick=()=>{page--;render();$('filters').scrollIntoView()}
+$('next').onclick=()=>{page++;render();$('filters').scrollIntoView()}
+window.onhashchange=()=>{load();scrollTo(0,0)}
+load()
+</script>
+</html>

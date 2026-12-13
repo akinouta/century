@@ -8,6 +8,9 @@
 
 | 路径 | 内容 |
 | --- | --- |
+| [dictionary.html](website/public/dictionary.html) | 「川嶋あい辞典」检索页，支持日文词名、读音、正文及编号 |
+| [2004/dic/](website/public/2004/dic/index.html) | 原版左右分框，左侧点「全表示」后选择词条 |
+| [forum.html#scope=topics](website/public/forum.html#scope=topics) | 讨论串目录和有日期的标题、回复数 |
 | [bbs/sakidori.html](website/public/bbs/sakidori.html) | 「先取りBBS」原版入口，选择「保存分を読む」连读发言 |
 | [forum.html#board=early](website/public/forum.html#board=early) | 单独检索「先取りBBS」，同号帖子与 aibbs 分开 |
 | [aichat/index.html](website/public/aichat/index.html) | 聊天室与《CHAT講座》，仅供阅读 |
@@ -18,13 +21,37 @@
 | [forum.html#scope=refs](website/public/forum.html#scope=refs) | 仅有转贴、删除公告、提及或手机版导航的编号 |
 | [forum.html#scope=versions](website/public/forum.html#scope=versions) | 同一帖子的不同正文及快照 |
 | [forum.html#scope=listing](website/public/forum.html#scope=listing) | 仅存目录，点“原目录”可定位到原页 |
-| [archive.html#view=latest](website/public/archive.html#view=latest) | 第三轮抓取记录、论坛分页及演出菜单 |
+| [archive.html#view=latest](website/public/archive.html#view=latest) | 第五轮直接取回的快照 |
+| [archive.html#view=common](website/public/archive.html#view=common) | 第三轮 Common Crawl 记录、论坛分页及演出菜单 |
 | [archive.html#view=past&q=mode%3Dran](website/public/archive.html#view=past&q=mode%3Dran) | 2004 至 2005 年的「発言ランク」 |
 | [forum.html#scope=new](website/public/forum.html#scope=new) | 历次增补的帖子。可输入日文关键词、昵称或 `#编号` |
 | [forum.html#board=ai&topic=1](website/public/forum.html#board=ai&topic=1) | 2003 年 11 月 10 日「新BBSです」和 12 条回复 |
 | [archive.html#view=added](website/public/archive.html#view=added) | 各轮直接取回的页面和文件 |
 | [archive.html#view=pictures](website/public/archive.html#view=pictures) | 历史图片，点缩略图打开原尺寸文件 |
 | [archive.html#view=past](website/public/archive.html#view=past) | 全部历史条目，含相同内容的多个日期与核验通过的本地还原页 |
+
+## 第五轮增补
+
+与[第四轮提交 e8b1199](https://github.com/akinouta/century/tree/e8b1199b28377729163e07b129a5bc8ea2332377)对照，新增 **787 份原始响应**。另有 215 个日期或地址可由已存内容和档案馆的整页摘要独立核对。历史目录由 6,417 条增至 **7,419 条**。
+
+### 辞典
+
+- 恢复了 [2004 年日文分框入口](website/public/2004/dic/index.html)、注意事项、背景图、样式表及按读音、分类和更新时间排列的目录。[一周年首页](website/public/2003/index.html)底部的 DICTIONARY 也已接回 2004 年的快照。入口、目录、词条和图片跨越不同日期，未假定它们曾在同一天同时显示。
+- 站方[更新记录](website/public/pastinfo.htm)记载辞典自 2007 年 4 月 27 日起转为会员专用。这里只收录此前公开的资料。431 份辞典快照最早为 2004 年 6 月 15 日，最晚为 2007 年 1 月 27 日，涉及 234 种不同内容。现站会员入口仍显示访问提示。
+- 原目录中找到 **205 个词名**。索引中有可核对正文的 **204 个词条**均已取回，共 212 个版本。8 个词条各有两版，包括[餃子の歌](website/public/dictionary.html#q=%234)和[ハチ公](website/public/dictionary.html#q=%2355)。[第 213 号「あいす」](website/public/dictionary.html#q=%23213)只留有目录，原分类为「人物」，原页标注的更新时间为 2005 年 1 月 13 日 20:52。按原网址查询至 2007 年 4 月 26 日的 CDX，没有返回该页。另有 28 个词条在目录中留下不同的更新记录。
+- [dictionary.json](website/dictionary.json)记录词条、版本、原目录、日期和文件。阅读版依据原始分框的声明用 EUC-JP 显示。旧程序曾在多字节字符中间插入关键词链接。阅读副本移除 6 处错位的链接标签并保留所有文字字节，例如[第 20 号](website/public/dictionary.html#q=%2320)。其余有效词条链接继续指向本地原页。未存的分类分页有 150 处链接可按原文小节标题接到最接近的完整目录。
+
+### 论坛
+
+- [讨论串目录](website/public/forum.html#scope=topics)列出默认展示的 648 个有首帖的讨论串。610 个有原目录，174 个有不止一种标题或回复数。例见[第 8159 号「AIMANIA更新」](website/public/forum.html#scope=topics&q=%238159)。此串共保存 200 条发言，含首帖。原站目录最后一次标有 313 条回复。原站的记录与本地实际收录数量分开显示。
+- 在[原始菜单记录](website/forum-menus.json)里补齐 4 个曾被截断的完整标题，包括[第 17012 号](website/public/forum.html#scope=listing&q=%2317012)。保留简称和原来的回复数。接回 2,482 处失效的菜单链接，给 1,143 个此前没有落点的主板、手机版和问答板旧网址补上导航。已能回放的实际页面优先保留。
+- 取回了此前只会跳至 12 月版本的 [2004 年 10 月 17 日分页](website/public/archive.html#view=latest&q=20041017204345)，核对出 37 条已有发言。该批共 505 份主论坛分页和引用页，其他记录含搜索、问答、旧表单、聊天室颜色页和辞典。新增的论坛页面没有带来新的独立正文，默认展示的帖子仍为 6,659 条。
+
+### 原始文件与校验
+
+[round5.cdx.json](supplement/round5.cdx.json)保存 220 条新索引，其中辞典 212 条、入会申请表 6 条、聊天颜色页 2 条。来自 Internet Archive CDX 对 Century 公开网址的查询和截止到 2007 年 4 月 26 日的辞典查询。按完整地址和时间排除既有记录。原始响应保存在 [round5.warc.gz](supplement/round5.warc.gz)，对应[逐项清单](supplement/round5.json)。
+
+787 份响应逐条验证回放日期与 SHA-256。786 份的原始字节与索引 SHA-1 直接吻合。另 1 份为辞典背景图，原回放文件 925 字节，追加一个换行字节后的副本通过原索引校验。二者分别保留。共 4,737 种已知的索引摘要中，3,728 种可核对，尚缺的 1,009 种均为主论坛引用页。引用页可能重复包含多条已存发言或只显示表单，缺少的摘要数不能用来推算遗失帖子数。
 
 ## 第四轮增补
 

@@ -10,7 +10,11 @@ from collect import alias
 
 
 def location(url):
-    host, path, _ = key(url)
+    host, path, args = key(url)
+    if path == "/dic/index.cgi" and not args:
+        # These seven unparameterized CGI addresses replay the frameset.
+        # Reuse still requires a byte-for-byte match to each target digest.
+        path = "/dic/"
     if path in ("/index.shtml", "/fc/index.shtml"):
         path = path.removesuffix("index.shtml")
     return host, path

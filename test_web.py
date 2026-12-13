@@ -104,6 +104,20 @@ class Website(unittest.TestCase):
         self.assertEqual(len(third), report["round3_responses"])
         self.assertTrue(all(m["received_sha1_base32"] == m["cdx_sha1"] for m in third))
         responses.extend(third)
+        fifth = json.loads((ROOT / "supplement/round5.json").read_text())
+        self.assertEqual(len(fifth), report["round5_responses"])
+        self.assertEqual(
+            sum(m["received_sha1_base32"] == m["cdx_sha1"] for m in fifth), report["round5_exact"]
+        )
+        self.assertEqual(
+            [
+                urlsplit(m["original_url"]).path
+                for m in fifth
+                if m["received_sha1_base32"] != m["cdx_sha1"]
+            ],
+            ["/dic/bg.gif"],
+        )
+        responses.extend(fifth)
         received = {m["url"] for m in responses}
         old = {m["url"] for m in json.loads((ROOT / "archive/history.json").read_text())}
         inferred = json.loads((self.root / "quotation-sources.json").read_text())
@@ -165,6 +179,7 @@ class Website(unittest.TestCase):
             "supplement/additional.json",
             "supplement/round2.json",
             "supplement/round3.json",
+            "supplement/round5.json",
         ):
             if (ROOT / path).is_file():
                 assignments.append({r["url"] for r in json.loads((ROOT / path).read_text())})
@@ -201,10 +216,14 @@ class Website(unittest.TestCase):
         report = json.loads((self.root / "recovery.json").read_text())
         originals = {
             m["url"]: m
-            for path in ("archive/history.json", "supplement/additional.json")
+            for path in (
+                "archive/history.json",
+                "supplement/additional.json",
+                "supplement/round5.json",
+            )
             for m in json.loads((ROOT / path).read_text())
         }
-        self.assertEqual(len(report["verified_gifs"]), 15)
+        self.assertEqual(len(report["verified_gifs"]), 16)
         for expected, item in report["verified_gifs"].items():
             data = (self.public / item["file"]).read_bytes()
             self.assertEqual(digest(data), expected)
@@ -245,8 +264,15 @@ class Website(unittest.TestCase):
         )
         self.assertEqual(sum(p[11] for p in posts), report["round2_new_posts"])
         self.assertEqual(sum(p[12] for p in posts), report["round3_new_posts"])
-        self.assertEqual(len(posts) - report["round3_new_posts"], 6263)
-        self.assertEqual(len(posts) - report["round2_new_posts"] - report["round3_new_posts"], 6225)
+        self.assertEqual(sum(p[14] for p in posts), report["round5_new_posts"])
+        self.assertEqual(len(posts) - report["round3_new_posts"] - report["round5_new_posts"], 6263)
+        self.assertEqual(
+            len(posts)
+            - report["round2_new_posts"]
+            - report["round3_new_posts"]
+            - report["round5_new_posts"],
+            6225,
+        )
         self.assertTrue(any(p[0] == "ai" and p[1] == 5760 and p[11] for p in posts))
         self.assertEqual(report["directory_only"], len(directory))
         self.assertEqual(
@@ -418,7 +444,7 @@ class Website(unittest.TestCase):
         self.assertEqual(len({(p[0], p[1]) for p in posts}), len(posts))
         self.assertEqual(sum(p[0] == "ai" and p[2] == 1 for p in posts), 13)
         snapshots = {}
-        for _, number, _, _, _, _, body, path, _, _, count, _, _, _ in posts:
+        for _, number, _, _, _, _, body, path, _, _, count, *_ in posts:
             self.assertTrue(body.strip())
             self.assertNotIn("\ufffd", body)
             self.assertGreater(count, 0)
@@ -442,7 +468,7 @@ class Website(unittest.TestCase):
             )
             page.locator("#latest").click()
             self.assertIn(
-                str(report["round3_responses"] + report["common_crawl_records"]),
+                str(report["round5_responses"]),
                 page.locator("#report").inner_text(),
             )
             self.assertTrue(page.locator("#highlights").is_visible())
@@ -461,7 +487,7 @@ class Website(unittest.TestCase):
             page.locator("article").first.wait_for()
             page.locator("#scope").select_option("latest")
             self.assertIn(
-                str(report["round3_discussion_posts"]),
+                str(report["round5_discussion_posts"] or report["round3_discussion_posts"]),
                 page.locator("#report").inner_text(),
             )
             page.locator("#scope").select_option("listing")
@@ -522,6 +548,123 @@ class Website(unittest.TestCase):
                     dest = (f.parent / url.path).resolve()
                     self.assertTrue(dest.is_relative_to(self.public) and dest.is_file(), (f, value))
                     self.assertNotIn("_status", dest.parts, (f, value))
+
+    def test_topic_menus(self):
+        report = json.loads((self.root / "recovery.json").read_text())
+        rows = json.loads((self.root / "forum-menus.json").read_text())
+        self.assertEqual(len(rows), report["topic_menu_rows"])
+        self.assertGreaterEqual(report["topics_with_menus"], 610)
+        self.assertEqual(report["full_directory_titles"], 4)
+        self.assertGreaterEqual(report["topic_menu_links"], 2400)
+        pages = {}
+        for r in rows:
+            if r["source"] not in pages:
+                pages[r["source"]] = (self.public / r["source"]).read_bytes()
+            self.assertEqual(pages[r["source"]].count(f'id="{r["anchor"]}"'.encode()), 1)
+            self.assertNotIn("\ufffd", r["title"])
+        self.assertIn("ゆっきースレッド", [r["title"] for r in rows if r["number"] == 13211])
+        self.assertEqual({r["board"] for r in rows}, {"qa", "early", "ai"})
+        for url, end in [
+            ("/bbs/index.cgi?mode=res&namber=13211&no=0", "board=ai&topic=13211"),
+            ("/bbs/ibkt.cgi?mode=al2&nam=17012&no=0", "board=ai&scope=listing&q=%2317012"),
+        ]:
+            self.assertEqual(self.routes["captures"][url], "/forum.html#" + end)
+
+    def test_topic_menu_navigation(self):
+        with serve(self.root) as base, sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+            page = browser.new_page(viewport={"width": 390, "height": 840}, locale="ja-JP")
+            page.set_default_timeout(5500)
+            page.goto(base + "forum.html#scope=topics&q=%238159")
+            self.assertEqual(page.locator("h2").inner_text(), "AIMANIA更新")
+            self.assertTrue(page.locator(".menu-history p").first.is_visible())
+            self.assertIn("313 条回复", page.locator(".menu-history p").first.inner_text())
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
+            page.locator(".menu-history a").first.click()
+            page.locator("#entry-8159").wait_for(state="attached")
+            page.goto(base + "forum.html#scope=topics&q=ゆっきースレッド")
+            self.assertEqual(page.locator("h2").inner_text(), "ゆっきー（中島有紀）スレッド")
+            self.assertIn("ゆっきースレッド", page.locator(".menu-history").inner_text())
+            page.goto(base + "bbs/index.cgi?namber=17012&mode=res&no=0")
+            self.assertIn("長田（神戸）", page.locator("h2").inner_text())
+            page.get_by_text("完整标题出处", exact=False).click()
+            page.locator("#entry-17012").wait_for(state="attached")
+            page.goto(base + "bbs/")
+            page.locator('a[href$="board=ai&topic=13211"]').first.click()
+            page.locator("#focus").wait_for()
+            self.assertIn("中島有紀", page.locator("h2").first.inner_text())
+            browser.close()
+
+    def test_dictionary_sources(self):
+        report = json.loads((self.root / "recovery.json").read_text())
+        dic = json.loads((self.root / "dictionary.json").read_text())
+        self.assertTrue(all(row["stamp"] < "20070427000000" for row in dic["sources"].values()))
+        self.assertEqual(report["dictionary_dates"], len(dic["sources"]))
+        self.assertEqual(
+            report["dictionary_words"], sum(bool(e["versions"]) for e in dic["entries"])
+        )
+        self.assertEqual(
+            report["dictionary_versions"], sum(len(e["versions"]) for e in dic["entries"])
+        )
+        self.assertEqual(self.routes["captures"]["/dic/"], "/restricted.html")
+        rows = {e["number"]: e for e in dic["entries"]}
+        self.assertEqual(report["dictionary_words"], 204)
+        self.assertEqual(report["dictionary_versions"], 212)
+        self.assertEqual(report["dictionary_index_only"], 1)
+        self.assertEqual(report["dictionary_menu_variants"], 28)
+        self.assertEqual(rows[1]["versions"][0]["reading"], "かわしまあい")
+        self.assertEqual(rows[213]["menu"]["name"], "あいす")
+        self.assertEqual(rows[213]["versions"], [])
+        self.assertEqual(rows[213]["menu"]["updated"], "2005/1/13,20:52")
+        self.assertEqual(rows[213]["menu"]["category"], "人物")
+        self.assertIn("ただ若く", str(rows[20]["versions"][0]["sections"]))
+        self.assertNotIn("\ufffd", str(rows))
+        for key, entry in rows.items():
+            for menu in [entry["menu"], *entry["older_menus"]]:
+                page = (self.public / menu["source"]).read_bytes()
+                self.assertEqual(page.count(f'id="term-{key}"'.encode()), 1)
+            for row in entry["versions"]:
+                info = dic["sources"][row["source"]]
+                self.assertEqual(info["stamp"], row["stamp"])
+                self.assertTrue(info["address"].endswith("data=" + str(key)))
+                raw = (self.public / row["source"]).read_bytes()
+                self.assertEqual(charset(raw), "euc_jp")
+                self.assertEqual(raw.decode("euc_jis_2004", "replace").count("\ufffd"), 0)
+
+    def test_dictionary_navigation(self):
+        with serve(self.root) as base, sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+            page = browser.new_page(viewport={"width": 390, "height": 849}, locale="ja-JP")
+            page.set_default_timeout(5500)
+            errors = []
+            page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.goto(base + "dictionary.html#q=%2320")
+            self.assertIn("ただ若く", page.locator("article").inner_text())
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
+            page.locator("#q").fill("かわしまあい")
+            self.assertTrue(
+                page.get_by_role("link", name="川嶋あい", exact=True).first.is_visible()
+            )
+            page.locator("#q").fill("#213")
+            self.assertIn("仅存目录", page.locator("article").inner_text())
+            page.set_viewport_size({"width": 1130, "height": 820})
+            page.get_by_text("日文原版", exact=False).click()
+            page.wait_for_url(base + "2004/dic/index.html")
+            page.wait_for_load_state("load")
+            left = page.frame(name="index")
+            right = page.frame(name="view")
+            left.get_by_text("全表示", exact=True).click()
+            left.get_by_role("link", name="川嶋あい", exact=True).click()
+            right.get_by_text("項目名", exact=True).first.wait_for()
+            self.assertIn("かわしまあい", right.locator("table").first.inner_text())
+            self.assertEqual(right.evaluate("document.characterSet"), "EUC-JP")
+            self.assertTrue(
+                right.evaluate('getComputedStyle(document.body).backgroundImage.includes(".gif")')
+            )
+            self.assertEqual(len(page.context.pages), 1)
+            self.assertEqual(errors, [])
+            browser.close()
 
     def test_interactive_site(self):
         with serve(self.root) as base, sync_playwright() as pw:

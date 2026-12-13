@@ -13,6 +13,7 @@ from urllib.parse import parse_qs, quote, urljoin, urlsplit
 from build_history import build, key, time_value
 from build_site import ATTR, XREA_JS, body_for, convert, mirror, rel, write
 from collect import HOME, charset
+from dictionary_archive import publish_dictionary
 from forum import publish
 from restore import extract
 from wayback import extend
@@ -552,6 +553,7 @@ def rebuild(output, source=ROOT, *, expanded=True):
         assemble(staged, live, past, names, archive)
         if expanded:
             publish(source, staged, past, old, new, copies, stats)
+            publish_dictionary(source, staged, past, stats, relocate)
             save_json(staged / "recovery.json", stats)
             save_json(staged / "identical-sources.json", copies)
             save_json(staged / "quotation-sources.json", recipes)
