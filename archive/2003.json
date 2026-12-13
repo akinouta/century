@@ -1,0 +1,20 @@
+{
+  "/": {
+    "index_time_utc": "20031118183104",
+    "digest": "5PC43Z47IHYY5CE3BATT6BEA75KUJW76",
+    "response": "https://web.archive.org/web/20071019044059id_/http://www.century.st:80/",
+    "file": "2003/index.html"
+  },
+  "/indexa.shtml": {
+    "index_time_utc": "20031121123300",
+    "digest": "5MYPMLHSHXKJ25BON3G7E4BM6H2EQLJE",
+    "response": "https://web.archive.org/web/20031121123300id_/http://www.century.st:80/indexa.shtml",
+    "file": "2003/indexa.html"
+  },
+  "/b.htm": {
+    "index_time_utc": "20031121122728",
+    "digest": "NQHJOFK2JC2HNHIGOFEQB3Y6LTC4PWLH",
+    "response": "https://web.archive.org/web/20041204072023id_/http://www.century.st:80/b.htm",
+    "file": "2003/b.htm"
+  }
+}

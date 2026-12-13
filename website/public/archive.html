@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Century 资料目录 · 川嶋あい</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#192443;--blue:#18388c;--gold:#e8ac24;--line:#d9dfed;--grey:#56637a}
+body{margin:0;color:var(--ink);background:#fcfdff;font:15px/1.6 Arial,"Noto Sans CJK SC",sans-serif;border-top:5px solid var(--blue)}
+main{max-width:990px;margin:auto;padding:36px 30px 64px}
+header{display:flex;align-items:center;gap:28px;border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:25px}
+header img{width:192px;display:block}
+h1{font-size:23px;margin:0;letter-spacing:.04em}
+p{margin:4px 0;color:var(--grey);font-size:14px}
+a{color:var(--blue);text-underline-offset:3px}
+header aside{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}header a{margin-left:auto;border:1px solid var(--blue);padding:7px 15px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:28px;border-bottom:1px solid var(--line)}
+button,input,select{font:inherit;color:inherit;border:1px solid #bdc7db;border-radius:3px;background:white;padding:7px 12px;cursor:pointer}
+button:hover,header a:hover{background:#f1f4fc}
+button:disabled{color:#93a1b7;cursor:default}
+nav button{background:none;font-size:17px;padding:7px 2px 11px;border:none;border-bottom:3px solid transparent;border-radius:0}
+nav button[aria-pressed=true]{font-weight:bold;color:var(--blue);border-bottom-color:var(--gold)}
+small{font-size:13px;color:var(--grey);font-weight:400}
+#hint{margin:16px 0 18px}
+form{display:flex;gap:12px}
+input{flex:1;min-width:130px;cursor:text}
+#report{margin:19px 0 6px;font-size:13px;color:var(--grey)}
+ul{padding:0;margin:0;list-style:none;border-top:2px solid var(--blue)}
+li{display:grid;grid-template-columns:100px minmax(0,1fr) 114px;align-items:center;border-bottom:1px solid var(--line);padding:12px 4px}
+li>a{display:block;overflow-wrap:anywhere;font-weight:600;text-decoration:none}
+li>a:hover{text-decoration:underline}
+li small{display:block;overflow-wrap:anywhere;font:12px/1.8 ui-monospace,monospace}
+li span{font-size:13px;color:var(--grey)}
+time{text-align:right;font-variant-numeric:tabular-nums;color:var(--grey);font-size:13px}
+footer{display:flex;justify-content:center;gap:14px;margin-top:22px;align-items:center}
+@media(max-width:680px){main{padding:18px 15px 36px}header{flex-wrap:wrap;gap:14px;padding-bottom:16px;margin-bottom:13px}
+header img{width:118px}header a{padding:6px 8px;font-size:13px}header aside{gap:5px}header div{order:3;width:100%}h1{font-size:20px}form{flex-wrap:wrap;gap:8px}form input{flex-basis:100%}
+li{grid-template-columns:1fr auto;padding:10px 3px;gap:4px}li>a{grid-row:2;grid-column:1/3}time{grid-column:2;grid-row:1}nav{gap:12px;flex-wrap:wrap}nav button{font-size:15px}}
+@media(max-width:375px){nav{gap:9px}nav button{font-size:14px}nav small{display:block}header img{width:90px}}
+</style>
+<main>
+<header><img src="img/HPcentury-2.gif" alt="Century"><div><h1>川嶋あい · 资料目录</h1>
+<p>离线存档附录　／　保留原文与原站版式</p></div><aside><a href="2003/index.html">2003 年首页</a><a href="index.html">现站首页 ↗</a></aside></header>
+<nav aria-label="选择资料集">
+<button id="current">现站页面 <small></small></button><button id="past">历史快照 <small></small></button>
+<button id="recovered">失效页补档 <small></small></button>
+</nav>
+<p id="hint"></p>
+<form id="controls" role="search">
+<input id="search" aria-label="搜索" type="search" placeholder="搜索标题、开头文字或文件名">
+<select id="section" aria-label="分类"></select><select id="year" aria-label="快照年份"></select>
+</form>
+<div id="report" aria-live="polite"></div><ul id="results"></ul>
+<footer><button id="prev">上一页</button><span id="position"></span><button id="next">下一页</button></footer>
+<noscript>目录检索需要 JavaScript。可从上方链接直接进入离线首页。</noscript>
+</main>
+<script src="_assets/catalogue.js"></script>
+<script>
+const $ = id => document.getElementById(id)
+const rows = window.centuryRecords
+const pageSize = 40
+const historyRows = rows.filter(r=>r[1])
+const currentRows = rows.filter(r=>!r[1])
+const recoveredRows = historyRows.filter(r=>r[5])
+$('current').querySelector('small').textContent=currentRows.length
+$('past').querySelector('small').textContent=historyRows.length
+$('recovered').querySelector('small').textContent=recoveredRows.length
+let list, page
+function entry(tag,text) {
+  const el=document.createElement(tag)
+  el.textContent=text
+  return el
+}
+function show() {
+  const view=list===recoveredRows?'recovered':list===historyRows?'past':'live'
+  const term=$('search').value.trim().toLowerCase()
+  const category=$('section').value
+  const year=$('year').value
+  const all=list.filter(([group,stamp,path,title,url])=>
+    (!category || group===category) && (!year || stamp.startsWith(year)) &&
+    [title,url,path,stamp].some(value=>value.toLowerCase().includes(term)))
+  const pages=Math.max(1,Math.ceil(all.length/pageSize))
+  page=Math.min(pages,Math.max(1,page))
+  $('report').textContent=all.length ? '共 '+all.length+' 条记录' : '没有匹配记录，请调整关键词或分类。'
+  $('results').replaceChildren()
+  for(const [group,stamp,path,title,url] of all.slice((page-1)*pageSize,page*pageSize)) {
+    const row=entry('li','')
+    const link=entry('a',title)
+    link.href=path
+    link.lang='ja'
+    link.append(entry('small',url.replace(/^https?:\/\/(www\.)?century\.st(:80)?\//,'/') ))
+    row.append(entry('span',group),link)
+    if(stamp) row.append(entry('time',stamp.slice(0,4)+'-'+stamp.slice(4,6)+'-'+stamp.slice(6,8)))
+    $('results').append(row)
+  }
+  $('position').textContent=page+' / '+pages
+  $('prev').disabled=page===1
+  $('next').disabled=page===pages
+  window.history.replaceState(null,'','#'+new URLSearchParams({view,category,year,q:$('search').value,p:page}))
+}
+function reset(view, state=new URLSearchParams()) {
+  const recovered=view==='recovered'
+  const past=view==='past'||recovered
+  list=recovered?recoveredRows:past?historyRows:currentRows
+  page=Number(state.get('p'))||1
+  $('past').setAttribute('aria-pressed',past&&!recovered)
+  $('recovered').setAttribute('aria-pressed',recovered)
+  $('current').setAttribute('aria-pressed',!past)
+  $('hint').textContent=recovered
+    ? '这些地址在现站已失效。下列快照取自 Internet Archive，按抓取日（UTC）排列，同一地址可能有多个版本，部分内容仍有缺失。'
+    : past
+    ? '日期为 Internet Archive 抓取日（UTC）。旧页只读，链接会优先打开日期最接近的已存版本，缺少的素材可能取自现站。'
+    : '可按演出地点、曲名或文件名查找。单页打开时不含原站的上下导航框，请从首页进入完整视图。'
+  $('section').replaceChildren(new Option('全部分类',''))
+  for(const group of new Set(list.map(r=>r[0]))) $('section').add(new Option(group,group))
+  $('year').hidden=!past
+  $('year').replaceChildren(new Option('全部年份',''))
+  if(past) for(const year of new Set(list.map(r=>r[1].slice(0,4)))) $('year').add(new Option(year,year))
+  $('section').value=state.get('category')||''
+  $('year').value=state.get('year')||''
+  $('search').value=state.get('q')||''
+  show()
+}
+$('controls').onsubmit=e=>e.preventDefault()
+$('controls').oninput=()=>{page=1;show()}
+$('current').onclick=()=>reset('live')
+$('past').onclick=()=>reset('past')
+$('recovered').onclick=()=>reset('recovered')
+$('prev').onclick=()=>{page--;show();$('controls').scrollIntoView()}
+$('next').onclick=()=>{page++;show();$('controls').scrollIntoView()}
+const args=new URLSearchParams(location.hash.slice(1))
+reset(args.get('view'),args)
+</script>
+</html>

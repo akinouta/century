@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<link rel="icon" href="data:,"><meta name="referrer" content="no-referrer">
+<title>川嶋あいファンサイト“Century”</title>
+<style>html,body,#site{display:block;border:none;width:100%;height:100%;margin:0}#loading{margin:15vh auto;text-align:center;color:#17275a;font:16px/2 sans-serif}</style>
+<body><p id="loading">Century<br>正在读取离线网站…</p><iframe id="site" title="Century"></iframe>
+<script type="application/octet-stream" id="archive">@@DATA@@</script>
+<script>
+(async()=>{
+const raw=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const packed=raw(document.getElementById('archive').textContent);
+document.getElementById('archive').remove();
+const [pages,assets]=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+const urls=new Map(); let topFrame=document.getElementById('site');
+function resource(key){
+ if(!urls.has(key)){
+  const [type,b64]=assets[key];
+  let data=raw(b64);
+  if(key==='_assets/xrea_header.js'){
+   data=new TextDecoder().decode(data).replace('new URL("bnr_xrea.png",document.currentScript.src).href',JSON.stringify(resource('_assets/bnr_xrea.png')));
+  }
+  urls.set(key,URL.createObjectURL(new Blob([data],{type})));
+ }
+ return urls.get(key)
+}
+function find(frame,name){
+ if(frame.name===name)return frame;
+ for(let child of frame.contentDocument?.querySelectorAll('frame[data-frame]')||[]){
+  const result=find(child,name);if(result)return result;
+ }
+}
+
+function draw(frame,key,hash=''){
+ if(!pages[key])return;
+ if(frame.dataset.current){
+  const replacement=frame.cloneNode(false);
+  frame.replaceWith(replacement);
+  if(frame===topFrame) topFrame=replacement;
+  frame=replacement;
+ }
+ const d=frame.contentWindow.document;
+ d.open();
+ d.write(pages[key].replace(/<link[^>]*href="about:blank"[^>]*>/gi,'').replace(/@@ASSET\(([^)]+)\)@@/g,(_,name)=>resource(name.replaceAll('&amp;','&'))));
+ d.close();
+ frame.dataset.current=key;
+ d.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-century]');
+  if(!a)return;
+  e.preventDefault();
+  const to=a.getAttribute('target')||'_self';
+  const dest=to==='_self'?frame:to==='_parent'?(frame.ownerDocument.defaultView.frameElement||topFrame):to==='_top'||to==='_blank'?topFrame:(find(topFrame,to)||frame);
+  const record=[dest===topFrame?'':dest.name,a.dataset.century,a.dataset.fragment];
+  const changes=dest===topFrame?[record]:[...(history.state?.changes||[]),record];
+  history.pushState({changes},'','#'+encodeURIComponent(a.dataset.century));
+  draw(dest,a.dataset.century,a.dataset.fragment);
+ },true);
+ for(const nested of d.querySelectorAll('frame[data-frame]'))draw(nested,nested.dataset.frame)
+ if(hash)setTimeout(()=>{(d.getElementById(hash)||d.getElementsByName(hash)[0])?.scrollIntoView()},30)
+}
+function show(){
+ const k=decodeURIComponent(location.hash.slice(1));
+ const changes=history.state?.changes||[['',pages[k]?k:'index.html','']];
+ for(const [frame,key,hash] of changes)draw((frame&&find(topFrame,frame))||topFrame,key,hash);
+}
+document.getElementById('loading').remove();
+history.replaceState({changes:[['',pages[decodeURIComponent(location.hash.slice(1))]?decodeURIComponent(location.hash.slice(1)):'index.html','']]},'');
+window.addEventListener('popstate',show);
+show();
+})().catch(e=>{console.error(e);const p=document.getElementById('loading');if(p)p.innerText='请使用新版 Chrome、Edge、Firefox 或 Safari 打开此文件。'});
+</script>
+</body></html>

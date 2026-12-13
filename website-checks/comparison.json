@@ -1,0 +1,35 @@
+{
+  "index.html": {
+    "bounds": null,
+    "different_pixels": 0
+  },
+  "about.html": {
+    "bounds": null,
+    "different_pixels": 0
+  },
+  "aimania.html": {
+    "bounds": null,
+    "different_pixels": 0
+  },
+  "disco.html": {
+    "bounds": null,
+    "different_pixels": 0
+  },
+  "fc/index.html": {
+    "bounds": null,
+    "different_pixels": 0
+  },
+  "i/index.htm": {
+    "bounds": [
+      580,
+      246,
+      700,
+      306
+    ],
+    "different_pixels": 7200
+  },
+  "l230909.htm": {
+    "bounds": null,
+    "different_pixels": 0
+  }
+}

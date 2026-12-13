@@ -1,0 +1,37 @@
+"""Export the reconstructed site and its supplemental reproducibility tools."""
+
+import argparse
+from pathlib import Path
+
+from rebuild_web import ROOT, check_sources
+from release import files, package
+
+
+def export(site, directory):
+    check_sources(ROOT)
+    directory.mkdir(parents=True, exist_ok=True)
+    name = "Century-website.zip"
+    if (directory / name).exists():
+        raise FileExistsError(directory / name)
+    entries = {"Century/" + p.relative_to(site).as_posix(): p for p in files(site / "public")}
+    for leaf in ("README.md", "original.sha256", "routes.json", "serve.py", "sources.json"):
+        entries["Century/" + leaf] = site / leaf
+    for leaf in (
+        "rebuild_web.py",
+        "web_server.py",
+        "test_web.py",
+        "original.sha256",
+        "WEBSITE.md",
+        "package_web.py",
+    ):
+        entries["Century/rebuild-tools/" + leaf] = ROOT / leaf
+    checksum = package(directory / name, entries)
+    (directory / "Century-website.sha256").write_text(checksum, encoding="ascii")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("directory", type=Path)
+    parser.add_argument("--site", type=Path, default=ROOT / "website")
+    args = parser.parse_args()
+    export(args.site, args.directory)

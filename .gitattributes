@@ -1,0 +1,4 @@
+site/** -text
+archive/*.warc.gz binary
+evidence/**/*.png binary
+evidence/*.png binary

@@ -1,0 +1,204 @@
+[
+  {
+    "url": "https://www.century.st/URL/http:/www.m-pj.jp/",
+    "status": 404,
+    "size": 236,
+    "file": "_status/50ff2e4ca1a65ff2.html",
+    "captures": []
+  },
+  {
+    "url": "https://www.century.st/aichat/",
+    "status": 403,
+    "size": 239,
+    "file": "_status/26cc2054a79ba67b.html",
+    "captures": [
+      {
+        "utc": "20160809064443",
+        "file": "_history/20160809064443-f6c341b141b9.html",
+        "url": "https://web.archive.org/web/20160809064443id_/http://century.st/aichat/"
+      },
+      {
+        "utc": "20050728134114",
+        "file": "_history/20050728134114-56a8afd65239.html",
+        "url": "https://web.archive.org/web/20050728134114id_/http://www.century.st:80/aichat/"
+      }
+    ]
+  },
+  {
+    "url": "https://www.century.st/bbs/",
+    "status": 500,
+    "size": 571,
+    "file": "_status/db25419373c1f1d6.html",
+    "captures": [
+      {
+        "utc": "20060526221645",
+        "file": "_history/20060526221645-a1c07394aee3.html",
+        "url": "https://web.archive.org/web/20060526221645id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20060113101152",
+        "file": "_history/20060113101152-dbce0f734923.html",
+        "url": "https://web.archive.org/web/20060113101152id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20050728134810",
+        "file": "_history/20050728134810-6c245c92be84.html",
+        "url": "https://web.archive.org/web/20050728134810id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20050309054848",
+        "file": "_history/20050309054848-4a0fe1c36e59.html",
+        "url": "https://web.archive.org/web/20050309054848id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20041209072835",
+        "file": "_history/20041209072835-c11c3600c600.html",
+        "url": "https://web.archive.org/web/20041209072835id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20041016151023",
+        "file": "_history/20041016151023-20f1c68bd86b.html",
+        "url": "https://web.archive.org/web/20041016151023id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20040830010607",
+        "file": "_history/20040830010607-5e954ea485fa.html",
+        "url": "https://web.archive.org/web/20040830010607id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20040805220904",
+        "file": "_history/20040805220904-2acdf57f7d02.html",
+        "url": "https://web.archive.org/web/20040805220904id_/http://century.st:80/bbs/"
+      },
+      {
+        "utc": "20040615064845",
+        "file": "_history/20040615064845-04cc77d02d7c.html",
+        "url": "https://web.archive.org/web/20040615064845id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20040406152354",
+        "file": "_history/20040406152354-0fe3671488c5.html",
+        "url": "https://web.archive.org/web/20040406152354id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20040131001329",
+        "file": "_history/20040131001329-6ec8fccfeac2.html",
+        "url": "https://web.archive.org/web/20040131001329id_/http://www.century.st:80/bbs/"
+      },
+      {
+        "utc": "20031124214646",
+        "file": "_history/20031124214646-b003883f5889.html",
+        "url": "https://web.archive.org/web/20031124214646id_/http://www.century.st:80/bbs/"
+      }
+    ]
+  },
+  {
+    "url": "https://www.century.st/bbs/g1.gif",
+    "status": 500,
+    "size": 571,
+    "file": "_status/0a268f3320cbfcfb.html",
+    "captures": [
+      {
+        "utc": "20230906032220",
+        "file": "_history/20230906032220-6fc423f518c9.gif",
+        "url": "https://web.archive.org/web/20230906032220id_/http://www.century.st/bbs/g1.gif"
+      }
+    ]
+  },
+  {
+    "url": "https://www.century.st/bbs/g2.gif",
+    "status": 500,
+    "size": 571,
+    "file": "_status/71b6756344b4e7b2.html",
+    "captures": []
+  },
+  {
+    "url": "https://www.century.st/bbs/index.cgi?no=1",
+    "status": 500,
+    "size": 571,
+    "file": "_status/a5f81171ec493528.html",
+    "captures": []
+  },
+  {
+    "url": "https://www.century.st/bbs/nb1.html",
+    "status": 500,
+    "size": 571,
+    "file": "_status/747e77ea10d2c21f.html",
+    "captures": [
+      {
+        "utc": "20041205122456",
+        "file": "_history/20041205122456-409ae084e048.html",
+        "url": "https://web.archive.org/web/20041205122456id_/http://www.century.st:80/bbs/nb1.html"
+      },
+      {
+        "utc": "20040805221145",
+        "file": "_history/20040805221145-2253038737cf.html",
+        "url": "https://web.archive.org/web/20040805221145id_/http://century.st:80/bbs/nb1.html"
+      },
+      {
+        "utc": "20031124214832",
+        "file": "_history/20031124214832-bdeff624c539.html",
+        "url": "https://web.archive.org/web/20031124214832id_/http://www.century.st:80/bbs/nb1.html"
+      }
+    ]
+  },
+  {
+    "url": "https://www.century.st/bbs2/cf1.cgi",
+    "status": 404,
+    "size": 236,
+    "file": "_status/e55c091bc8a8e30e.html",
+    "captures": []
+  },
+  {
+    "url": "https://www.century.st/faq.htm",
+    "status": 404,
+    "size": 236,
+    "file": "_status/1ec9f430d378fee3.html",
+    "captures": [
+      {
+        "utc": "20050309004937",
+        "file": "_history/20050309004937-772ff1e8c831.html",
+        "url": "https://web.archive.org/web/20050309004937id_/http://www.century.st:80/faq.htm"
+      },
+      {
+        "utc": "20031123074310",
+        "file": "_history/20031123074310-880d240aa54a.html",
+        "url": "https://web.archive.org/web/20031123074310id_/http://www.century.st:80/faq.htm"
+      }
+    ]
+  },
+  {
+    "url": "https://www.century.st/img/20170820_gakuyahana.jpg",
+    "status": 404,
+    "size": 236,
+    "file": "_status/8389eda276cd4e58.html",
+    "captures": [
+      {
+        "utc": "20171019105937",
+        "file": "_history/20171019105937-1d7766ae22a3.jpg",
+        "url": "https://web.archive.org/web/20171019105937id_/http://century.st/img/20170820_gakuyahana.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://www.century.st/img/bbs_20021121_02a.gif",
+    "status": 404,
+    "size": 236,
+    "file": "_status/37ad9abaef48df16.html",
+    "captures": []
+  },
+  {
+    "url": "https://www.century.st/radiomenu.htm",
+    "status": 404,
+    "size": 236,
+    "file": "_status/41758cca4d14f9c8.html",
+    "captures": []
+  },
+  {
+    "url": "https://www.century.st/s01304.htm",
+    "status": 200,
+    "size": 0,
+    "file": "s01304.htm",
+    "captures": []
+  }
+]

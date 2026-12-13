@@ -1,0 +1,5 @@
+playwright==1.62.0
+warcio==1.8.2
+httpx==0.28.1
+lxml==6.1.1
+Pillow==13.0.0
