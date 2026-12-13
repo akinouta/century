@@ -1,59 +1,196 @@
 {
   "additional_posts_by_board": {
-    "ai": 755
+    "ai": 793
   },
+  "banner_bitmaps": [
+    {
+      "file": "_history/20060603140535-2c16a395651b-bitmap.jpg",
+      "sha256": "17b4c16acbaf76936c1cdb412f92151d167c23bc1ba61aefcb28b12794807f80",
+      "source": "https://web.archive.org/web/20060603140535id_/http://www.kawashimaai.com:80/campaign/thankyou_banner/img/250x250.swf",
+      "source_sha256": "c7932001a5015c21dd4ab8cee854acacf46a9b94b50997956692c442b937e3b9"
+    },
+    {
+      "file": "_history/20070202214032-6bfbdc2242c0-bitmap.jpg",
+      "sha256": "c0057f11e842864e6edb6478379a78f801479b1382cc7acaf8b8626a9eb33245",
+      "source": "https://web.archive.org/web/20070202214032id_/http://www.kawashimaai.com:80/campaign/thankyou_banner/img/250x250.swf",
+      "source_sha256": "fd841e316800bad1aa7aba1eb6b96caa9de5982a6429b63982fc5dd1b87e5240"
+    }
+  ],
   "digest_verified_reconstructions": 462,
-  "historical_entries": 3067,
-  "indexed_digests": 4446,
-  "matched_digests": 2302,
-  "matched_in_warc": 1840,
-  "matched_same_url_extra_dates": 831,
+  "directory_only": 262,
+  "directory_topics": 252,
+  "historical_entries": 3717,
+  "indexed_digests": 4455,
+  "matched_digests": 2941,
+  "matched_in_warc": 2464,
+  "matched_same_url_extra_dates": 857,
   "mobile_only": 1,
   "new_by_type": {
+    "application/x-shockwave-flash": 1,
     "image/gif": 18,
     "image/jpeg": 14,
-    "text/html": 914,
+    "text/html": 1537,
     "text/plain": 1
   },
-  "new_content_sha256": 868,
-  "new_matched_v0_digests": 1275,
-  "new_matching_cdx": 928,
-  "new_posts": 755,
-  "new_responses": 947,
+  "new_content_sha256": 1492,
+  "new_matched_v0_digests": 1905,
+  "new_matching_cdx": 1552,
+  "new_posts": 793,
+  "new_responses": 1571,
   "posted_dates": [
     "2003-09-12 22:22:19",
     "2008-01-20 21:27:47"
   ],
   "posts_by_board": {
-    "ai": 5777,
+    "ai": 5815,
     "qa": 448
   },
-  "posts_total": 6225,
-  "threads_with_posts": 622,
-  "unmatched_by_path": {
+  "posts_total": 6263,
+  "round2_by_path": {
     "/": 1,
-    "/bbs/Icon/hed.gif": 1,
-    "/bbs/Icon/list.gif": 1,
-    "/bbs/Icon/new.gif": 1,
-    "/bbs/Icon/uph.gif": 1,
-    "/bbs/ibbsk.cgi": 16,
-    "/bbs/index.cgi": 2047,
+    "/bbs/ibbsk.cgi": 18,
+    "/bbs/index.cgi": 540,
     "/bbs2/cf.cgi": 63,
-    "/bbs2/hed.gif": 1,
-    "/bbs2/new.gif": 1,
-    "/bbs2/uph.gif": 1,
     "/campaign/thankyou_banner/img/250x250.swf": 1,
-    "/image10.gif": 1,
-    "/image12.gif": 1,
-    "/image14.gif": 1,
-    "/image5.gif": 1,
-    "/image9.gif": 1,
-    "/img/HPcentury-2.gif": 1,
-    "/img/ai-bana.gif": 1,
-    "/img/ai-bana2.gif": 1,
     "/l031223.htm": 1
   },
-  "unmatched_digests": 2144,
-  "unmatched_v0_digests": 2144,
-  "v0_snapshot_responses": 827
+  "round2_new_posts": 38,
+  "round2_responses": 624,
+  "threads_with_posts": 622,
+  "unmatched_by_path": {
+    "/bbs/index.cgi": 1514
+  },
+  "unmatched_digests": 1514,
+  "unmatched_v0_digests": 1514,
+  "v0_snapshot_responses": 827,
+  "verified_gifs": {
+    "44ATOMQBD7AIWWEFC5UOLZPFJSXPFKAX": {
+      "append_hex": "0a",
+      "file": "_history/44ATOMQBD7AIWWEFC5UOLZPFJSXPFKAX-verified.gif",
+      "sha256": "39c2b17f05b4aebebb72687049dd884af6d18abad8d0d2315c23db4fa064763e",
+      "sources": [
+        "https://web.archive.org/web/20051101081450id_/http://www.century.st/bbs2/uph.gif"
+      ]
+    },
+    "5V2LXPZQQKS72DFKSZLQMSQEXOOKS62G": {
+      "append_hex": "0a",
+      "file": "_history/5V2LXPZQQKS72DFKSZLQMSQEXOOKS62G-verified.gif",
+      "sha256": "bcedcb07e2a2da1eaaab3e6aac58cb38bc66a97d314bf2dfef08bb26332f2024",
+      "sources": [
+        "https://web.archive.org/web/20040328070317id_/http://www.century.st/image9.gif"
+      ]
+    },
+    "6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR": {
+      "append_hex": "0a",
+      "file": "_history/6E4LF6Q3LBS2DWNVGCK5SRHCLXXFGHFR-verified.gif",
+      "sha256": "13f628b3449807fc3b73616b4f4a35a94698ff117ebea6dd16d35b1401ca32aa",
+      "sources": [
+        "https://web.archive.org/web/20051126171109id_/http://www.century.st/bbs/Icon/list.gif",
+        "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/list.gif",
+        "https://web.archive.org/web/20051126171328id_/http://www.century.st/bbs/Icon/list.gif"
+      ]
+    },
+    "BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U": {
+      "append_hex": "0a",
+      "file": "_history/BRQ3QWEFDMKQXWCUPIMPMIVQSAJG567U-verified.gif",
+      "sha256": "6f7bcb6e33833bbb2a697c157e5eee584a9cb148cf6acb2adb929d03c7b3167b",
+      "sources": [
+        "https://web.archive.org/web/20051126171336id_/http://www.century.st/bbs/Icon/hed.gif"
+      ]
+    },
+    "FNDTUZ7BBQB4R7OXSETFLF2WO6OUHT3E": {
+      "append_hex": "0a",
+      "file": "_history/FNDTUZ7BBQB4R7OXSETFLF2WO6OUHT3E-verified.gif",
+      "sha256": "6edd45ddd8118f0dc0af31a1990b43baaf5212e3773ccc93dd8f2395461cceec",
+      "sources": [
+        "https://web.archive.org/web/20040328070334id_/http://www.century.st/image5.gif"
+      ]
+    },
+    "FXTZOOWYFVAIH7JJEGCLKGXOOZW3G3NB": {
+      "append_hex": "0a",
+      "file": "_history/FXTZOOWYFVAIH7JJEGCLKGXOOZW3G3NB-verified.gif",
+      "sha256": "b024c3c354caa76c6039754b7c47c5df2acc23b8be85b22d564d7df640a12b9a",
+      "sources": [
+        "https://web.archive.org/web/20040328070259id_/http://www.century.st/image14.gif"
+      ]
+    },
+    "IWXSR5E47HCAB6V2JTTLXTPSDDGY4ZQM": {
+      "append_hex": "0a",
+      "file": "_history/IWXSR5E47HCAB6V2JTTLXTPSDDGY4ZQM-verified.gif",
+      "sha256": "06666ab32ac269689a4de2e44e2f5296b2486028f248cd6308f5400e4f8841da",
+      "sources": [
+        "https://web.archive.org/web/20040328070334id_/http://www.century.st/img/ai-bana2.gif"
+      ]
+    },
+    "O6VZWAZYRLWWJHNKCKA23P435RCLCYHG": {
+      "append_hex": "0a",
+      "file": "_history/O6VZWAZYRLWWJHNKCKA23P435RCLCYHG-verified.gif",
+      "sha256": "d1dce84c0036ed0333f56ca04e5ff521f361da66327ce8e01229b172f9d79c3d",
+      "sources": [
+        "https://web.archive.org/web/20051126171226id_/http://www.century.st/bbs/Icon/new.gif",
+        "https://web.archive.org/web/20051126171258id_/http://www.century.st/bbs/Icon/new.gif",
+        "https://web.archive.org/web/20051126171312id_/http://www.century.st/bbs/Icon/new.gif"
+      ]
+    },
+    "QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD": {
+      "append_hex": "0a",
+      "file": "_history/QUGWA6JFDYGOZJBYWSIHN2ZG3XV3CGSD-verified.gif",
+      "sha256": "e0f913b9eec64270849348363d7f0bbb2680e8120bd5b6fa14c64617f1e9d5d1",
+      "sources": [
+        "https://web.archive.org/web/20051126171108id_/http://www.century.st/bbs/Icon/uph.gif",
+        "https://web.archive.org/web/20051126171149id_/http://www.century.st/bbs/Icon/uph.gif",
+        "https://web.archive.org/web/20051126171256id_/http://www.century.st/bbs/Icon/uph.gif"
+      ]
+    },
+    "R2IOXJRU7HDINJB6RW6TH2NO4OGBIPBI": {
+      "append_hex": "0a",
+      "file": "_history/R2IOXJRU7HDINJB6RW6TH2NO4OGBIPBI-verified.gif",
+      "sha256": "07b9ba93087a6113df87b098ef71755e7d6c2a794011a2e42a93f8208207a615",
+      "sources": [
+        "https://web.archive.org/web/20040328070335id_/http://www.century.st/img/ai-bana.gif"
+      ]
+    },
+    "UIYHGOXP4MIUJ5VODE3WMS2JHERO6RG3": {
+      "append_hex": "0a",
+      "file": "_history/UIYHGOXP4MIUJ5VODE3WMS2JHERO6RG3-verified.gif",
+      "sha256": "b5237d1ddb14dedaeb90d8cd16305ab31e3691204ecf66969d240833e6424fe5",
+      "sources": [
+        "https://web.archive.org/web/20051101081450id_/http://www.century.st/bbs2/hed.gif",
+        "https://web.archive.org/web/20051101081554id_/http://www.century.st/bbs2/hed.gif"
+      ]
+    },
+    "VAOQW4JWQQSG7H46LEB6JGSGWIMC5VX4": {
+      "append_hex": "0a",
+      "file": "_history/VAOQW4JWQQSG7H46LEB6JGSGWIMC5VX4-verified.gif",
+      "sha256": "9c0e8789145c2d6d20d6d8f56beed2209a0f85d81844300ecc8d42c1674f4ab6",
+      "sources": [
+        "https://web.archive.org/web/20040328070300id_/http://www.century.st/image12.gif"
+      ]
+    },
+    "WZSY322XSYKAORTZ2NKT6F6GHXCFVKKU": {
+      "append_hex": "0a",
+      "file": "_history/WZSY322XSYKAORTZ2NKT6F6GHXCFVKKU-verified.gif",
+      "sha256": "2a55069b0c9ecd1cb0d8c436a208e9a2133e2a141c5985efdf2d537e1db77d40",
+      "sources": [
+        "https://web.archive.org/web/20040328070345id_/http://www.century.st/image10.gif"
+      ]
+    },
+    "XTS52RMF22AQ32D27XJQG2TFOW5FWKE4": {
+      "append_hex": "0a",
+      "file": "_history/XTS52RMF22AQ32D27XJQG2TFOW5FWKE4-verified.gif",
+      "sha256": "a7d39575603752dca28b6f504818b8471a92dc2528c44e79bccecb40fe1a50f3",
+      "sources": [
+        "https://web.archive.org/web/20051101081450id_/http://www.century.st/bbs2/new.gif",
+        "https://web.archive.org/web/20051101081554id_/http://www.century.st/bbs2/new.gif"
+      ]
+    },
+    "YBXHFOXZVJGH3ILHM7G6ICB4LXF3J7GE": {
+      "append_hex": "0a",
+      "file": "_history/YBXHFOXZVJGH3ILHM7G6ICB4LXF3J7GE-verified.gif",
+      "sha256": "6d61d8635d11ef4a8189fb0e25a34cc988b25e52fcb536f5b8230839bd0c4cc4",
+      "sources": [
+        "https://web.archive.org/web/20040328070259id_/http://www.century.st/img/HPcentury-2.gif"
+      ]
+    }
+  }
 }

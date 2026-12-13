@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 
 from PIL import Image
 
+from archived_banner import BANNERS, is_banner
 from build_history import file_for, key, original
 from build_site import body_for, pack, read_cache
 from history import records, replay
@@ -30,12 +31,13 @@ def index(root=ROOT):
     # v0 also covers several exact URLs for off-site campaign banners.
     dated = json.loads((root / "archive/sources.cdx.json").read_text())[1:]
     rows = {replay(r): r for r in dated}
-    for group in records(root / "supplement/live-assets.json").values():
-        for row in group:
-            address = replay(row)
-            if address in rows and rows[address][5] != row[5]:
-                raise ValueError(f"Conflicting CDX records for {address}")
-            rows[address] = row
+    for name in ("live-assets.json", "rankings.cdx.json"):
+        for group in records(root / "supplement" / name).values():
+            for row in group:
+                address = replay(row)
+                if address in rows and rows[address][5] != row[5]:
+                    raise ValueError(f"Conflicting CDX records for {address}")
+                rows[address] = row
     return rows
 
 
@@ -65,8 +67,10 @@ def validate(entry, row):
     return actual == row[5]
 
 
-def save_downloads(cache, dest, root=ROOT, *, merge=False):
-    if dest.resolve() == (root / "archive").resolve() or (dest / "additional.json").exists():
+def save_downloads(cache, dest, root=ROOT, *, merge=False, label="additional"):
+    if label not in {"additional", "round2"}:
+        raise ValueError("Unexpected preservation set")
+    if dest.resolve() == (root / "archive").resolve() or any(dest.glob(label + ".*")):
         raise FileExistsError("Choose a fresh output directory")
     rows = index(root)
     raw = {}
@@ -74,30 +78,70 @@ def save_downloads(cache, dest, root=ROOT, *, merge=False):
     for url, pair in read_cache(cache).items():
         if pair[0]["status"] != 200:
             continue
-        validate(pair, rows[url])
-        files[url] = file_for(url, pair[0])
+        if not validate(pair, rows[url]) and label == "round2":
+            raise ValueError("Round 2 requires a matching CDX digest")
+        files[url] = file_for(url, pair[0], render_banners=True)
         raw[url] = pair
     with TemporaryDirectory() as temp:
         if merge:
-            previous = extract(root / "supplement", "additional", Path(temp))
+            previous = extract(root / "supplement", label, Path(temp))
             if previous.keys() & raw.keys():
                 raise ValueError("Cache must only contain new captures when merging")
             raw.update(previous)
             files.update({u: m["file"] for u, (m, _) in previous.items()})
         print("Additional responses", len(raw))
-        pack(raw, dest / "additional.warc.gz", files)
+        pack(raw, dest / (label + ".warc.gz"), files)
+
+
+def gif_copies(past, rows):
+    """Compare legacy GIFs plus one terminal LF to the complete indexed digest."""
+    copies = {}
+    for address, pair in sorted(past.items()):
+        meta = pair[0]
+        expected = meta["cdx_sha1"]
+        if not meta["original_url"].endswith(".gif") or expected == meta["received_sha1_base32"]:
+            continue
+        data = body_for(pair) + b"\n"
+        if not data.startswith(b"GIF8") or digest(data) != expected or expected != rows[address][5]:
+            continue
+        with Image.open(BytesIO(data)) as im:
+            im.load()
+        item = copies.setdefault(
+            expected,
+            {
+                "sources": [],
+                "file": f"_history/{expected}-verified.gif",
+                "sha256": hashlib.sha256(data).hexdigest(),
+                "append_hex": "0a",
+            },
+        )
+        if item["sha256"] != hashlib.sha256(data).hexdigest():
+            raise ValueError("Inconsistent GIF reconstruction " + address)
+        item["sources"].append(address)
+    return copies
 
 
 def extend(root, cache, live, past):
     """Prepare dated rendering inputs, keeping bytes reused by digest out of the WARC."""
     rows = index(root)
     new = extract(root / "supplement", "additional", cache)
+    latest = extract(root / "supplement", "round2", cache)
+    if latest.keys() & new.keys():
+        raise ValueError("New captures overlap the first supplement")
+    for meta, _ in latest.values():
+        meta["batch"] = 2
+    new.update(latest)
     if past.keys() & new.keys():
         raise ValueError("Duplicate replay URL from v0")
     for url, pair in new.items():
-        validate(pair, rows[url])
-        if file_for(url, pair[0]) != pair[0]["file"]:
+        if not validate(pair, rows[url]) and url in latest:
+            raise ValueError("Round 2 requires a matching CDX digest")
+        if file_for(url, pair[0], render_banners=True) != pair[0]["file"]:
             raise ValueError("Unexpected file path")
+    # The expanded catalogue displays inert JPEGs for both archived Flash editions.
+    for address, (meta, _) in past.items():
+        if is_banner(meta["original_url"]):
+            meta["file"] = file_for(address, meta, render_banners=True)
     copies = {}
     sources = defaultdict(list)
     base_digests = set()
@@ -130,7 +174,7 @@ def extend(root, cache, live, past):
             received_sha1_base32=row[5],
             identical_source=src,
         )
-        meta["file"] = file_for(address, meta)
+        meta["file"] = file_for(address, meta, render_banners=True)
         copies[address] = src
         past[address] = meta, path
     matches = {
@@ -145,14 +189,21 @@ def extend(root, cache, live, past):
             recipes[m["url"]] = {k: m[k] for k in ("derived_from", "sha256", "cdx_sha1", "file")}
     raw_matches = available.copy()
     available.update(reconstructed)
+    verified_gifs = gif_copies(past, rows)
+    available.update(verified_gifs)
     all_keys = {r[5] for r in rows.values()}
     original_index = json.loads((root / "archive/sources.cdx.json").read_text())[1:]
     v0_keys = {r[5] for r in original_index}
     missing = [r for r in rows.values() if r[5] not in available]
     stats = {
         "digest_verified_reconstructions": len(recipes),
+        "verified_gifs": verified_gifs,
         "matched_in_warc": len(all_keys & raw_matches),
         "v0_snapshot_responses": len(old),
+        "round2_responses": len(latest),
+        "round2_by_path": dict(
+            Counter(urlsplit(m["original_url"]).path for m, _ in latest.values())
+        ),
         "new_responses": len(new),
         "new_content_sha256": len(
             {m["sha256"] for m, _ in new.values()}
@@ -174,6 +225,16 @@ def extend(root, cache, live, past):
         "matched_same_url_extra_dates": len(copies),
         "historical_entries": len(past),
     }
+    stats["banner_bitmaps"] = [
+        {
+            "source": address,
+            "source_sha256": meta["sha256"],
+            "file": meta["file"],
+            "sha256": BANNERS[meta["sha256"]][0],
+        }
+        for address, (meta, _) in sorted(past.items())
+        if is_banner(meta["original_url"]) and address not in copies
+    ]
     outstanding = {}
     for row in missing:
         outstanding.setdefault(row[5], []).append(replay(row))
@@ -187,5 +248,6 @@ if __name__ == "__main__":
     parser.add_argument(
         "--merge", action="store_true", help="Include current supplement in a fresh directory"
     )
+    parser.add_argument("--label", choices=["additional", "round2"], default="additional")
     args = parser.parse_args()
-    save_downloads(args.cache, args.destination, merge=args.merge)
+    save_downloads(args.cache, args.destination, merge=args.merge, label=args.label)

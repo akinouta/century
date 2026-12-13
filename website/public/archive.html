@@ -22,6 +22,7 @@ nav button{background:none;font-size:17px;padding:7px 2px 11px;border:none;borde
 nav button[aria-pressed=true]{font-weight:bold;color:var(--blue);border-bottom-color:var(--gold)}
 small{font-size:13px;color:var(--grey);font-weight:400}
 #hint{margin:16px 0 18px}
+#highlights{margin:-8px 0 17px}#highlights a{display:inline-block;margin-right:16px}
 form{display:flex;gap:12px}
 input{flex:1;min-width:130px;cursor:text}
 #report{margin:19px 0 6px;font-size:13px;color:var(--grey)}
@@ -50,9 +51,15 @@ li time small{font:12px/1.7 Arial,sans-serif;color:#24604d}li time .warn{color:#
 <nav aria-label="选择资料集">
 <button id="current">现站页面 <small></small></button><button id="past">历史快照 <small></small></button>
 <button id="recovered">失效页补档 <small></small></button>
-<button id="added">新取回 <small></small></button><button id="pictures">历史图片 <small></small></button>
+<button id="added">全部增补 <small></small></button><button id="latest">本轮快照 <small></small></button><button id="pictures">历史图片 <small></small></button>
 </nav>
 <p id="hint"></p>
+<p id="highlights" hidden>
+<a href="forum.html#scope=latest">本轮新增论坛正文</a>
+<a href="#view=past&amp;q=mode%3Dran">历年发言排行</a>
+<a id="hawaiians">2003 年 12 月 23 日演出 · 旧版</a>
+<a href="#view=pictures&amp;q=250x250.swf">两版宣传图</a>
+</p>
 <form id="controls" role="search">
 <input id="search" aria-label="搜索" type="search" placeholder="搜索标题、开头文字或文件名">
 <select id="section" aria-label="分类"></select><select id="year" aria-label="快照年份"></select>
@@ -70,9 +77,14 @@ const historyRows = rows.filter(r=>r[1])
 const currentRows = rows.filter(r=>!r[1])
 const recoveredRows = historyRows.filter(r=>r[5])
 const addedRows=historyRows.filter(r=>r[6].startsWith('new'))
+const latestRows=historyRows.filter(r=>r[6]==='new-round2')
+$('latest').querySelector('small').textContent=latestRows.length
+const hawaiians=latestRows.find(row=>row[4].endsWith('/l031223.htm'))
+if(hawaiians)$('hawaiians').href=hawaiians[2]
+else $('hawaiians').hidden=true
 const pictureRows=historyRows.filter(r=>/\.(gif|jpe?g|png|ico)$/i.test(r[2]))
-const sets={live:currentRows,past:historyRows,recovered:recoveredRows,added:addedRows,pictures:pictureRows}
-const sources={'v0':'v0 存档','new':'新取回','verified':'本地还原 · 已核验','same':'同内容复用','new-diff':'新取回 · 摘要不符','v0-diff':'v0 · 摘要不符'}
+const sets={live:currentRows,past:historyRows,recovered:recoveredRows,added:addedRows,latest:latestRows,pictures:pictureRows}
+const sources={'v0':'v0 存档','new-gif':'首轮 · 回放原件','v0-gif':'v0 · 回放原件','new-decoded':'首轮 · 已核对解压内容','new':'首轮增补','new-round2':'第二轮增补','verified':'本地还原 · 已核验','same':'同内容复用','new-diff':'新取回 · 摘要不符','v0-diff':'v0 · 摘要不符'}
 $('added').querySelector('small').textContent=addedRows.length
 $('pictures').querySelector('small').textContent=pictureRows.length
 $('current').querySelector('small').textContent=currentRows.length
@@ -96,7 +108,7 @@ function show() {
   page=Math.min(pages,Math.max(1,page))
   $('report').textContent=all.length ? '共 '+all.length+' 条记录' : '没有匹配记录，请调整关键词或分类。'
   $('results').replaceChildren()
-  for(const [group,stamp,path,title,url,broken,source] of all.slice((page-1)*pageSize,page*pageSize)) {
+  for(const [group,stamp,path,title,url,broken,source,verifiedGif] of all.slice((page-1)*pageSize,page*pageSize)) {
     const row=entry('li','')
     const link=entry('a',title)
     link.href=path
@@ -112,7 +124,13 @@ function show() {
       const time=entry('time',stamp.slice(0,4)+'-'+stamp.slice(4,6)+'-'+stamp.slice(6,8))
       const label=entry('small',sources[source])
       if(source.endsWith('diff'))label.className='warn'
-      time.append(label);row.append(time)
+      time.append(label)
+      if(verifiedGif){
+        const copy=entry('a','已核验 GIF')
+        copy.href=verifiedGif
+        time.append(document.createElement('br'),copy)
+      }
+      row.append(time)
     }
     $('results').append(row)
   }
@@ -125,15 +143,18 @@ function reset(view, state=new URLSearchParams()) {
   const recovered=view==='recovered'
   list=Object.hasOwn(sets,view)?sets[view]:currentRows
   const past=list!==currentRows
-  for(const name of ['added','pictures'])$(name).setAttribute('aria-pressed',view===name)
+  for(const name of ['added','latest','pictures'])$(name).setAttribute('aria-pressed',view===name)
   page=Number(state.get('p'))||1
   $('past').setAttribute('aria-pressed',view==='past')
   $('recovered').setAttribute('aria-pressed',recovered)
   $('current').setAttribute('aria-pressed',!past)
-  $('hint').textContent=view==='added'
-    ? '本次从 Internet Archive 取回的响应，按抓取日（UTC）排列。部分是同一讨论串的不同入口或空白表单。摘要不符的响应单独标明。'
+  $('highlights').hidden=view!=='latest'
+  $('hint').textContent=view==='latest'
+    ? '第二轮从 Internet Archive 直接取回的快照，已核对抓取时间与完整内容摘要。可按文件名、日期或原网址筛选。'
+    : view==='added'
+    ? '两轮从 Internet Archive 取回的响应，按抓取日（UTC）排列。部分是同一讨论串的不同入口或空白表单。摘要不符的响应单独标明。'
     : view==='pictures'
-    ? '同一图片可能有多次抓取记录。点击缩略图打开原尺寸文件。摘要不符表示回放文件与档案馆索引的 SHA-1 不一致。'
+    ? '点击缩略图可查看原尺寸图片。部分 GIF 另有“已核验 GIF”链接，文件末尾补回一个换行字节后与档案索引一致。Flash 仅展示内嵌静态图。'
     : recovered
     ? '这些地址在现站已失效。下列快照取自 Internet Archive，按抓取日（UTC）排列，同一地址可能有多个版本，部分内容仍有缺失。'
     : past
@@ -154,7 +175,7 @@ $('controls').oninput=()=>{page=1;show()}
 $('current').onclick=()=>reset('live')
 $('past').onclick=()=>reset('past')
 $('recovered').onclick=()=>reset('recovered')
-for(const name of ['added','pictures'])$(name).onclick=()=>reset(name)
+for(const name of ['added','latest','pictures'])$(name).onclick=()=>reset(name)
 $('prev').onclick=()=>{page--;show();$('controls').scrollIntoView()}
 $('next').onclick=()=>{page++;show();$('controls').scrollIntoView()}
 function load(){

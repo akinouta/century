@@ -12,7 +12,10 @@
 | `/2003/` | 一周年首页，按 2003 年 11 月三份索引摘要组装 |
 | `/archive.html` | 中文资料目录。支持标题、文件名、快照年份和分类检索 |
 | `/forum.html` | 论坛原文检索，支持按年份、版面、编号筛选，点击“同一讨论串”连读 |
-| `/archive.html#view=added` | 本次取回的页面和图片。部分记录为同一内容的不同版本 |
+| `/forum.html#scope=latest` | 第二轮新增的帖子正文 |
+| `/forum.html#scope=listing` | 尚缺正文的目录记录，可定位到当时的原始列表 |
+| `/archive.html#view=latest` | 第二轮快照，含发言排行、演出记录旧版和宣传图片 |
+| `/archive.html#view=added` | 两轮直接取回的页面和图片。部分记录为同一内容的不同版本 |
 | `/archive.html#view=pictures` | 历史图片和原尺寸文件 |
 | `/bbs/` | 2006 年 5 月 26 日的 aibbs |
 | `/bbs2/cf1.cgi` | 2004 年 12 月 5 日的问答板 |
@@ -30,7 +33,9 @@
 
 ## 增补资料
 
-论坛索引只统计有正文的帖子。历史目录注明直接取回、同内容复用、本地还原和摘要不符的记录。查询日期为 UTC，发帖时间沿用原站显示。详情见本包 `rebuild-tools/RECOVERY.md` 或仓库根目录的 `RECOVERY.md`。本次增补的 WARC 与索引在 `rebuild-tools/supplement/`，基线归档未改动。
+论坛正文和仅存目录的记录分开计数。支持输入 `#5760` 这样的原帖编号。主论坛的「発言ランク」入口可查阅当年的公开排行。2003 年 12 月 23 日演出页保留现站版和 2004 年初的旧版，页首可以切换。
+
+历史目录注明直接取回、同内容复用和本地还原的记录。部分 GIF 分别提供回放原件和校验通过的副本。两张 Flash 宣传图仅展示内嵌 JPEG。快照日期为 UTC，发帖时间沿用原站显示。详情见本包 `rebuild-tools/RECOVERY.md` 或仓库根目录的 `RECOVERY.md`。本次增补的 WARC 与索引在 `rebuild-tools/supplement/`，基线归档未改动。
 
 ## 复原依据
 
@@ -53,4 +58,4 @@ python3 -m venv .venv
 python3 website/serve.py
 ```
 
-重建时会验证 `original.sha256` 和 WARC 中每条响应的 SHA-256，并要求输出目录尚不存在。依赖就绪后，构建过程无需联网。浏览器测试可用 `.venv/bin/python -m unittest -v`，需安装 Chromium 与日文字体。
+重建时会验证 `original.sha256`、`supplement.sha256` 和 WARC 中每条响应的 SHA-256，并要求输出目录尚不存在。依赖就绪后，构建过程无需联网。浏览器测试可用 `.venv/bin/python -m unittest -v`，需安装 Chromium 与日文字体。

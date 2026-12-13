@@ -66,6 +66,8 @@ def public_board(url):
     if url.path not in ("/bbs/index.cgi", "/bbs/ibbsk.cgi", "/bbs2/cf.cgi"):
         return False
     params = parse_qs(url.query)
+    if url.path in ("/bbs/index.cgi", "/bbs/ibbsk.cgi") and url.query == "mode=ran&no=0":
+        return True  # Historical public 発言ランク view linked from the BBS menu.
     return params.get("mode", [""])[0] in ("", "man", "al2", "all", "alk", "res")
 
 

@@ -8,9 +8,9 @@ from release import files, package
 
 
 def export(site, directory):
-    check_sources(ROOT)
+    check_sources(ROOT, expanded=True)
     directory.mkdir(parents=True, exist_ok=True)
-    name = "Century-wayback.zip"
+    name = "Century-wayback-2.zip"
     if (directory / name).exists():
         raise FileExistsError(directory / name)
     entries = {"Century/" + p.relative_to(site).as_posix(): p for p in files(site / "public")}
@@ -28,6 +28,9 @@ def export(site, directory):
         entries["Century/" + leaf] = site / leaf
     for leaf in (
         "rebuild_web.py",
+        "archived_banner.py",
+        "build_history.py",
+        "history.py",
         "web_server.py",
         "test_web.py",
         "original.sha256",
@@ -37,6 +40,7 @@ def export(site, directory):
         "quotes.py",
         "resume_wayback.py",
         "forum.py",
+        "forum_listings.py",
         "supplement.sha256",
         "RECOVERY.md",
     ):
@@ -44,7 +48,7 @@ def export(site, directory):
     for file in files(ROOT / "supplement"):
         entries["Century/rebuild-tools/" + file.relative_to(ROOT).as_posix()] = file
     checksum = package(directory / name, entries)
-    (directory / "Century-wayback.sha256").write_text(checksum, encoding="ascii")
+    (directory / "Century-wayback-2.sha256").write_text(checksum, encoding="ascii")
 
 
 if __name__ == "__main__":

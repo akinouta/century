@@ -44,7 +44,11 @@ def queue(outstanding, cache):
     rows = index()
     seen = set()
     retrieved = set()
-    for source in (ROOT / "archive/history.json", ROOT / "supplement/additional.json"):
+    for source in (
+        ROOT / "archive/history.json",
+        ROOT / "supplement/additional.json",
+        ROOT / "supplement/round2.json",
+    ):
         for meta in json.loads(source.read_text()):
             seen.add(meta["url"])
             retrieved.add(meta["received_sha1_base32"])

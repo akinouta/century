@@ -22,13 +22,15 @@ ROOT = Path(__file__).resolve().parent
 CHECKSUMS = "original.sha256"
 
 
-def check_sources(root):
+def check_sources(root, *, expanded=False):
     entries = (root / CHECKSUMS).read_text(encoding="ascii").splitlines()
+    if expanded:
+        entries.extend((root / "supplement.sha256").read_text(encoding="ascii").splitlines())
     for line in entries:
         expected, name = line.split("  ", 1)
         if hashlib.sha256((root / name).read_bytes()).hexdigest() != expected:
-            raise ValueError("Original source has changed: " + name)
-    print(f"Verified {len(entries)} original archives, indexes, templates and reference files")
+            raise ValueError("Preservation source has changed: " + name)
+    print(f"Verified {len(entries)} archives, indexes, templates and reference files")
 
 
 def save_json(path, value):
@@ -194,6 +196,20 @@ def assemble(out, live, past, names, archive):
         if u.hostname in ("century.st", "www.century.st") and u.path.endswith((".cgi", ".php")):
             routes["captures"][request_key(row["original_url"])] = "/" + files[row["url"]]
 
+    for row in historical:
+        url = urlsplit(row["original_url"])
+        if url.path in ("/bbs/index.cgi", "/bbs/ibbsk.cgi") and url.query == "mode=ran&no=0":
+            target = public / row["file"]
+            day = row["capture_utc"]
+            link = rel(row["file"], "archive.html") + "#view=past&amp;q=mode%3Dran"
+            raw = note(
+                target.read_bytes(),
+                f"{day[:4]}年{day[4:6]}月{day[6:8]}日保存の発言ランクです。",
+                link,
+                "ほかの保存日",
+            )
+            write(target, raw)
+
     questions = link_questions(public, past, files, routes)
     for path, dest in (
         ("/bbs/g1.gif", "bbs/g1.gif"),
@@ -339,6 +355,31 @@ def assemble(out, live, past, names, archive):
             continue
         name = names[url]
         data = convert(body_for(pair), url, name, resolve)
+        if name == "l031223.htm":
+            # Keep both dated set lists accessible without mixing their contents.
+            earlier = next(
+                (
+                    m
+                    for m in historical
+                    if m["capture_utc"] == "20040201045731" and key(m["original_url"]) == key(url)
+                ),
+                None,
+            )
+            if earlier:
+                snapshot = earlier["file"]
+                data = note(
+                    data, "現行版の保存資料です。", rel(name, snapshot), "2004年2月1日保存の旧版"
+                )
+                old = public / snapshot
+                write(
+                    old,
+                    note(
+                        old.read_bytes(),
+                        "2004年2月1日保存の旧版です。",
+                        rel(snapshot, name),
+                        "現行版の保存資料",
+                    ),
+                )
         if name == "disco-album.htm":
             track = "僕たちは...".encode(charset(data))
             if data.count(track) != 1:
@@ -390,7 +431,7 @@ def assemble(out, live, past, names, archive):
 
 
 def rebuild(output, source=ROOT, *, expanded=True):
-    check_sources(source)
+    check_sources(source, expanded=expanded)
     output = output.resolve()
     if output.exists():
         raise FileExistsError(f"Choose a new directory: {output}")
@@ -409,7 +450,7 @@ def rebuild(output, source=ROOT, *, expanded=True):
         for name in ("century.json", "sources.cdx.json"):
             shutil.copyfile(archive / name, work / "archive" / name)
         names, _ = mirror(live, work / "site")
-        build(past, work)
+        build(past, work, render_banners=expanded)
         staged.mkdir()
         (work / "site").rename(staged / "public")
         assemble(staged, live, past, names, archive)
@@ -423,7 +464,7 @@ def rebuild(output, source=ROOT, *, expanded=True):
         shutil.copyfile(source / CHECKSUMS, staged / CHECKSUMS)
         if (ROOT / "WEBSITE.md").is_file():
             shutil.copyfile(ROOT / "WEBSITE.md", staged / "README.md")
-        check_sources(source)
+        check_sources(source, expanded=expanded)
         staged.rename(output)
     print("Website ready:", output)
 

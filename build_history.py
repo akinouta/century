@@ -2,16 +2,18 @@
 
 import argparse
 import base64
+import gzip
 import json
 import re
 from collections import Counter, defaultdict
 from datetime import datetime
-from hashlib import sha1
+from hashlib import sha1, sha256
 from pathlib import Path
 from urllib.parse import parse_qs, parse_qsl, urlsplit
 
 from lxml import html
 
+from archived_banner import banner_bitmap, is_banner
 from build_site import body_for, convert, pack, read_cache, write
 from collect import HOME, alias, charset
 from history import thread_id
@@ -42,8 +44,10 @@ def topic(url):
         return thread[:2] + (start,)
 
 
-def file_for(address, meta):
+def file_for(address, meta, *, render_banners=False):
     stamp, url = original(address)
+    if render_banners and is_banner(url):
+        return f"_history/{stamp}-{alias(address)[:12]}-bitmap.jpg"
     mime = meta["headers"].get("content-type", "").split(";")[0]
     suffix = {
         "image/gif": "gif",
@@ -167,7 +171,7 @@ def build_2003(past, out, cdx, by_url, today):
     write(out / "archive" / "2003.json", json.dumps(origins, indent=2).encode())
 
 
-def build(past, out, save_warc=False):
+def build(past, out, save_warc=False, *, render_banners=False):
     site = out / "site"
     live = json.loads((out / "archive" / "century.json").read_text())
     today = {key(m["url"]): m["file"] for m in live if m["status"] == 200 and m["size"]}
@@ -182,7 +186,9 @@ def build(past, out, save_warc=False):
         for m in live
         if m["url"].startswith(HOME) and (m["status"] != 200 or not m["size"])
     }
-    names = {addr: file_for(addr, pair[0]) for addr, pair in past.items()}
+    names = {
+        addr: file_for(addr, pair[0], render_banners=render_banners) for addr, pair in past.items()
+    }
     by_url, threads = defaultdict(list), defaultdict(list)
     for addr in past:
         stamp, url = original(addr)
@@ -244,9 +250,21 @@ def build(past, out, save_warc=False):
                 pass
             return None
 
+        if pair[0]["headers"].get("content-encoding") == "gzip":
+            # The 2025 frameset's CDX digest covers the encoded transfer. Only
+            # decompress for rendering, after recording the actual wire digest.
+            content = gzip.decompress(content)
+            if (
+                len(content) != pair[0]["decoded_size"]
+                or sha256(content).hexdigest() != pair[0]["decoded_sha256"]
+            ):
+                raise ValueError("Unexpected decoded payload " + addr)
         if file.endswith(".html"):
             title = title_for(url, content, True)
             content = convert(content, url, file, lookup, historical=True)
+        elif file.endswith("-bitmap.jpg"):
+            content, name = banner_bitmap(content)
+            title = f"川嶋あい「{name}」宣传图 · Flash 内嵌 JPEG（静态提取）"
         else:
             title = urlsplit(url).path.lstrip("/")
         issue = broken.get(key(url))

@@ -1,6 +1,6 @@
 # Century ｜ 川嶋あい粉丝站离线保存
 
-**历史资料增补版**　请先看[增补说明与来源](RECOVERY.md)。运行 `python3 website/serve.py`，打开 `/forum.html` 搜索帖子，或打开 `/archive.html` 浏览历史图片及新取回的页面。下面的说明和数字对应完整保留的 `v0` 基线。
+**历史资料增补版**　请先看[增补说明与来源](RECOVERY.md)。运行 `python3 website/serve.py`，打开 `/forum.html#scope=latest` 查看本轮新增正文，`/forum.html#scope=listing` 查阅仅存目录的记录，或从 `/archive.html#view=latest` 浏览演出记录旧版、发言排行和宣传图片。下面的说明和数字对应完整保留的 `v0` 基线。
 
 本版保存了 [Century 现站](https://www.century.st/) 的公开页面和一批 [Internet Archive 历史快照](https://web.archive.org/web/*/http://www.century.st/)。采集日期为 2026 年 12 月 13 日。原站标题为「川嶋あいファンサイト“Century”」。据[站方介绍](https://www.century.st/about.shtml)，网站于 2002 年 11 月 21 日开设，川嶋あい于同年 12 月 24 日为它取名。
 

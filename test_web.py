@@ -4,16 +4,19 @@ import json
 import shutil
 import unittest
 from hashlib import sha256
+from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 
 import httpx
 from lxml import html
+from PIL import Image
 from playwright.sync_api import sync_playwright
 
 from collect import HOME, charset
 from rebuild_web import ROOT, check_sources, rebuild
+from wayback import digest
 from web_server import serve
 
 
@@ -29,7 +32,7 @@ class Website(unittest.TestCase):
         cls.sources = json.loads((cls.root / "sources.json").read_text())
 
     def test_addresses(self):
-        check_sources(ROOT)
+        check_sources(ROOT, expanded=True)
         rows = json.loads((ROOT / "archive/century.json").read_text())
         urls = [m for m in rows if m["url"].startswith(HOME) and m["status"] == 200 and m["size"]]
         with serve(self.root) as base, httpx.Client(base_url=base, trust_env=False) as client:
@@ -76,6 +79,10 @@ class Website(unittest.TestCase):
     def test_extended_sources(self):
         report = json.loads((self.root / "recovery.json").read_text())
         responses = json.loads((ROOT / "supplement/additional.json").read_text())
+        latest = json.loads((ROOT / "supplement/round2.json").read_text())
+        self.assertEqual(len(latest), report["round2_responses"])
+        self.assertTrue(all(m["received_sha1_base32"] == m["cdx_sha1"] for m in latest))
+        responses.extend(latest)
         received = {m["url"] for m in responses}
         old = {m["url"] for m in json.loads((ROOT / "archive/history.json").read_text())}
         inferred = json.loads((self.root / "quotation-sources.json").read_text())
@@ -93,7 +100,8 @@ class Website(unittest.TestCase):
             sum(m["cdx_sha1"] == m["received_sha1_base32"] for m in responses),
         )
         self.assertEqual(
-            report["matched_in_warc"] + len(inferred) + len(pending), report["indexed_digests"]
+            report["matched_in_warc"] + len(inferred) + len(report["verified_gifs"]) + len(pending),
+            report["indexed_digests"],
         )
         self.assertEqual(report["new_matched_v0_digests"] + report["unmatched_v0_digests"], 3419)
         self.assertGreater(len(inferred), 0)
@@ -111,6 +119,89 @@ class Website(unittest.TestCase):
         self.assertTrue(any(m["original_url"].endswith("/pastinfo.htm") for m in responses))
         self.assertTrue(any(m["capture_utc"] == "20170408135234" for m in responses))
 
+    def test_gif_reconstructions(self):
+        report = json.loads((self.root / "recovery.json").read_text())
+        originals = {
+            m["url"]: m
+            for path in ("archive/history.json", "supplement/additional.json")
+            for m in json.loads((ROOT / path).read_text())
+        }
+        self.assertEqual(len(report["verified_gifs"]), 15)
+        for expected, item in report["verified_gifs"].items():
+            data = (self.public / item["file"]).read_bytes()
+            self.assertEqual(digest(data), expected)
+            self.assertEqual(sha256(data).hexdigest(), item["sha256"])
+            for source in item["sources"]:
+                original = originals[source]
+                raw = (self.public / original["file"]).read_bytes()
+                self.assertEqual(sha256(raw).hexdigest(), original["sha256"])
+                self.assertEqual(raw + b"\n", data)
+
+    def test_dated_editions(self):
+        report = json.loads((self.root / "recovery.json").read_text())
+        self.assertEqual(len(report["banner_bitmaps"]), 2)
+        for bitmap in report["banner_bitmaps"]:
+            data = (self.public / bitmap["file"]).read_bytes()
+            self.assertEqual(sha256(data).hexdigest(), bitmap["sha256"])
+            with Image.open(BytesIO(data)) as image:
+                self.assertEqual(image.format, "JPEG")
+                self.assertEqual(image.size, (250, 250))
+                image.load()
+        self.assertFalse(any(self.public.rglob("*.swf")))
+        self.assertFalse(any((self.public / "_history").glob("*.bin")))
+        latest = json.loads((ROOT / "supplement/round2.json").read_text())
+        snapshot = next(m["file"] for m in latest if m["original_url"].endswith("/l031223.htm"))
+        old = (self.public / snapshot).read_bytes()
+        live = (self.public / "l031223.htm").read_bytes()
+        self.assertIn("天使たちのメロディー（バンドバージョン）", old.decode(charset(old)))
+        self.assertIn("1stMaxiバージョン", live.decode(charset(live)))
+        self.assertIn(snapshot.encode(), live)
+        self.assertIn(b'href="../l031223.htm"', old)
+
+    def test_directory_evidence(self):
+        report = json.loads((self.root / "recovery.json").read_text())
+        js = (self.public / "_assets/listings.js").read_text()
+        directory = json.loads(js.removeprefix("window.centuryListings=").removesuffix(";\n"))
+        posts = json.loads(
+            (self.public / "_assets/posts.js").read_text().split("=", 1)[1].removesuffix(";\n")
+        )
+        self.assertEqual(sum(p[11] for p in posts), report["round2_new_posts"])
+        self.assertEqual(len(posts) - report["round2_new_posts"], 6225)
+        self.assertTrue(any(p[0] == "ai" and p[1] == 5760 and p[11] for p in posts))
+        self.assertEqual(report["directory_only"], len(directory))
+        self.assertEqual(
+            report["directory_topics"], sum(r["number"] == r["thread"] for r in directory)
+        )
+        existing = {(p[0], p[1]) for p in posts}
+        self.assertTrue(
+            any(
+                r["board"] == "qa" and r["number"] == 1 and r["title"] == "天使達のメロディー"
+                for r in directory
+            )
+        )
+        for entry in directory:
+            ident = (entry["board"], entry["number"])
+            self.assertNotIn(ident, existing)
+            existing.add(ident)
+            data = (self.public / entry["source"]).read_bytes()
+            self.assertEqual(data.count(f'id="listing-{entry["number"]}"'.encode()), 1)
+            self.assertTrue(entry["title"])
+            self.assertNotIn("body", entry)
+            self.assertNotIn("\ufffd", entry["title"])
+
+    def test_public_rankings(self):
+        captures = json.loads((ROOT / "supplement/round2.json").read_text())
+        ranks = [m for m in captures if m["original_url"].endswith("?mode=ran&no=0")]
+        self.assertEqual(len(ranks), 9)
+        for entry in ranks:
+            page = (self.public / entry["file"]).read_bytes()
+            self.assertIn(b"mode%3Dran", page)
+            self.assertIn("発言ランク", page.decode(charset(page)))
+        menu = (self.public / "bbs/index.html").read_bytes()
+        desktop = self.routes["captures"]["/bbs/index.cgi?mode=ran&no=0"]
+        self.assertIn((".." + desktop).encode(), menu)
+        self.assertIn("/bbs/ibbsk.cgi?mode=ran&no=0", self.routes["captures"])
+
     def test_forum_index(self):
         js = (self.public / "_assets/posts.js").read_text()
         posts = json.loads(js.removeprefix("window.centuryPosts=").removesuffix(";\n"))
@@ -121,7 +212,7 @@ class Website(unittest.TestCase):
         self.assertEqual(len({(p[0], p[1]) for p in posts}), len(posts))
         self.assertEqual(sum(p[0] == "ai" and p[2] == 1 for p in posts), 13)
         snapshots = {}
-        for _, number, _, _, _, _, body, path, _, _, count in posts:
+        for _, number, _, _, _, _, body, path, _, _, count, _ in posts:
             self.assertTrue(body.strip())
             self.assertNotIn("\ufffd", body)
             self.assertGreater(count, 0)
@@ -140,11 +231,26 @@ class Website(unittest.TestCase):
             page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
             page.goto(base + "archive.html#view=added")
             self.assertIn(str(report["new_responses"]), page.locator("#report").inner_text())
+            page.locator("#latest").click()
+            self.assertIn(str(report["round2_responses"]), page.locator("#report").inner_text())
+            self.assertTrue(page.locator("#highlights").is_visible())
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
             page.locator("#pictures").click()
             page.locator(".thumb").first.wait_for()
             self.assertTrue(page.locator(".thumb").first.evaluate("i=>i.naturalWidth>0"))
             page.get_by_text("论坛全文检索", exact=True).click()
             page.locator("article").first.wait_for()
+            page.locator("#scope").select_option("latest")
+            self.assertIn(str(report["round2_new_posts"]), page.locator("#report").inner_text())
+            page.locator("#scope").select_option("listing")
+            self.assertIn(str(report["directory_only"]), page.locator("#report").inner_text())
+            self.assertTrue(page.locator("#year").is_hidden())
+            page.locator('[data-board="qa"]').click()
+            page.locator("#q").fill("#1")
+            self.assertEqual(page.locator("h2").inner_text(), "天使達のメロディー")
+            page.locator('a[href$="#listing-1"]').click()
+            page.locator("#listing-1").wait_for(state="attached")
+            page.goto(base + "forum.html")
             page.locator("#scope").select_option("new")
             self.assertIn(str(report["new_posts"]), page.locator("#report").inner_text())
             page.locator("#q").fill("#1")

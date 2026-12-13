@@ -7,6 +7,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from build_site import body_for
 from collect import charset
+from forum_listings import build_listings
 
 AI = re.compile(r"■(\d+)</td>")
 QA = re.compile(r"<font color=#FB8D64>\[(\d+)\]</font>")
@@ -99,6 +100,7 @@ def read_posts(entry):
 def collect_posts(past, old):
     chosen = {}
     previous = set()
+    prior_round = set()
     counts = Counter()
     for url, entry in sorted(past.items()):
         meta = entry[0]
@@ -109,6 +111,8 @@ def collect_posts(past, old):
             ident = board, n
             if url in old:
                 previous.add(ident)
+            if meta.get("batch") != 2:
+                prior_round.add(ident)
             if ident not in seen:
                 counts[ident] += 1
                 seen.add(ident)
@@ -129,7 +133,7 @@ def collect_posts(past, old):
                 chosen[ident] = rank, post
     data = []
     for ident, (_, post) in chosen.items():
-        data.append([*post, ident not in previous, counts[ident]])
+        data.append([*post, ident not in previous, counts[ident], ident not in prior_round])
     data.sort(key=lambda p: (len(p[3]) == 19, p[3], p[0], p[1]), reverse=True)
     return data
 
@@ -142,6 +146,10 @@ def publish(root, site, past, old, new, copies, stats):
 
     public = site / "public"
     posts = collect_posts(past, old)
+    listings = build_listings(past, posts, public)
+    stats["directory_only"] = len(listings)
+    stats["directory_topics"] = sum(r["thread"] == r["number"] for r in listings)
+    stats["round2_new_posts"] = sum(p[11] for p in posts)
     stats["posts_by_board"] = dict(Counter(p[0] for p in posts))
     stats["additional_posts_by_board"] = dict(Counter(p[0] for p in posts if p[9]))
     stats["posts_total"] = len(posts)
@@ -183,6 +191,7 @@ def publish(root, site, past, old, new, copies, stats):
         if board == "ai":
             for caption, href in (
                 ("記事検索", "../forum.html#board=ai"),
+                ("発言ランク", "../archive.html#view=past&amp;q=mode%3Dran"),
                 ("過去ログ", "../archive.html#view=past&amp;category=aibbs"),
             ):
                 disabled = (
@@ -224,19 +233,42 @@ def publish(root, site, past, old, new, copies, stats):
         ).encode()
 
     write(public / "_assets/posts.js", js("centuryPosts", posts))
+    write(public / "_assets/listings.js", js("centuryListings", listings))
     asset = public / "_assets/catalogue.js"
     catalogue = json.loads(asset.read_text().split("=", 1)[1].strip().removesuffix(";"))
+    # Keep the replay GIFs at their old URLs and link separately to the copies
+    # with the exact byte sequence in the archive index.
+    gif_links = {}
+    for item in stats["verified_gifs"].values():
+        source = past[item["sources"][0]]
+        write(public / item["file"], body_for(source) + bytes.fromhex(item["append_hex"]))
+        for address in item["sources"]:
+            gif_links[past[address][0]["file"]] = item["file"]
+    encoded = {
+        (meta["cdx_sha1"], meta["decoded_sha256"])
+        for meta, _ in past.values()
+        if "decoded_sha256" in meta
+    }
     provenance = {}
     for address, (m, _path) in past.items():
         kind = "same" if address in copies else "new" if address in new else "v0"
+        if m.get("batch") == 2 and address in new:
+            kind = "new-round2"
         if "derived_from" in m:
             kind = "verified"
         if m["cdx_sha1"] != m["received_sha1_base32"]:
-            kind += "-diff"
+            if m["file"] in gif_links:
+                kind += "-gif"
+            elif (m["cdx_sha1"], m["sha256"]) in encoded:
+                kind += "-decoded"
+            else:
+                kind += "-diff"
         provenance[m["file"]] = kind
     for row in catalogue:
         if row[1]:
             row.append(provenance[row[2]])
+            if row[2] in gif_links:
+                row.append(gif_links[row[2]])
     write(asset, js("centuryRecords", catalogue))
     for name in ("forum.html", "catalogue.html"):
         write(
