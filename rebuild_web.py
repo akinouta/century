@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 from urllib.parse import parse_qs, quote, urljoin, urlsplit
 
 from build_history import build, key, time_value
-from build_site import ATTR, XREA_JS, body_for, convert, mirror, rel, write
+from build_site import ATTR, XREA_JS, body_for, convert, filename, mirror, rel, write
 from collect import HOME, charset
 from dictionary_archive import publish_dictionary
 from forum import publish
@@ -527,6 +527,62 @@ def assemble(out, live, past, names, archive):
     )
 
 
+def linked_media(source, cache, site, past, stats):
+    """Resolve specific public image links in old pages against verified live responses."""
+    from PIL import Image
+
+    names = {
+        "img/aichan_asu0302.gif": ("川嶋あい辞典", "あすか画伯の新作「あいちゃん」"),
+        "img/asuka_kamehameha.jpg": ("川嶋あい辞典", "あすか画伯のカメハメハ大王"),
+        "err_0aa.gif": ("聊天室", "調整中 · ようこそ、いらっしゃいました。"),
+        "err_1aa.gif": ("聊天室", "調整中 · どうしましょう！！"),
+        "err_2aa.gif": ("聊天室", "調整中 · だめですこのパソコン"),
+        "_assets/banner328_60_01.jpg": ("论坛", "川嶋あいチャリティーソング · クリック募金"),
+    }
+    retrieved = extract(source / "supplement", "linked-images", cache)
+    by_file = {p[0]["file"]: p for p in past.values()}
+    linked = {}
+    gallery = []
+    for url, (m, path) in retrieved.items():
+        if m["status"] != 200:
+            continue
+        file = m["file"]
+        if file != filename(m) or file not in names or (site / file).exists():
+            raise ValueError("Unexpected local image " + url)
+        page = past[m["example_capture"]] if "example_capture" in m else by_file[m["example_file"]]
+        if page[0]["original_url"] != m["linked_from"] or Path(file).name.encode() not in body_for(
+            page
+        ):
+            raise ValueError("Missing original reference " + url)
+        with Image.open(path) as image:
+            if list(image.size) != m["dimensions"] or image.format not in ("GIF", "JPEG"):
+                raise ValueError("Unexpected image content " + url)
+            image.load()
+        write(site / file, path.read_bytes())
+        linked[key(url)] = file
+        group, label = names[file]
+        stamp = m["time"][:10].replace("-", "")
+        gallery.append(
+            [group, stamp, file, label, url, False, "linked-live", None, page[0]["file"]]
+        )
+    if set(linked.values()) != set(names):
+        raise ValueError("Incomplete linked images")
+    stats["linked_images"] = len(gallery)
+    gallery.sort(key=lambda r: list(names).index(r[2]))
+    write(
+        site / "_assets/linked-images.js",
+        (
+            "window.centuryImages="
+            + json.dumps(gallery, ensure_ascii=False, separators=(",", ":"))
+            + ";\n"
+        ).encode(),
+    )
+    # Twelve early phone pages use index.html for 戻. The site's public mobile
+    # home survives at index.htm and the former URL now responds with 404.
+    linked[key(HOME + "i/index.html")] = "i/index.htm"
+    return linked
+
+
 def rebuild(output, source=ROOT, *, expanded=True):
     check_sources(source, expanded=expanded)
     output = output.resolve()
@@ -547,7 +603,8 @@ def rebuild(output, source=ROOT, *, expanded=True):
         for name in ("century.json", "sources.cdx.json"):
             shutil.copyfile(archive / name, work / "archive" / name)
         names, _ = mirror(live, work / "site")
-        build(past, work, render_banners=expanded)
+        linked = linked_media(source, cache, work / "site", past, stats) if expanded else None
+        build(past, work, render_banners=expanded, linked_files=linked)
         staged.mkdir()
         (work / "site").rename(staged / "public")
         assemble(staged, live, past, names, archive)

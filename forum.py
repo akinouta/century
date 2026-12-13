@@ -2,7 +2,7 @@
 
 import json
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from html import unescape
 from urllib.parse import parse_qs, urlsplit
 
@@ -125,7 +125,8 @@ def collect_posts(past, old):
     versions = {}
     previous = set()
     first_seen = {}
-    counts = Counter()
+    by_file = defaultdict(list)
+    sources = {}
     for url, entry in sorted(past.items()):
         meta = entry[0]
         if "identical_source" in meta or "derived_from" in meta:
@@ -135,9 +136,10 @@ def collect_posts(past, old):
             ident = board, n
             if url in old:
                 previous.add(ident)
-            first_seen[ident] = min(first_seen.get(ident, 5), meta.get("batch", 1))
+            first_seen[ident] = min(first_seen.get(ident, 6), meta.get("batch", 1))
             if ident not in seen:
-                counts[ident] += 1
+                by_file[meta["file"]].append((board, n, date))
+                sources[meta["file"]] = meta
                 seen.add(ident)
             # Keep one search result per board/number. All versions remain in their snapshots.
             rank = (len(date) == 19, bool(thread), meta["capture_utc"], len(body))
@@ -160,17 +162,19 @@ def collect_posts(past, old):
                     group[body] = post
             if ident not in chosen or rank > chosen[ident][0]:
                 chosen[ident] = rank, post
+    appearances = index_appearances(by_file, sources)
     data = []
     for ident, (_, post) in chosen.items():
         data.append(
             [
                 *post,
                 ident not in previous,
-                counts[ident],
+                len(appearances["posts"]["/".join(ident)]),
                 first_seen[ident] == 2,
                 first_seen[ident] == 3,
                 suspected_ad(post),
                 first_seen[ident] == 5,
+                first_seen[ident] == 6,
             ]
         )
     data.sort(key=lambda p: (len(p[3]) == 19, p[3], p[0], p[1]), reverse=True)
@@ -183,7 +187,30 @@ def collect_posts(past, old):
             dict(stamp=p[8], source=p[7], body=p[6]) for p in group.values() if p[6] != current[6]
         ]
         revisions[current[0] + "/" + str(current[1])] = sorted(prior, key=lambda r: r["stamp"])
-    return data, revisions
+    return data, revisions, appearances, by_file
+
+
+def index_appearances(by_file, sources):
+    """Link each post to every downloaded page on which its body actually appears."""
+    pages = []
+    refs = defaultdict(list)
+    for filename in sorted(sources, key=lambda f: (sources[f]["capture_utc"], f), reverse=True):
+        meta = sources[filename]
+        url = urlsplit(meta["original_url"])
+        params = parse_qs(url.query)
+        if url.path == "/bbs/ibbsk.cgi":
+            kind = "mobile"
+        elif url.path == "/bbs2/cf.cgi":
+            kind = "qa"
+        elif params.get("mode") == ["res"]:
+            kind = "quote" if "IN" in params else "thread"
+        else:
+            kind = "board"
+        page_id = len(pages)
+        pages.append([filename, meta["capture_utc"], kind, "common_crawl" in meta])
+        for board, n, _ in by_file[filename]:
+            refs[board + "/" + n].append(page_id)
+    return {"pages": pages, "posts": refs}
 
 
 def wire_early_board(public, past, posts, listings):
@@ -265,12 +292,17 @@ def wire_early_board(public, past, posts, listings):
 
 
 def publish(root, site, past, old, new, copies, stats):
-    from collections import defaultdict
-
     from build_site import write
 
     public = site / "public"
-    posts, revisions = collect_posts(past, old)
+    posts, revisions, appearances, by_file = collect_posts(past, old)
+    stats["post_source_pages"] = len(by_file)
+    stats["post_occurrences"] = sum(map(len, by_file.values()))
+    stats["posts_on_multiple_pages"] = sum(p[10] > 1 for p in posts)
+    stats["posts_on_multiple_dates"] = sum(
+        len({appearances["pages"][i][1][:8] for i in refs}) > 1
+        for refs in appearances["posts"].values()
+    )
     stats["posts_with_revisions"] = len(revisions)
     listings = build_listings(past, posts, public)
     hints = index_evidence(past, posts, listings, site, stats, revisions)
@@ -281,6 +313,8 @@ def publish(root, site, past, old, new, copies, stats):
     stats["round2_new_posts"] = sum(p[11] for p in posts)
     stats["round5_new_posts"] = sum(p[14] for p in posts)
     stats["round5_discussion_posts"] = sum(p[14] and not p[13] for p in posts)
+    stats["round6_new_posts"] = sum(p[15] for p in posts)
+    stats["round6_discussion_posts"] = sum(p[15] and not p[13] for p in posts)
     stats["round3_new_posts"] = sum(p[12] for p in posts)
     stats["suspected_ads"] = sum(p[13] for p in posts)
     stats["visible_posts"] = sum(not p[13] for p in posts)
@@ -295,15 +329,10 @@ def publish(root, site, past, old, new, copies, stats):
     dated = [p[3] for p in posts if len(p[3]) == 19]
     stats["posted_dates"] = [min(dated), max(dated)]
     stats["mobile_only"] = len(posts) - len(dated)
-    by_file = defaultdict(list)
-    for p in posts:
-        by_file[p[7]].append(p)
-        for row in revisions.get(p[0] + "/" + str(p[1]), []):
-            by_file[row["source"]].append(p)
     for filename, items in by_file.items():
         page = public / filename
         raw = page.read_bytes()
-        for board, number, _, date, *_ in items:
+        for board, number, date in items:
             n = str(number).encode()
             if len(date) != 19:
                 at = b"]-" + n + b"/"
@@ -372,6 +401,7 @@ def publish(root, site, past, old, new, copies, stats):
         ).encode()
 
     write(public / "_assets/posts.js", js("centuryPosts", posts))
+    write(public / "_assets/appearances.js", js("centuryAppearances", appearances))
     write(public / "_assets/listings.js", js("centuryListings", listings))
     write(public / "_assets/references.js", js("centuryReferences", hints))
     write(public / "_assets/menus.js", js("centuryMenus", menus))
@@ -400,6 +430,8 @@ def publish(root, site, past, old, new, copies, stats):
             kind = "new-round3"
         if m.get("batch") == 5 and address in new:
             kind = "new-round5"
+        if m.get("batch") == 6 and address in new:
+            kind = "new-round6"
         if "common_crawl" in m:
             kind = "new-common"
         if "derived_from" in m:

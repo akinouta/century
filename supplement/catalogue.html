@@ -14,7 +14,7 @@ h1{font-size:23px;margin:0;letter-spacing:.04em}
 p{margin:4px 0;color:var(--grey);font-size:14px}
 a{color:var(--blue);text-underline-offset:3px}
 header aside{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}header a{margin-left:auto;border:1px solid var(--blue);padding:7px 15px;text-decoration:none;white-space:nowrap}
-nav{display:flex;gap:28px;border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:4px 19px;border-bottom:1px solid var(--line)}
 button,input,select{font:inherit;color:inherit;border:1px solid #bdc7db;border-radius:3px;background:white;padding:7px 12px;cursor:pointer}
 button:hover,header a:hover{background:#f1f4fc}
 button:disabled{color:#93a1b7;cursor:default}
@@ -53,10 +53,12 @@ li time small{font:12px/1.7 Arial,sans-serif;color:#24604d}li time .warn{color:#
 <button id="recovered">失效页补档 <small></small></button>
 <button id="added">增补原件 <small></small></button><button id="latest">最近下载 <small></small></button>
 <button id="verifiedDates">补齐日期 <small></small></button><button id="pictures">历史图片 <small></small></button>
+<button id="linked">补回图片 <small></small></button>
 </nav>
 <p id="hint"></p>
 <p id="highlights" hidden>
 <a href="forum.html#scope=topics">讨论串目录</a>
+<a href="dictionary.html#q=%2325">あすかちん · 两幅画</a>
 <a href="forum.html#scope=compact">新补主题目录</a>
 <a href="forum.html#scope=refs">编号线索与转贴</a>
 <a href="bbs/sakidori.html" lang="ja">先取りBBS</a>
@@ -64,6 +66,7 @@ li time small{font:12px/1.7 Arial,sans-serif;color:#24604d}li time .warn{color:#
 <a href="#view=common">Common Crawl 存档</a>
 <a href="#view=common&amp;q=livemenu.htm">历年演出菜单</a>
 <a href="#view=round2">第二轮快照</a>
+<a href="#view=round5">第五轮快照</a>
 <a href="forum.html#scope=latest">最近补回的发言</a>
 <a href="#view=past&amp;q=mode%3Dran">历年发言排行</a>
 <a id="hawaiians">2003 年 12 月 23 日演出 · 旧版</a>
@@ -78,6 +81,7 @@ li time small{font:12px/1.7 Arial,sans-serif;color:#24604d}li time .warn{color:#
 <noscript>目录检索需要 JavaScript。可从上方链接直接进入离线首页。</noscript>
 </main>
 <script src="_assets/catalogue.js"></script>
+<script src="_assets/linked-images.js"></script>
 <script>
 const $ = id => document.getElementById(id)
 const rows = window.centuryRecords
@@ -88,7 +92,8 @@ const recoveredRows = historyRows.filter(r=>r[5])
 const addedRows=historyRows.filter(r=>r[6].startsWith('new'))
 const round2Rows=historyRows.filter(r=>r[6]==='new-round2')
 const commonRows=historyRows.filter(r=>r[6]==='new-common')
-const latestRows=historyRows.filter(r=>r[6].startsWith('new-round5'))
+const round5Rows=historyRows.filter(r=>r[6].startsWith('new-round5'))
+const latestRows=historyRows.filter(r=>r[6]==='new-round6')
 const verifiedRows=historyRows.filter(r=>r[6].startsWith('date-'))
 $('verifiedDates').querySelector('small').textContent=verifiedRows.length
 $('latest').querySelector('small').textContent=latestRows.length
@@ -96,14 +101,17 @@ const hawaiians=round2Rows.find(row=>row[4].endsWith('/l031223.htm'))
 if(hawaiians)$('hawaiians').href=hawaiians[2]
 else $('hawaiians').hidden=true
 const pictureRows=historyRows.filter(r=>/\.(gif|jpe?g|png|ico)$/i.test(r[2]))
-const sets={live:currentRows,past:historyRows,recovered:recoveredRows,added:addedRows,latest:latestRows,pictures:pictureRows,verifiedDates:verifiedRows,round2:round2Rows,common:commonRows}
+const sets={live:currentRows,past:historyRows,recovered:recoveredRows,added:addedRows,latest:latestRows,pictures:pictureRows,linked:window.centuryImages,verifiedDates:verifiedRows,round2:round2Rows,round5:round5Rows,common:commonRows}
 const sources={
   'date-matching_bytes':'同摘要复用','date-quotation':'引用页复用','date-gif_lf':'已核验 GIF 复用',
   'new-round5':'第五轮 · Wayback','new-round5-gif':'第五轮 · 回放原件',
+  'new-round6':'第六轮 · Wayback',
+  'linked-live':'现站取回',
   'new-round3':'第三轮 · Wayback','new-common':'Common Crawl',
   'v0':'v0 存档','new-gif':'首轮 · 回放原件','v0-gif':'v0 · 回放原件','new-decoded':'首轮 · 已核对解压内容','new':'首轮增补','new-round2':'第二轮增补','verified':'本地还原 · 已核验','same':'同内容复用','new-diff':'新取回 · 摘要不符','v0-diff':'v0 · 摘要不符'}
 $('added').querySelector('small').textContent=addedRows.length
 $('pictures').querySelector('small').textContent=pictureRows.length
+$('linked').querySelector('small').textContent=sets.linked.length
 $('current').querySelector('small').textContent=currentRows.length
 $('past').querySelector('small').textContent=historyRows.length
 $('recovered').querySelector('small').textContent=recoveredRows.length
@@ -125,13 +133,13 @@ function show() {
   page=Math.min(pages,Math.max(1,page))
   $('report').textContent=all.length ? '共 '+all.length+' 条记录' : '没有匹配记录，请调整关键词或分类。'
   $('results').replaceChildren()
-  for(const [group,stamp,path,title,url,broken,source,verifiedGif] of all.slice((page-1)*pageSize,page*pageSize)) {
+  for(const [group,stamp,path,title,url,broken,source,verifiedGif,referrer] of all.slice((page-1)*pageSize,page*pageSize)) {
     const row=entry('li','')
     const link=entry('a',title)
     link.href=path
     link.lang='ja'
     link.append(entry('small',url.replace(/^https?:\/\/(www\.)?century\.st(:80)?\//,'/') ))
-    if(view==='pictures'){
+    if(view==='pictures'||view==='linked'){
       const img=document.createElement('img')
       img.src=path;img.alt=title;img.loading='lazy';img.className='thumb'
       link.prepend(img)
@@ -142,6 +150,11 @@ function show() {
       const label=entry('small',sources[source])
       if(source.endsWith('diff'))label.className='warn'
       time.append(label)
+      if(referrer){
+        const pageLink=entry('a','查看引用页')
+        pageLink.href=referrer
+        time.append(pageLink)
+      }
       if(verifiedGif){
         const copy=entry('a','已核验 GIF')
         copy.href=verifiedGif
@@ -160,18 +173,22 @@ function reset(view, state=new URLSearchParams()) {
   const recovered=view==='recovered'
   list=Object.hasOwn(sets,view)?sets[view]:currentRows
   const past=list!==currentRows
-  for(const name of ['added','latest','pictures','verifiedDates'])$(name).setAttribute('aria-pressed',view===name)
+  for(const name of ['added','latest','pictures','linked','verifiedDates'])$(name).setAttribute('aria-pressed',view===name)
   page=Number(state.get('p'))||1
   $('past').setAttribute('aria-pressed',view==='past')
   $('recovered').setAttribute('aria-pressed',recovered)
   $('current').setAttribute('aria-pressed',!past)
-  $('highlights').hidden=!['latest','round2','common','verifiedDates'].includes(view)
+  $('highlights').hidden=!['latest','linked','round2','round5','common','verifiedDates'].includes(view)
   $('hint').textContent=view==='verifiedDates'
     ? '这些地址或日期有独立的档案索引记录。通过整份文件的 SHA-1 校验后，复用已存的原件或本地还原件。它们单独列出，不计入新下载数量。'
     : view==='common'
     ? '从 Common Crawl 原始 ARC 与 WARC 数据中提取，已核对网址、时间、HTTP 状态和正文摘要。日期按 UTC 显示。'
     : view==='latest'
-    ? '最近一批直接取得的历史记录，来源和抓取日期见每条记录右侧。部分旧论坛入口只是相同讨论串的不同引用页。'
+    ? '第六轮取回的论坛引用页和公益横幅。同一条发言可能出现在多份原页中，点击论坛检索结果下方的「历次原页」即可按日期查看。'
+    : view==='linked'
+    ? '沿辞典、聊天室和论坛快照中的图片链接取回。日期为下载日。点击图片打开原文件，选择「查看引用页」可回到当时的页面。公益横幅另有 2020 年的存档，内容与此图一致。'
+    : view==='round5'
+    ? '第五轮取回的辞典、论坛、聊天室和入会页面。辞典仅收录转为会员制之前的公开资料。'
     : view==='round2'
     ? '第二轮从 Internet Archive 直接取回的快照，已核对抓取时间与完整内容摘要。可按文件名、日期或原网址筛选。'
     : view==='added'
@@ -198,7 +215,7 @@ $('controls').oninput=()=>{page=1;show()}
 $('current').onclick=()=>reset('live')
 $('past').onclick=()=>reset('past')
 $('recovered').onclick=()=>reset('recovered')
-for(const name of ['added','latest','pictures','verifiedDates'])$(name).onclick=()=>reset(name)
+for(const name of ['added','latest','pictures','linked','verifiedDates'])$(name).onclick=()=>reset(name)
 $('prev').onclick=()=>{page--;show();$('controls').scrollIntoView()}
 $('next').onclick=()=>{page++;show();$('controls').scrollIntoView()}
 function load(){

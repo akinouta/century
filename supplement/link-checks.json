@@ -1,0 +1,386 @@
+{
+  "endpoint": "https://web.archive.org/cdx/search/cdx",
+  "queries": [
+    {
+      "checked": "2026-12-13T13:30:31.702014+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/img/aichan_asu0302.gif"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:38.257047+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/img/asuka_kamehameha.jpg"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:08.222585+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/img/bbs_20021121_02a.gif"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:44.053818+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/err_0aa.gif"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:49.645147+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/err_1aa.gif"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:56.221042+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/err_2aa.gif"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:29:56.017630+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/bbs/g2.gif"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:25.081801+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/chat/index.HTML"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": [
+        [
+          "urlkey",
+          "timestamp",
+          "original",
+          "mimetype",
+          "statuscode",
+          "digest",
+          "length"
+        ],
+        [
+          "st,century)/chat/index.html",
+          "20040406154227",
+          "http://www.century.st:80/chat/index.HTML",
+          "text/html",
+          "404",
+          "PK2N2J3QSDMD6WIKFJHUWYQUR4TCESZG",
+          "905"
+        ],
+        [
+          "st,century)/chat/index.html",
+          "20040615060959",
+          "http://www.century.st:80/chat/index.HTML",
+          "text/html",
+          "404",
+          "PK2N2J3QSDMD6WIKFJHUWYQUR4TCESZG",
+          "904"
+        ],
+        [
+          "st,century)/chat/index.html",
+          "20040805222104",
+          "http://century.st:80/chat/index.HTML",
+          "text/html",
+          "404",
+          "PK2N2J3QSDMD6WIKFJHUWYQUR4TCESZG",
+          "911"
+        ],
+        [
+          "st,century)/chat/index.html",
+          "20041016182041",
+          "http://www.century.st:80/chat/index.HTML",
+          "text/html",
+          "404",
+          "PK2N2J3QSDMD6WIKFJHUWYQUR4TCESZG",
+          "908"
+        ]
+      ]
+    },
+    {
+      "checked": "2026-12-13T13:31:01.975902+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/dic/index.cgi?action=view&data=213"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ],
+        [
+          "to",
+          "20070426"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:19.536611+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/i/index.html"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": [
+        [
+          "urlkey",
+          "timestamp",
+          "original",
+          "mimetype",
+          "statuscode",
+          "digest",
+          "length"
+        ],
+        [
+          "st,century)/i/index.html",
+          "20040516005229",
+          "http://www.century.st:80/i/index.html",
+          "text/html",
+          "404",
+          "PK2N2J3QSDMD6WIKFJHUWYQUR4TCESZG",
+          "908"
+        ],
+        [
+          "st,century)/i/index.html",
+          "20040816034834",
+          "http://century.st:80/i/index.html",
+          "text/html",
+          "404",
+          "PK2N2J3QSDMD6WIKFJHUWYQUR4TCESZG",
+          "910"
+        ],
+        [
+          "st,century)/i/index.html",
+          "20041018121810",
+          "http://www.century.st:80/i/index.html",
+          "text/html",
+          "404",
+          "PK2N2J3QSDMD6WIKFJHUWYQUR4TCESZG",
+          "905"
+        ]
+      ]
+    },
+    {
+      "checked": "2026-12-13T13:29:50.482424+00:00",
+      "params": [
+        [
+          "url",
+          "century.st"
+        ],
+        [
+          "matchType",
+          "domain"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "filter",
+          "statuscode:20[1-9]"
+        ],
+        [
+          "filter",
+          "!original:.*(/dic/|/fc/(members|dirgate)|/admin|mode=(ed_|udh|del|write)|/formmail).*"
+        ],
+        [
+          "limit",
+          "30000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:02.648006+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/radiomenu.htm"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    },
+    {
+      "checked": "2026-12-13T13:30:13.910480+00:00",
+      "params": [
+        [
+          "url",
+          "www.century.st/s01304.htm"
+        ],
+        [
+          "matchType",
+          "exact"
+        ],
+        [
+          "output",
+          "json"
+        ],
+        [
+          "limit",
+          "1000"
+        ]
+      ],
+      "rows": []
+    }
+  ]
+}

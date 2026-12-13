@@ -10,7 +10,7 @@ from release import files, package
 def export(site, directory):
     check_sources(ROOT, expanded=True)
     directory.mkdir(parents=True, exist_ok=True)
-    name = "Century-wayback-5.zip"
+    name = "Century-wayback-6.zip"
     if (directory / name).exists():
         raise FileExistsError(directory / name)
     entries = {"Century/" + p.relative_to(site).as_posix(): p for p in files(site / "public")}
@@ -58,7 +58,7 @@ def export(site, directory):
     for file in files(ROOT / "supplement"):
         entries["Century/rebuild-tools/" + file.relative_to(ROOT).as_posix()] = file
     checksum = package(directory / name, entries)
-    (directory / "Century-wayback-5.sha256").write_text(checksum, encoding="ascii")
+    (directory / "Century-wayback-6.sha256").write_text(checksum, encoding="ascii")
 
 
 if __name__ == "__main__":

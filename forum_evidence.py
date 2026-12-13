@@ -87,6 +87,83 @@ def relative_link(row, scope):
     return b"../" + evidence_link(row, scope).replace("&", "&amp;").encode("ascii")
 
 
+def connect_quotes(past, posts, directory, hints, public, stats):
+    """Keep blank response forms and offer an independently attested post or menu."""
+    listed = {(r["board"], r["number"]): r for r in directory if not r.get("suspected")}
+    known = {(p[0], p[1]) for p in posts} | {(r["board"], r["number"]) for r in directory}
+    present = {(p[0], p[1]): p[2] for p in posts if not p[13]}
+    subjects = {(b, t) for (b, _), t in present.items() if t}
+    linked = blank = restored = 0
+    for meta, path in past.values():
+        url = urlsplit(meta["original_url"])
+        if url.path != "/bbs/index.cgi":
+            continue
+        args = parse_qs(url.query)
+        if args.get("mode") != ["res"] or not args.get("namber", [""])[0].isdigit():
+            continue
+        board = "early" if args.get("no") == ["1"] else "ai"
+        topic = int(args["namber"][0])
+        number = int(args.get("IN", ["0"])[0])
+        raw = body_for((meta, path))
+        empty = not re.search("■".encode("cp932") + rb"\d+</td>", raw)
+        if not (number or empty):
+            continue
+        ident = board, topic
+        prefix = f"../forum.html#board={board}&amp;"
+        links = []
+        mark = ""
+        if ident in subjects:
+            links.append(f'<a target="_top" href="{prefix}topic={topic}">保存分を読む #{topic}</a>')
+        elif ident in listed:
+            links.append(
+                f'<a target="_top" href="{prefix}scope=listing&amp;q=%23{topic}">目録 #{topic}</a>'
+            )
+        if number and present.get((board, number)) == topic:
+            links.append(f'<a target="_top" href="{prefix}q=%23{number}">引用対象 #{number}</a>')
+            restored += int(empty)
+        elif number and empty and board == "ai" and ident in listed and ("ai", number) not in known:
+            # The CDX address identifies the requested number, but a blank form
+            # cannot establish its title, author, date or contents.
+            anchor = f"ref-{number}"
+            mark = f' id="{anchor}"'
+            hints.setdefault(
+                number,
+                dict(
+                    board=board,
+                    number=number,
+                    thread=topic,
+                    kind="query",
+                    anchor=anchor,
+                    source=meta["file"],
+                    stamp=meta["capture_utc"],
+                    href=url.geturl(),
+                    label=listed[ident]["title"],
+                ),
+            )
+            links.append(
+                f'<a target="_top" href="{prefix}scope=refs&amp;q=%23{number}">参照番号 #{number}</a>'
+            )
+        if not links:
+            continue
+        notice = "この保存ページには投稿本文がありません。　" if empty else ""
+        note = (
+            f'<div{mark} style="text-align:center;font-size:small">［復元版］{notice}'
+            + "　".join(links)
+            + "</div>"
+        )
+        file = public / meta["file"]
+        content = file.read_bytes()
+        body = re.search(rb"(?i)<body\b[^>]*>", content)
+        if not body:
+            raise ValueError("Missing reply page body in " + meta["file"])
+        write(file, content[: body.end()] + note.encode(charset(raw)) + content[body.end() :])
+        linked += 1
+        blank += int(empty)
+    stats.update(
+        reply_pages_linked=linked, blank_reply_pages_linked=blank, blank_quote_targets=restored
+    )
+
+
 def index_evidence(past, posts, directory, site, stats, revisions):
     public = site / "public"
     present = {(p[0], p[1]) for p in posts} | {(r["board"], r["number"]) for r in directory}
@@ -237,6 +314,7 @@ def index_evidence(past, posts, directory, site, stats, revisions):
             **detail,
         )
 
+    connect_quotes(past, posts, directory, hints, public, stats)
     stats["compact_topics"] = len(compact)
     stats["compact_appearances"] = sum(len(rows) for rows in headings.values())
     stats["compact_suspected_ads"] = sum(r["suspected"] for r in compact)

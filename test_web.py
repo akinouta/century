@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 from collect import HOME, charset
 from rebuild_web import ROOT, check_sources, rebuild
 from wayback import digest, index
-from web_server import serve
+from web_server import request_key, serve
 
 
 class Website(unittest.TestCase):
@@ -118,11 +118,33 @@ class Website(unittest.TestCase):
             ["/dic/bg.gif"],
         )
         responses.extend(fifth)
+        sixth = json.loads((ROOT / "supplement/round6.json").read_text())
+        self.assertEqual(len(sixth), report["round6_responses"])
+        self.assertEqual(len({m["cdx_sha1"] for m in sixth}), len(sixth))
+        self.assertTrue(all(m["received_sha1_base32"] == m["cdx_sha1"] for m in sixth))
+        self.assertEqual(
+            [
+                m["original_url"]
+                for m in sixth
+                if not ("/bbs/index.cgi?" in m["original_url"] and "&IN=" in m["original_url"])
+            ],
+            ["http://bnr.dff.jp/ai/banner328_60_01.jpg"],
+        )
+        responses.extend(sixth)
         received = {m["url"] for m in responses}
         old = {m["url"] for m in json.loads((ROOT / "archive/history.json").read_text())}
         inferred = json.loads((self.root / "quotation-sources.json").read_text())
         reused = json.loads((self.root / "identical-sources.json").read_text())
         pending = json.loads((self.root / "unmatched.json").read_text())
+        self.assertFalse(pending)
+        self.assertEqual(report["unmatched_digests"], 0)
+        self.assertEqual(report["unmatched_captures"], 0)
+        self.assertEqual(report["matched_digests"], report["indexed_digests"])
+        self.assertEqual(report["common_crawl_pending"], 0)
+        self.assertEqual(
+            report["historical_entries"],
+            report["indexed_captures"] + report["common_crawl_records"],
+        )
         self.assertTrue(old.isdisjoint(received))
         self.assertTrue((old | received).isdisjoint(inferred))
         self.assertTrue((old | received | inferred.keys()).isdisjoint(reused))
@@ -180,6 +202,7 @@ class Website(unittest.TestCase):
             "supplement/round2.json",
             "supplement/round3.json",
             "supplement/round5.json",
+            "supplement/round6.json",
         ):
             if (ROOT / path).is_file():
                 assignments.append({r["url"] for r in json.loads((ROOT / path).read_text())})
@@ -265,12 +288,20 @@ class Website(unittest.TestCase):
         self.assertEqual(sum(p[11] for p in posts), report["round2_new_posts"])
         self.assertEqual(sum(p[12] for p in posts), report["round3_new_posts"])
         self.assertEqual(sum(p[14] for p in posts), report["round5_new_posts"])
-        self.assertEqual(len(posts) - report["round3_new_posts"] - report["round5_new_posts"], 6263)
+        self.assertEqual(sum(p[15] for p in posts), report["round6_new_posts"])
+        self.assertEqual(
+            len(posts)
+            - report["round3_new_posts"]
+            - report["round5_new_posts"]
+            - report["round6_new_posts"],
+            6263,
+        )
         self.assertEqual(
             len(posts)
             - report["round2_new_posts"]
             - report["round3_new_posts"]
-            - report["round5_new_posts"],
+            - report["round5_new_posts"]
+            - report["round6_new_posts"],
             6225,
         )
         self.assertTrue(any(p[0] == "ai" and p[1] == 5760 and p[11] for p in posts))
@@ -315,7 +346,7 @@ class Website(unittest.TestCase):
             raw = (self.public / r["source"]).read_bytes()
             self.assertEqual(raw.count(f'id="listing-{r["number"]}"'.encode()), 1)
         self.assertEqual(
-            stats["references_by_kind"], dict(deleted=20, mention=4, moved=1, mobile=13)
+            stats["references_by_kind"], dict(deleted=20, mention=4, moved=1, mobile=13, query=2)
         )
         self.assertEqual(stats["posts_with_revisions"], 5)
         self.assertEqual(len(evidence["revisions"]), 5)
@@ -332,6 +363,14 @@ class Website(unittest.TestCase):
         self.assertEqual(refs[0]["number"], 4680)
         self.assertIn("3月21日の無料ライブ情報", refs[0]["excerpt"])
         self.assertNotIn("[ID:", refs[0]["excerpt"])
+        query = [r for r in refs if r["kind"] == "query"]
+        self.assertEqual({r["number"] for r in query}, {5394, 5411})
+        records = index()
+        for r in query:
+            self.assertEqual(r["thread"], 5392)
+            self.assertIn("&IN=" + str(r["number"]), r["href"])
+            self.assertIn(f"https://web.archive.org/web/{r['stamp']}id_/{r['href']}", records)
+            self.assertNotIn("body", r)
         for r in refs:
             self.assertEqual(
                 (self.public / r["source"]).read_bytes().count(f'id="{r["anchor"]}"'.encode()), 1
@@ -364,6 +403,40 @@ class Website(unittest.TestCase):
             )
         self.assertFalse(repeats)
 
+    def test_unarchived_forum_links(self):
+        batch = json.loads((ROOT / "supplement/forum-availability.json").read_text())
+        pages = json.loads(
+            (self.public / "_assets/catalogue.js").read_text().split("=", 1)[1].removesuffix(";\n")
+        )
+        catalogue = {r[2]: r for r in pages if r[1]}
+        checked = {}
+        self.assertEqual(len(batch["topics"]), 328)
+        self.assertEqual(len({(r["board"], r["number"]) for r in batch["topics"]}), 271)
+        for e in batch["topics"] + batch["rechecks"]:
+            address = e["address"]
+            r = catalogue[e["listing"]]
+            self.assertEqual(r[1], e["stamp"])
+            self.assertEqual(e["source"], f"https://web.archive.org/web/{r[1]}id_/{r[4]}")
+            scope = "refs" if e["kind"] == "ref" else "listing"
+            self.assertEqual(
+                self.routes["captures"][request_key(address)],
+                f"/forum.html#board={e['board']}&scope={scope}&q=%23{e['number']}",
+            )
+            if address in checked:
+                prev = checked[address]
+                self.assertEqual(prev["result"]["error"]["code"], "timeout")
+                self.assertGreater(e["checked"], prev["checked"])
+                self.assertEqual(e["stamp"], prev["stamp"])
+            self.assertEqual(e["result"]["url"], address)
+            self.assertEqual(e["result"]["timestamp"], e["stamp"])
+            checked[address] = e
+        self.assertEqual(len(checked), 328)
+        for item in checked.values():
+            self.assertEqual(
+                item["result"],
+                dict(url=item["address"], timestamp=item["stamp"], archived_snapshots={}),
+            )
+
     def test_reference_navigation(self):
         with serve(self.root) as base, sync_playwright() as pw:
             browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
@@ -375,7 +448,7 @@ class Website(unittest.TestCase):
             page.goto(base + "forum.html#scope=versions&q=%2311689")
             self.assertIn("4月8日", page.locator("article > .body").inner_text())
             self.assertIn("来週", page.locator("article details .body").inner_text())
-            page.locator("article details a").click()
+            page.locator("article details .body + a").click()
             page.locator("#post-11689").wait_for(state="attached")
             page.goto(base + "forum.html#scope=compact")
             self.assertIn("131", page.locator("#report").inner_text())
@@ -452,6 +525,77 @@ class Website(unittest.TestCase):
                 snapshots[path] = (self.public / path).read_bytes()
             self.assertEqual(snapshots[path].count(f'id="post-{number}"'.encode()), 1)
 
+    def test_sources_of_posts(self):
+        def asset(name):
+            js = (self.public / "_assets" / (name + ".js")).read_text()
+            return json.loads(js.split("=", 1)[1].removesuffix(";\n"))
+
+        sources = asset("appearances")
+        records = {r[2]: r for r in asset("catalogue") if r[1]}
+        stats = json.loads((self.root / "recovery.json").read_text())
+        pages = sources["pages"]
+        self.assertEqual(len(pages), stats["post_source_pages"])
+        self.assertEqual(len(pages), len({p[0] for p in pages}))
+        self.assertEqual(len(sources["posts"]), stats["posts_total"])
+        html_by_id = {}
+        for i, (file, stamp, kind, common) in enumerate(pages):
+            record = records[file]
+            self.assertEqual(stamp, record[1])
+            self.assertEqual(common, record[6] == "new-common")
+            self.assertTrue(record[6] == "v0" or record[6].startswith("new"), file)
+            if kind == "quote":
+                self.assertIn("&IN=", record[4])
+            html_by_id[i] = (self.public / file).read_bytes()
+        total = multi = days = 0
+        for p in asset("posts"):
+            refs = sources["posts"][p[0] + "/" + str(p[1])]
+            self.assertEqual(len(refs), p[10])
+            self.assertEqual(refs, sorted(set(refs)))
+            self.assertIn([p[7], p[8]], [pages[i][:2] for i in refs])
+            total += len(refs)
+            multi += len(refs) > 1
+            days += len({pages[i][1][:8] for i in refs}) > 1
+            for i in refs:
+                self.assertEqual(html_by_id[i].count(f'id="post-{p[1]}"'.encode()), 1, pages[i])
+        self.assertEqual(total, stats["post_occurrences"])
+        self.assertEqual(multi, stats["posts_on_multiple_pages"])
+        self.assertEqual(days, stats["posts_on_multiple_dates"])
+
+    def test_dated_forum_navigation(self):
+        from resume_wayback import request_forms
+
+        rows = json.loads((ROOT / "supplement/round6.json").read_text())
+        empty = next(m for m in rows if m["capture_utc"] == "20040520062839")
+        self.assertIn(empty["requested_url"], request_forms(empty["url"], index()[empty["url"]]))
+        with serve(self.root) as base, sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+            page = browser.new_page(viewport={"width": 390, "height": 830}, locale="ja-JP")
+            page.set_default_timeout(5000)
+            errors = []
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
+            page.goto(base + "forum.html#board=ai&q=%238159")
+            page.locator(".appearances summary").click()
+            page.locator(".appearances li").first.wait_for()
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
+            target = page.locator('.appearances a[href*="20050330094843-"]')
+            self.assertIn("2005-03-30 09:48:43", target.inner_text())
+            target.click()
+            page.locator("#post-8159").wait_for(state="attached")
+            page.goto(base + empty["file"])
+            self.assertEqual(page.locator('[id^="post-"]').count(), 0)
+            self.assertEqual(page.locator("input:enabled,textarea:enabled").count(), 0)
+            page.get_by_text("引用対象 #5672", exact=True).click()
+            self.assertIn("#5672", page.locator("article .meta").inner_text())
+            page.goto(base + "forum.html#scope=refs&q=%235394")
+            self.assertIn("IN=5394", page.locator("article").inner_text())
+            page.get_by_text("表单快照", exact=True).click()
+            page.locator("#ref-5394").wait_for()
+            page.get_by_text("目録 #5392", exact=True).click()
+            self.assertEqual(page.locator("article h2").inner_text(), "１年前")
+            self.assertEqual(errors, [])
+            browser.close()
+
     def test_forum_navigation(self):
         report = json.loads((self.root / "recovery.json").read_text())
         with serve(self.root) as base, sync_playwright() as pw:
@@ -467,6 +611,9 @@ class Website(unittest.TestCase):
                 page.locator("#report").inner_text(),
             )
             page.locator("#latest").click()
+            self.assertIn(str(report["round6_responses"]), page.locator("#report").inner_text())
+            page.get_by_text("第五轮快照", exact=True).click()
+            page.locator("#report", has_text=f"共 {report['round5_responses']} 条记录").wait_for()
             self.assertIn(
                 str(report["round5_responses"]),
                 page.locator("#report").inner_text(),
@@ -487,7 +634,11 @@ class Website(unittest.TestCase):
             page.locator("article").first.wait_for()
             page.locator("#scope").select_option("latest")
             self.assertIn(
-                str(report["round5_discussion_posts"] or report["round3_discussion_posts"]),
+                str(
+                    report["round6_discussion_posts"]
+                    or report["round5_discussion_posts"]
+                    or report["round3_discussion_posts"]
+                ),
                 page.locator("#report").inner_text(),
             )
             page.locator("#scope").select_option("listing")
@@ -593,6 +744,104 @@ class Website(unittest.TestCase):
             page.locator('a[href$="board=ai&topic=13211"]').first.click()
             page.locator("#focus").wait_for()
             self.assertIn("中島有紀", page.locator("h2").first.inner_text())
+            browser.close()
+
+    def test_linked_images(self):
+        js = (self.public / "_assets/linked-images.js").read_text()
+        images = json.loads(js.split("=", 1)[1].removesuffix(";\n"))
+        rows = json.loads((ROOT / "supplement/linked-images.json").read_text())
+        live = {r["url"]: r for r in rows if r["status"] == 200}
+        self.assertEqual(len(live), 6)
+        self.assertEqual({r[4] for r in images}, set(live))
+        for group, _, file, _, url, _, _, _, referrer in images:
+            m = live[url]
+            data = (self.public / file).read_bytes()
+            self.assertEqual(sha256(data).hexdigest(), m["sha256"])
+            with Image.open(BytesIO(data)) as im:
+                im.load()
+                self.assertEqual(list(im.size), m["dimensions"])
+            page = (self.public / referrer).read_bytes()
+            if group == "论坛":
+                history = json.loads((ROOT / "supplement/round6.json").read_text())
+                banner = next(
+                    x for x in history if x["original_url"] == url.replace("https:", "http:")
+                )
+                self.assertEqual((self.public / banner["file"]).read_bytes(), data)
+                tag = Path(banner["file"]).name.encode()
+                self.assertEqual(
+                    sum(tag in f.read_bytes() for f in (self.public / "_history").glob("*.html")),
+                    515,
+                )
+                self.assertIn(tag, page)
+            else:
+                self.assertIn(("../" + file).encode(), page)
+        self.assertEqual(
+            sum(
+                b"../i/index.htm" in f.read_bytes()
+                for f in (self.public / "_history").glob("*.html")
+            ),
+            12,
+        )
+
+    def test_illustration_navigation(self):
+        with serve(self.root) as base, sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+            page = browser.new_page(viewport={"width": 390, "height": 830}, locale="ja-JP")
+            errors = []
+            page.set_default_timeout(5000)
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.on(
+                "response",
+                lambda r: (
+                    errors.append(r.url) if r.status >= 400 or not r.url.startswith(base) else None
+                ),
+            )
+            page.goto(base + "archive.html#view=linked")
+            self.assertEqual(page.locator(".thumb").count(), 6)
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
+            page.get_by_text("查看引用页", exact=True).nth(2).click()
+            page.wait_for_function(
+                "Array.from(document.images).filter(i=>i.naturalWidth>0).length===3"
+            )
+            page.goto(base + "dictionary.html#q=%2325")
+            page.wait_for_function(
+                "Array.from(document.querySelectorAll('.drawings img')).filter(i=>i.naturalWidth>0).length===2"
+            )
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
+            page.get_by_text("打开这份原页", exact=True).click()
+            self.assertEqual(page.locator('a[href^="../img/"]').count(), 2)
+            self.assertEqual(errors, [])
+            browser.close()
+
+    def test_archived_reading_links(self):
+        stats = json.loads((self.root / "recovery.json").read_text())
+        counts = stats["forum_navigation_by_kind"]
+        self.assertEqual(stats["forum_navigation_links"], sum(counts.values()))
+        self.assertEqual(counts["landing_ranges"], 50)
+        self.assertGreater(counts["list"], 500)
+        self.assertGreater(counts["mobile_post"], 80)
+        self.assertGreater(counts["thread"], 900)
+        with serve(self.root) as base, sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+            page = browser.new_page(viewport={"width": 390, "height": 830}, locale="ja-JP")
+            page.set_default_timeout(5000)
+            errors = []
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
+            page.goto(base + "_history/20050330094930-e33bbf3f14d2.html")
+            page.get_by_text("＜一覧表示に戻る", exact=True).first.click()
+            page.wait_for_url(base + "bbs/index.html")
+            page.get_by_text("1-18", exact=True).first.click()
+            page.locator("#focus").wait_for()
+            self.assertIn("18558", page.locator("#focus").inner_text())
+            page.goto(base + "_history/20041124183926-b4b2fe5d367b.html")
+            page.get_by_text("次の親>", exact=True).first.click()
+            self.assertIn("#9993", page.locator("article .meta").inner_text())
+            page.goto(base + "_history/20050331081319-01caae1af442.html")
+            page.get_by_text("トピック表示", exact=True).first.click()
+            page.locator("article").first.wait_for()
+            self.assertEqual(page.locator("#scope").input_value(), "topics")
+            self.assertEqual(errors, [])
             browser.close()
 
     def test_dictionary_sources(self):

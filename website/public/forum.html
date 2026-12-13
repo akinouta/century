@@ -39,6 +39,10 @@ strong{color:#165843;background:#e4f3ed;font-weight:500;padding:0 5px;font-size:
 .menu-history{border-left:2px solid var(--line);padding-left:12px}
 .menu-history p{display:grid;grid-template-columns:88px minmax(0,1fr) auto;align-items:baseline;gap:8px;font-size:13px}
 .menu-history small,.menu-history a{font-variant-numeric:tabular-nums}
+.appearances ol{list-style:none;padding:0;max-height:18em;overflow:auto;border-left:2px solid var(--line);margin:7px 0}
+.appearances li{padding:5px 12px;font-variant-numeric:tabular-nums}
+.appearances li:nth-child(odd){background:#f0f4fc}
+.appearances small{display:inline-block;margin-left:8px}
 details{font-size:13px;margin-top:10px}summary{color:var(--blue);cursor:pointer}details p{margin:10px 0}footer{justify-content:center;margin:23px 0}
 #focus{border-left:4px solid var(--gold);background:#f0f4fc;padding:10px 15px;margin-top:14px}
 #focus a{float:right}
@@ -81,6 +85,7 @@ select{flex:1;padding:6px}time{margin:0}.body{font-size:15px}.meta{gap:4px 9px}
 <script src="_assets/listings.js"></script>
 <script src="_assets/references.js"></script>
 <script src="_assets/revisions.js"></script>
+<script src="_assets/appearances.js"></script>
 <script src="_assets/menus.js"></script>
 <script>
 const $=id=>document.getElementById(id), posts=window.centuryPosts, size=16
@@ -89,6 +94,7 @@ const tabs=[...document.querySelectorAll('nav button')]
 const yearOf=p=>p[3].length===19?p[3].slice(0,4):'unknown'
 const norm=s=>s.normalize('NFKC').toLowerCase()
 const revisions=window.centuryRevisions
+const appearances=window.centuryAppearances
 const older=p=>revisions[p[0]+'/'+p[1]]||[]
 const menus=window.centuryMenus
 const historyOf=p=>menus[p[0]+'/'+p[1]]||[]
@@ -104,13 +110,14 @@ for(const p of posts){
 const listings=window.centuryListings,refs=window.centuryReferences
 const ordinary=listings.filter(r=>!r.suspected)
 const compact=ordinary.filter(r=>r.kind==='compact')
-const labels={deleted:'原站删除公告',moved:'管理员转贴',mention:'其他发言提及',mobile:'手机版导航'}
+const labels={deleted:'原站删除公告',moved:'管理员转贴',mention:'其他发言提及',mobile:'手机版导航',query:'引用网址'}
 const refWords=refs.map(r=>norm([labels[r.kind],r.title,r.author,r.label,r.via_title,r.excerpt,r.via,r.thread].join(' ')))
 const ads=posts.filter(p=>p[13]).length
 const additional=posts.filter(p=>p[9]&&!p[13]).length
 const hasThird=posts.some(p=>p[12])
 const hasFifth=posts.some(p=>p[14]&&!p[13])
-const recent=p=>hasFifth?p[14]:hasThird?p[12]:p[11]
+const hasSixth=posts.some(p=>p[15]&&!p[13])
+const recent=p=>hasSixth?p[15]:hasFifth?p[14]:hasThird?p[12]:p[11]
 const latest=posts.filter(p=>recent(p)&&!p[13]).length
 const listingWords=listings.map(r=>norm([r.time,r.title,r.author,...(r.versions||[]).map(v=>v.title)].join(' ')))
 const threads=sizes
@@ -171,12 +178,35 @@ function topicItem(p,term){
   if(history)item.append(history)
   return item
 }
+function sourcePages(p){
+  const rows=appearances.posts[p[0]+'/'+p[1]].map(i=>appearances.pages[i])
+  const count=new Set(rows.map(r=>r[1].slice(0,8))).size
+  const group=el('details','')
+  group.className='appearances'
+  group.append(el('summary','历次原页 · '+rows.length+' 份，跨 '+count+' 个日期'))
+  group.addEventListener('toggle',()=>{
+    if(!group.open||group.querySelector('ol'))return
+    const kinds={quote:'引用页',thread:'讨论串',mobile:'手机版',board:'论坛分页',qa:'问答'}
+    const list=el('ol','')
+    for(const [path,stamp,kind,common] of rows){
+      const time=[stamp.slice(8,10),stamp.slice(10,12),stamp.slice(12,14)].join(':')
+      const item=el('li','')
+      item.append(link(stampText(stamp)+' '+time+' · '+kinds[kind],path+'#post-'+p[1]))
+      item.append(el('small',common?'Common Crawl':'Wayback'))
+      if(path===p[7])item.append(el('small','所示正文来源'))
+      else if(older(p).some(v=>v.source===path))item.append(el('small','较早正文来源'))
+      list.append(item)
+    }
+    group.append(el('p','按存档时间（UTC）排列。同一天的多个页面可能含有相同正文。'),list)
+  })
+  return group
+}
 function article(p,term){
   const [b,n,t,date,title,author,body,path,stamp,extra]=p
   const item=el('article',''),meta=el('div',''),tools=el('div','')
   meta.className='meta'; tools.className='tools'
   meta.append(el('small',boardName(b)+'  #'+n),el('span',author))
-  if(extra)meta.append(el('strong',p[14]?'第五轮增补':p[12]?'第三轮增补':p[11]?'第二轮增补':'首轮增补'))
+  if(extra)meta.append(el('strong',p[15]?'第六轮增补':p[14]?'第五轮增补':p[12]?'第三轮增补':p[11]?'第二轮增补':'首轮增补'))
   meta.append(el('time',date.length===19?date:'手机版 · '+date+'（年份未标）'))
   const heading=el('h2',''),content=el('div','')
   heading.lang='ja';content.lang='ja';content.className='body'
@@ -210,6 +240,7 @@ function article(p,term){
     if($('scope').value==='versions'||term&&norm(v.body).includes(term)&&!norm(body).includes(term))other.open=true
     item.append(other)
   }
+  if(p[10]>1)item.append(sourcePages(p))
   return item
 }
 function directoryItem(r,term){
@@ -265,11 +296,15 @@ function referenceItem(r,term){
     item.append(quote)
   }else if(r.kind==='mobile'){
     item.append(el('p','原链接指向 #'+r.number+(r.thread?'，属于讨论串 #'+r.thread:'')+'。仅有导航文字和编号。'))
+  }else if(r.kind==='query'){
+    item.append(el('p','原网址在主题 #'+r.thread+' 中请求引用 #'+r.number+'。存档只留下空白表单，上方标题来自主题目录。'))
+    item.append(el('p',r.href))
+    tools.append(link('主题目录 #'+r.thread,'#board='+r.board+'&scope=listing&q=%23'+r.thread))
   }else{
     item.append(el('p',r.kind==='deleted'?'原站已公告删除该帖。':'可从下方的原页查看提及这一编号的上下文。'))
   }
   if(r.thread&&threads.has(r.board+'/'+r.thread))tools.append(link('同串已存正文','#board='+r.board+'&topic='+r.thread))
-  tools.append(link(r.via?'出处 · 原帖 #'+r.via:'原始导航',r.source+'#'+r.anchor))
+  tools.append(link(r.via?'出处 · 原帖 #'+r.via:r.kind==='query'?'表单快照':'原始导航',r.source+'#'+r.anchor))
   item.append(tools)
   return item
 }
@@ -294,7 +329,7 @@ function render(){
     guide.textContent='按首帖时间排列。已存发言包含首帖，回复数沿用原目录。点日期可以核对当时的标题和数量，每种组合保留最近一次快照。'
   }else if(evidence){
     topic=''
-    guide.textContent='这些编号出现在原站的转贴、删除公告、发言或手机版导航里。没有独立原页，不计入正文或目录数。'
+    guide.textContent='这些编号出现在原站的转贴、删除公告、发言、手机版导航或引用网址中。缺少独立正文，不计入正文或目录数。'
   }else if(directory){
     topic=''
     guide.textContent=scope==='compact'

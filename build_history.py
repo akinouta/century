@@ -185,10 +185,12 @@ def inert_board_link(match):
     return match[0]
 
 
-def build(past, out, save_warc=False, *, render_banners=False):
+def build(past, out, save_warc=False, *, render_banners=False, linked_files=None):
     site = out / "site"
     live = json.loads((out / "archive" / "century.json").read_text())
     today = {key(m["url"]): m["file"] for m in live if m["status"] == 200 and m["size"]}
+    if linked_files:
+        today.update(linked_files)
     broken = {
         key(m["url"]): {
             "url": m["url"],

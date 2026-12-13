@@ -6,7 +6,7 @@ import ssl
 import time
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, parse_qsl, urlencode, urlsplit
 
 import httpx
 
@@ -50,6 +50,7 @@ def queue(outstanding, cache):
         ROOT / "supplement/round2.json",
         ROOT / "supplement/round3.json",
         ROOT / "supplement/round5.json",
+        ROOT / "supplement/round6.json",
     ):
         if not source.is_file():
             continue
@@ -76,7 +77,7 @@ def queue(outstanding, cache):
     return sorted(jobs)
 
 
-def request_forms(address):
+def request_forms(address, row=None):
     """Try the recorded replay and the public site's equivalent URL forms.
 
     Some Alexa records only replay with an explicit :80. Others resolve using
@@ -93,6 +94,14 @@ def request_forms(address):
         candidate = prefix + "id_/" + site._replace(netloc=host).geturl()
         if candidate != address:
             yield candidate
+    # A few quotations replay only in CDX key order. Preserve case-sensitive
+    # field names (IN) and empty parameters (page=) from the recorded URL.
+    if row and site.path == "/bbs/index.cgi" and parse_qs(site.query).get("mode") == ["res"]:
+        fields = parse_qsl(site.query, keep_blank_values=True)
+        ordered = urlencode(sorted(fields, key=lambda item: item[0].lower()))
+        if ordered != site.query and ordered.lower() == row[0].partition("?")[2]:
+            for host in dict.fromkeys((site.hostname, site.netloc)):
+                yield prefix + "id_/" + site._replace(netloc=host, query=ordered).geturl()
 
 
 def fetch(cache, manifest, limit):
@@ -105,7 +114,7 @@ def fetch(cache, manifest, limit):
     ) as client:
         started = False
         for _, address, row in pending[:limit]:
-            for request in request_forms(address):
+            for request in request_forms(address, row):
                 if started:
                     time.sleep(2)
                 started = True

@@ -1,6 +1,6 @@
 # Century ｜ 川嶋あい粉丝站离线保存
 
-**第五轮历史资料增补版**　运行 `python3 website/serve.py`。从 `/2004/dic/` 浏览「川嶋あい辞典」日文分框版，在 `/dictionary.html` 可搜索 204 个词条的释义、读音和留言。从 `/forum.html#scope=topics` 进入讨论串目录。校验方法、来源与未找回的页面见[增补记录](RECOVERY.md)。以下说明和数字对应完整保留的 `v0` 基线。
+**第六轮历史资料增补版**　运行 `python3 website/serve.py`，从 `/archive.html#view=linked` 查看补回的六张图片，或在 `/forum.html` 搜索帖子，展开「历次原页」按存档时间回看。原版「川嶋あい辞典」入口为 `/2004/dic/`，在 `/dictionary.html` 可检索 204 个词条的释义、读音和留言。校验方法、来源与未找回的页面见[增补记录](RECOVERY.md)。以下说明和数字对应完整保留的 `v0` 基线。
 
 本版保存了 [Century 现站](https://www.century.st/) 的公开页面和一批 [Internet Archive 历史快照](https://web.archive.org/web/*/http://www.century.st/)。采集日期为 2026 年 12 月 13 日。原站标题为「川嶋あいファンサイト“Century”」。据[站方介绍](https://www.century.st/about.shtml)，网站于 2002 年 11 月 21 日开设，川嶋あい于同年 12 月 24 日为它取名。
 

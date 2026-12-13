@@ -1,0 +1,174 @@
+[
+  {
+    "url": "https://bnr.dff.jp/ai/banner328_60_01.jpg",
+    "status": 200,
+    "headers": {
+      "content-type": "image/jpeg",
+      "date": "Sun, 13 Dec 2026 13:23:48 GMT",
+      "last-modified": "Sat, 30 Apr 2011 11:51:16 GMT",
+      "etag": "\"adb74ab483fddadf7d26774535ece440\""
+    },
+    "size": 20932,
+    "sha256": "4fe2e932d8991362c8f88d9fb4ef0d25efe4b8dd9c712ae866fd6380b8cb1ebe",
+    "time": "2026-12-13T13:23:48+00:00",
+    "linked_from": "http://century.st/bbs/index.cgi?no=1",
+    "example_file": "_history/20170323200618-303afe08c578.html",
+    "dimensions": [
+      328,
+      60
+    ],
+    "file": "_assets/banner328_60_01.jpg",
+    "offset": 0
+  },
+  {
+    "url": "https://century.st/img/aichan_asu0302.gif",
+    "status": 301,
+    "headers": {
+      "location": "https://www.century.st/img/aichan_asu0302.gif",
+      "content-type": "text/html; charset=iso-8859-1",
+      "date": "Sun, 13 Dec 2026 13:23:44 GMT"
+    },
+    "size": 293,
+    "sha256": "311f93a66f28bf70fafb777cdba925174735eb2cb3fde00aafcfc0716992a81b",
+    "time": "2026-12-13T13:23:44+00:00",
+    "linked_from": "http://www.century.st:80/dic/index.cgi?action=view&data=25",
+    "example_capture": "https://web.archive.org/web/20041230155132id_/http://www.century.st:80/dic/index.cgi?action=view&data=25",
+    "file": null,
+    "offset": 20998
+  },
+  {
+    "url": "https://www.century.st/chat/index.HTML",
+    "status": 404,
+    "headers": {
+      "content-type": "text/html; charset=iso-8859-1",
+      "date": "Sun, 13 Dec 2026 13:23:39 GMT"
+    },
+    "size": 236,
+    "sha256": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "time": "2026-12-13T13:23:39+00:00",
+    "linked_from": "http://www.century.st:80/chat/",
+    "example_capture": "https://web.archive.org/web/20031123073236id_/http://www.century.st:80/chat/",
+    "file": null,
+    "offset": 21536
+  },
+  {
+    "url": "https://www.century.st/err_0aa.gif",
+    "status": 200,
+    "headers": {
+      "last-modified": "Fri, 26 Sep 2003 13:02:00 GMT",
+      "etag": "\"708-3c83b2769c200\"",
+      "content-type": "image/gif",
+      "date": "Sun, 13 Dec 2026 13:23:26 GMT"
+    },
+    "size": 1800,
+    "sha256": "b8c2c0f6d0561b38c23f829012391da34cbfed163beca03ee6611ecae35a32ff",
+    "time": "2026-12-13T13:23:26+00:00",
+    "linked_from": "http://www.century.st:80/chat/",
+    "example_capture": "https://web.archive.org/web/20041205043720id_/http://www.century.st:80/chat/",
+    "dimensions": [
+      586,
+      27
+    ],
+    "file": "err_0aa.gif",
+    "offset": 22053
+  },
+  {
+    "url": "https://www.century.st/err_1aa.gif",
+    "status": 200,
+    "headers": {
+      "last-modified": "Fri, 26 Sep 2003 13:02:00 GMT",
+      "etag": "\"5ba-3c83b2769c200\"",
+      "content-type": "image/gif",
+      "date": "Sun, 13 Dec 2026 13:23:30 GMT"
+    },
+    "size": 1466,
+    "sha256": "365bb8b4b6e4bbfab8d95a86a0d6f0c8463d41aef2d567a44f769c450282a179",
+    "time": "2026-12-13T13:23:30+00:00",
+    "linked_from": "http://www.century.st:80/chat/",
+    "example_capture": "https://web.archive.org/web/20041205043720id_/http://www.century.st:80/chat/",
+    "dimensions": [
+      306,
+      38
+    ],
+    "file": "err_1aa.gif",
+    "offset": 23945
+  },
+  {
+    "url": "https://www.century.st/err_2aa.gif",
+    "status": 200,
+    "headers": {
+      "last-modified": "Fri, 26 Sep 2003 13:02:00 GMT",
+      "etag": "\"632-3c83b2769c200\"",
+      "content-type": "image/gif",
+      "date": "Sun, 13 Dec 2026 13:23:35 GMT"
+    },
+    "size": 1586,
+    "sha256": "49e1a383a011c440329a03a8f11022f22760920c175ea94755ecb39d2c66620e",
+    "time": "2026-12-13T13:23:35+00:00",
+    "linked_from": "http://www.century.st:80/chat/",
+    "example_capture": "https://web.archive.org/web/20041205043720id_/http://www.century.st:80/chat/",
+    "dimensions": [
+      384,
+      38
+    ],
+    "file": "err_2aa.gif",
+    "offset": 25569
+  },
+  {
+    "url": "https://www.century.st/i/index.html",
+    "status": 404,
+    "headers": {
+      "content-type": "text/html; charset=iso-8859-1",
+      "date": "Sun, 13 Dec 2026 13:23:22 GMT"
+    },
+    "size": 236,
+    "sha256": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "time": "2026-12-13T13:23:23+00:00",
+    "linked_from": "http://www.century.st:80/bbs/ibbsk.cgi",
+    "example_capture": "https://web.archive.org/web/20040406183135id_/http://www.century.st:80/bbs/ibbsk.cgi",
+    "file": null,
+    "offset": 27327
+  },
+  {
+    "url": "https://www.century.st/img/aichan_asu0302.gif",
+    "status": 200,
+    "headers": {
+      "last-modified": "Fri, 26 Sep 2003 13:26:00 GMT",
+      "etag": "\"8563-3c83b7d3e6a00\"",
+      "content-type": "image/gif",
+      "date": "Sun, 13 Dec 2026 13:23:14 GMT"
+    },
+    "size": 34147,
+    "sha256": "0ee203297278229f0dac954d62d75b3475188f35af2d421b42639a6abff22271",
+    "time": "2026-12-13T13:23:14+00:00",
+    "linked_from": "http://www.century.st:80/dic/index.cgi?action=view&data=25",
+    "example_capture": "https://web.archive.org/web/20041230155132id_/http://www.century.st:80/dic/index.cgi?action=view&data=25",
+    "dimensions": [
+      300,
+      400
+    ],
+    "file": "img/aichan_asu0302.gif",
+    "offset": 27841
+  },
+  {
+    "url": "https://www.century.st/img/asuka_kamehameha.jpg",
+    "status": 200,
+    "headers": {
+      "last-modified": "Fri, 26 Sep 2003 13:26:00 GMT",
+      "etag": "\"b496-3c83b7d3e6a00\"",
+      "content-type": "image/jpeg",
+      "date": "Sun, 13 Dec 2026 13:23:18 GMT"
+    },
+    "size": 46230,
+    "sha256": "4f17ee3a7e115123a5e4fcac9a2f03fbce1ef52569af8b333072bd5cb5e129c4",
+    "time": "2026-12-13T13:23:18+00:00",
+    "linked_from": "http://www.century.st:80/dic/index.cgi?action=view&data=25",
+    "example_capture": "https://web.archive.org/web/20041230155132id_/http://www.century.st:80/dic/index.cgi?action=view&data=25",
+    "dimensions": [
+      800,
+      600
+    ],
+    "file": "img/asuka_kamehameha.jpg",
+    "offset": 61580
+  }
+]

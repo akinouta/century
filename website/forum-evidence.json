@@ -55,6 +55,28 @@
       "via_title": "Re: 記事削除のお知らせ"
     },
     {
+      "anchor": "ref-5394",
+      "board": "ai",
+      "href": "http://www.century.st:80/bbs/index.cgi?namber=5392&mode=res&page=&no=0&IN=5394",
+      "kind": "query",
+      "label": "１年前",
+      "number": 5394,
+      "source": "_history/20040602125556-fb7c52ee9e4e.html",
+      "stamp": "20040602125556",
+      "thread": 5392
+    },
+    {
+      "anchor": "ref-5411",
+      "board": "ai",
+      "href": "http://www.century.st:80/bbs/index.cgi?namber=5392&mode=res&page=&no=0&IN=5411",
+      "kind": "query",
+      "label": "１年前",
+      "number": 5411,
+      "source": "_history/20040602170500-8a20cd68e8ed.html",
+      "stamp": "20040602170500",
+      "thread": 5392
+    },
+    {
       "anchor": "post-7376",
       "board": "ai",
       "kind": "mention",

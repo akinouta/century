@@ -33,6 +33,13 @@ def index(root=ROOT):
     # v0 also covers several exact URLs for off-site campaign banners.
     dated = json.loads((root / "archive/sources.cdx.json").read_text())[1:]
     rows = {replay(r): r for r in dated}
+    campaign = root / "supplement/round6.cdx.json"
+    if campaign.is_file():
+        # This off-site image was embedded by the public BBS on 515 pages.
+        for row in json.loads(campaign.read_text())[1:]:
+            if row[2:5] != ["http://bnr.dff.jp/ai/banner328_60_01.jpg", "image/jpeg", "200"]:
+                raise ValueError("Unexpected campaign image")
+            rows[replay(row)] = row
     for name in ("live-assets.json", "rankings.cdx.json"):
         for group in records(root / "supplement" / name).values():
             for row in group:
@@ -138,7 +145,7 @@ def verified_background(pair, row):
 
 
 def save_downloads(cache, dest, root=ROOT, *, merge=False, label="additional"):
-    if label not in {"additional", "round2", "round3", "round5"}:
+    if label not in {"additional", "round2", "round3", "round5", "round6"}:
         raise ValueError("Unexpected preservation set")
     if dest.resolve() == (root / "archive").resolve() or any(dest.glob(label + ".*")):
         raise FileExistsError("Choose a fresh output directory")
@@ -221,12 +228,21 @@ def extend(root, cache, live, past):
         for meta, _ in fifth.values():
             meta["batch"] = 5
         new.update(fifth)
+    sixth = {}
+    if (root / "supplement/round6.json").exists():
+        sixth = extract(root / "supplement", "round6", cache)
+        if sixth.keys() & new.keys():
+            raise ValueError("Round 6 overlaps earlier responses")
+        for meta, _ in sixth.values():
+            meta["batch"] = 6
+        new.update(sixth)
     if past.keys() & new.keys():
         raise ValueError("Duplicate replay URL from v0")
     for url, pair in new.items():
         if not validate(pair, rows[url]) and (
             url in latest
             or url in third
+            or url in sixth
             or url in fifth
             and not verified_background(pair, rows[url])
         ):
@@ -296,6 +312,10 @@ def extend(root, cache, live, past):
     coverage = json.loads((root / "supplement/common-crawl-coverage.json").read_text())
     supplemental = json.loads((root / "supplement/public-pages.cdx.json").read_text())[1:]
     stats = {
+        "round6_responses": len(sixth),
+        "round6_by_path": dict(
+            Counter(urlsplit(m["original_url"]).path for m, _ in sixth.values())
+        ),
         "round5_responses": len(fifth),
         "round5_by_path": dict(
             Counter(urlsplit(m["original_url"]).path for m, _ in fifth.values())
@@ -375,7 +395,9 @@ if __name__ == "__main__":
         "--merge", action="store_true", help="Include current supplement in a fresh directory"
     )
     parser.add_argument(
-        "--label", choices=["additional", "round2", "round3", "round5"], default="additional"
+        "--label",
+        choices=["additional", "round2", "round3", "round5", "round6"],
+        default="additional",
     )
     args = parser.parse_args()
     save_downloads(args.cache, args.destination, merge=args.merge, label=args.label)

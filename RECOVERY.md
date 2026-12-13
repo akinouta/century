@@ -18,10 +18,13 @@
 | [archive.html#view=round2](website/public/archive.html#view=round2) | 第二轮的快照、演出旧版与宣传图 |
 | [forum.html#scope=latest](website/public/forum.html#scope=latest) | 第三轮首次收录的发言 |
 | [forum.html#scope=compact](website/public/forum.html#scope=compact) | 第四轮增补的主题标题、回复数及原始出处 |
-| [forum.html#scope=refs](website/public/forum.html#scope=refs) | 仅有转贴、删除公告、提及或手机版导航的编号 |
+| [forum.html#scope=refs](website/public/forum.html#scope=refs) | 仅有转贴、删除公告、提及、手机版导航或引用网址的编号 |
 | [forum.html#scope=versions](website/public/forum.html#scope=versions) | 同一帖子的不同正文及快照 |
 | [forum.html#scope=listing](website/public/forum.html#scope=listing) | 仅存目录，点“原目录”可定位到原页 |
-| [archive.html#view=latest](website/public/archive.html#view=latest) | 第五轮直接取回的快照 |
+| [archive.html#view=latest](website/public/archive.html#view=latest) | 第六轮直接取回的论坛引用页和公益横幅 |
+| [archive.html#view=linked](website/public/archive.html#view=linked) | 从当年的引用网址取回的 6 张图片 |
+| [archive.html#view=round5](website/public/archive.html#view=round5) | 第五轮直接取回的快照 |
+| [forum.html#board=ai&q=%238159](website/public/forum.html#board=ai&q=%238159) | 对照第 8159 号帖的历次原页 |
 | [archive.html#view=common](website/public/archive.html#view=common) | 第三轮 Common Crawl 记录、论坛分页及演出菜单 |
 | [archive.html#view=past&q=mode%3Dran](website/public/archive.html#view=past&q=mode%3Dran) | 2004 至 2005 年的「発言ランク」 |
 | [forum.html#scope=new](website/public/forum.html#scope=new) | 历次增补的帖子。可输入日文关键词、昵称或 `#编号` |
@@ -29,6 +32,38 @@
 | [archive.html#view=added](website/public/archive.html#view=added) | 各轮直接取回的页面和文件 |
 | [archive.html#view=pictures](website/public/archive.html#view=pictures) | 历史图片，点缩略图打开原尺寸文件 |
 | [archive.html#view=past](website/public/archive.html#view=past) | 全部历史条目，含相同内容的多个日期与核验通过的本地还原页 |
+
+## 第六轮增补
+
+本轮从[第五轮保存点](https://github.com/akinouta/century/tree/80cb4c3fdd506e41004b007856ca077758107568)继续。互联网档案馆索引里待查的 **1,009 份论坛引用页**全部取回。沿旧站链接另取回 **6 张图片**，其中一张另有一份 2020 年的互联网档案馆快照。
+
+### 现有索引的核对结果
+
+| 来源 | 本地已核对 | 范围 |
+| --- | ---: | --- |
+| Internet Archive | 6,063 条日期和网址记录 | 合并的公开索引涉及 4,738 种内容摘要，全部可核对 |
+| Common Crawl | 2,366 条记录 | 从 130 批已检查的索引中筛选，逐条核对原始 ARC 或 WARC |
+| 历史目录合计 | **8,429 条** | 分开保留不同日期和网址，不同来源可能包含同一页面 |
+
+互联网档案馆的 4,738 种摘要中，4,260 种来自已保存的原始数据，462 种为整页摘要核验通过的问答板还原页，16 种为补回末尾换行字节后通过核验的 GIF。WARC 仅收录实际下载的响应，另用清单记录复用和本地还原的依据。各项统计见[重建报告](website/recovery.json)，[待匹配清单](website/unmatched.json)已清空。以上范围限于查到的公开索引。未被抓取的内容、会员资料及服务器数据库不在其中。
+
+### 图片和版式
+
+- [「あすかちん」第 25 号词条](website/public/dictionary.html#q=%2325)的两条相关链接指向[あいちゃん](website/public/img/aichan_asu0302.gif)和[カメハメハ大王](website/public/img/asuka_kamehameha.jpg)。原词条来自 2004 年 12 月 30 日。两幅作品由原站现在仍可访问的公开文件补回。
+- [2004 年 12 月 5 日聊天室维护页](website/public/_history/20041205043720-9355f6b7651c.html)重新显示了三张蓝字对话图。这三张图和辞典两幅作品的服务器 Last-Modified 均为 2003 年 9 月 26 日。档案馆没有这五个文件的可核对摘要，不能据服务器日期断定文件从未改动。
+- [川嶋あい公益横幅](website/public/_history/20201021231320-8a02dbdb47cb.jpg)接回了 515 份论坛页面。[2020 年存档索引](supplement/round6.cdx.json)中的摘要与下载结果一致，现站下载的版本与存档逐字节相同。另将 12 份早期手机页面的「戻」接到存留的 `i/index.htm`。原链接 `i/index.html` 的三份历史记录均为 404。
+- [图片响应清单](supplement/linked-images.json)和[独立 WARC](supplement/linked-images.warc.gz)保留 6 份图片响应、1 次域名跳转及 2 份原站 404。各图片的原始引用页可以从[补回图片](website/public/archive.html#view=linked)打开。所有展示副本本地加载。
+
+### 论坛和检索
+
+- 新取回的 1,009 份论坛页面中，496 份包含帖子，513 份只剩空白表单。逐条核对了 496 段预填的引用文字，去掉引用前缀、统一空白后，全部与已存的相应帖子吻合。本轮未出现新的独立正文。
+- [历次原页示例](website/public/forum.html#board=ai&q=%238159)列出实际刊登同一编号正文的快照。共从 2,829 份原页定位到 30,994 处发言，4,076 条发言出现在多份原页中，3,676 条出现在多个 UTC 日期。统计排除了推导页和复用页。按版面及编号去重，仍有 **6,974 条正文**，默认展示 6,659 条，其余 315 条为疑似广告。
+- 在 1,142 份缺正文的回复表单上附了有关讨论或目录的链接。其中 895 份可根据主题和引用编号定位到另存的对应正文。例如[2004 年 5 月 20 日的表单](website/public/_history/20040520062839-9bcd2de81b9a.html)可打开[第 5672 号帖](website/public/forum.html#board=ai&q=%235672)。原始响应和阅读版分开保存。
+- 共补接 3,136 处旧版导航，包括停用的列表入口、帮助、搜索、发言排行及手机版上一条、下一条。丢失的分段链接在能核实首帖时指向同串已存正文，保留原有区间标签并在链接提示中说明。
+- 2004 年 6 月 2 日的两个引用网址分别含 [#5394](website/public/forum.html#scope=refs&q=%235394) 和 [#5411](website/public/forum.html#scope=refs&q=%235411)，主题均为 [#5392「１年前」](website/public/forum.html#scope=listing&q=%235392)。两份表单均为空，不据网址推定其作者或发言内容。现有 40 个间接编号和 444 条仅存目录的记录，其中普通目录 412 条。
+- 从旧版菜单和手机页另提取了涉及 271 个编号的 328 个未收录链接。[逐项查询结果](supplement/forum-availability.json)保留初查与 25 次复查。档案馆的可用性接口曾对其中 13 个地址返回超时，均已得到无错误的最终响应，未返回可用快照。另保存了[图片、缺页和词条的索引查询](supplement/link-checks.json)。
+
+[第六轮 WARC](supplement/round6.warc.gz)和[对应清单](supplement/round6.json)含 1,010 份原始回放响应。全数核过回放时间和完整内容摘要。部分链接按默认端口、站点域名别名或原始参数的索引顺序请求。清单中 `url` 保留索引网址，`requested_url` 记录实际请求。
 
 ## 第五轮增补
 
@@ -45,7 +80,7 @@
 
 - [讨论串目录](website/public/forum.html#scope=topics)列出默认展示的 648 个有首帖的讨论串。610 个有原目录，174 个有不止一种标题或回复数。例见[第 8159 号「AIMANIA更新」](website/public/forum.html#scope=topics&q=%238159)。此串共保存 200 条发言，含首帖。原站目录最后一次标有 313 条回复。原站的记录与本地实际收录数量分开显示。
 - 在[原始菜单记录](website/forum-menus.json)里补齐 4 个曾被截断的完整标题，包括[第 17012 号](website/public/forum.html#scope=listing&q=%2317012)。保留简称和原来的回复数。接回 2,482 处失效的菜单链接，给 1,143 个此前没有落点的主板、手机版和问答板旧网址补上导航。已能回放的实际页面优先保留。
-- 取回了此前只会跳至 12 月版本的 [2004 年 10 月 17 日分页](website/public/archive.html#view=latest&q=20041017204345)，核对出 37 条已有发言。该批共 505 份主论坛分页和引用页，其他记录含搜索、问答、旧表单、聊天室颜色页和辞典。新增的论坛页面没有带来新的独立正文，默认展示的帖子仍为 6,659 条。
+- 取回了此前只会跳至 12 月版本的 [2004 年 10 月 17 日分页](website/public/archive.html#view=round5&q=20041017204345)，核对出 37 条已有发言。该批共 505 份主论坛分页和引用页，其他记录含搜索、问答、旧表单、聊天室颜色页和辞典。新增的论坛页面没有带来新的独立正文，默认展示的帖子仍为 6,659 条。
 
 ### 原始文件与校验
 
@@ -130,7 +165,7 @@
 
 ## 仍可补充的资料
 
-最有用的是仅存目录的讨论串原文、当年公开的辞典另存页、`bbs/g2.gif`、`img/bbs_20021121_02a.gif`、`radiomenu.htm` 及 `s01304.htm`。有日期和原网址的截图也可以帮助核对版式。请勿提供密码、Cookie、私信或会员区资料。
+最有用的是仅存目录的讨论串原文、公开时期的辞典第 213 号「あいす」另存页、`bbs/g2.gif`、`img/bbs_20021121_02a.gif`、`radiomenu.htm` 及 `s01304.htm`。有日期和原网址的截图也可以帮助核对版式。请勿提供密码、Cookie、私信或会员区资料。
 
 ## 重建和继续采集
 
@@ -144,11 +179,11 @@ python3 rebuilt/serve.py
 python3 rebuild_web.py --v0 baseline
 ```
 
-如需进一步补档，可小批量续抓。工具按索引选择未匹配的公开地址，限制频率，遇到限流或网关错误停止，重跑会跳过已保存的响应。
+本轮结束时待匹配清单为空，直接运行下面的续抓命令会显示 0 项。如日后发现新的公开索引，可在审核和合并索引后小批量续抓。工具按索引选择未匹配的公开地址，限制频率，遇到限流或网关错误停止，重跑会跳过已保存的响应。
 
 ```sh
 python3 resume_wayback.py /tmp/century-next --limit 20
-python3 wayback.py /tmp/century-next /tmp/century-import --label round3
+python3 wayback.py /tmp/century-next /tmp/century-import --label round6
 ```
 
-有校验通过的新响应时再执行第二条命令，将采集结果写入新目录。核对清单后把新生成的两个 `round3.*` 文件放入 `supplement/`，用 `sha256sum supplement/* > supplement.sha256` 更新增补校验清单并重建。若已存在 `round3.*`，在第二条命令中加入 `--merge`，且只提供未入库的新响应。测试命令为 `python3 -m unittest -v`，浏览器测试还需要 Chromium 和日文字体。
+有校验通过的新响应时再执行第二条命令，将采集结果写入新目录。该示例只生成独立的待核验文件。新增资料应另建批次，保留本轮和此前的原件、清单与摘要。测试命令为 `python3 -m unittest -v`，浏览器测试还需要 Chromium 和日文字体。
