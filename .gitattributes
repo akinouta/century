@@ -2,3 +2,6 @@ site/** -text
 archive/*.warc.gz binary
 evidence/**/*.png binary
 evidence/*.png binary
+website/public/** -text
+supplement/*.warc.gz binary
+supplement/*.json -text

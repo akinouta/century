@@ -1,0 +1,225 @@
+[
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fbbs%2Fg2.gif",
+    "checked_at": "2026-12-13T05:31:52+00:00",
+    "result": {
+      "url": "www.century.st/bbs/g2.gif",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fimg%2Fbbs_20021121_02a.gif",
+    "checked_at": "2026-12-13T05:31:54+00:00",
+    "result": {
+      "url": "www.century.st/img/bbs_20021121_02a.gif",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fbbs%2Findex.cgi%3Fno%3D1",
+    "checked_at": "2026-12-13T05:31:57+00:00",
+    "result": {
+      "url": "www.century.st/bbs/index.cgi?no=1",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fbbs2%2Fcf1.cgi",
+    "checked_at": "2026-12-13T05:31:59+00:00",
+    "result": {
+      "url": "www.century.st/bbs2/cf1.cgi",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Faichat%2Frooms.html",
+    "checked_at": "2026-12-13T05:32:01+00:00",
+    "result": {
+      "url": "www.century.st/aichat/rooms.html",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fradiomenu.htm",
+    "checked_at": "2026-12-13T05:32:03+00:00",
+    "result": {
+      "url": "www.century.st/radiomenu.htm",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fs01304.htm",
+    "checked_at": "2026-12-13T05:32:05+00:00",
+    "result": {
+      "url": "www.century.st/s01304.htm",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fchat%2Fchat_img%2Fspacer.gif",
+    "checked_at": "2026-12-13T05:32:07+00:00",
+    "result": {
+      "url": "www.century.st/chat/chat_img/spacer.gif",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fchat%2Fchat_img%2Fblue_sq.gif",
+    "checked_at": "2026-12-13T05:32:09+00:00",
+    "result": {
+      "url": "www.century.st/chat/chat_img/blue_sq.gif",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fi%2Findex.html",
+    "checked_at": "2026-12-13T05:32:11+00:00",
+    "result": {
+      "url": "www.century.st/i/index.html",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fbbs2%2Fuph.gif",
+    "checked_at": "2026-12-13T05:32:13+00:00",
+    "result": {
+      "url": "www.century.st/bbs2/uph.gif",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20051101081450/http://www.century.st/bbs2/uph.gif",
+          "timestamp": "20051101081450"
+        }
+      }
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fbbs%2FIcon%2Fhed.gif",
+    "checked_at": "2026-12-13T05:32:16+00:00",
+    "result": {
+      "url": "www.century.st/bbs/Icon/hed.gif",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20051127080813/http://www.century.st/bbs/Icon/hed.gif",
+          "timestamp": "20051127080813"
+        }
+      }
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fbbs%2F",
+    "checked_at": "2026-12-13T05:32:18+00:00",
+    "result": {
+      "url": "www.century.st/bbs/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20060526221645/http://www.century.st:80/bbs/",
+          "timestamp": "20060526221645"
+        }
+      }
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Findexa.shtml",
+    "checked_at": "2026-12-13T05:32:20+00:00",
+    "result": {
+      "url": "www.century.st/indexa.shtml",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260520124922/https://www.century.st/indexa.shtml",
+          "timestamp": "20260520124922"
+        }
+      }
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fi%2Findex.htm",
+    "checked_at": "2026-12-13T05:32:23+00:00",
+    "result": {
+      "url": "www.century.st/i/index.htm",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20240528043908/https://www.century.st/i/index.htm",
+          "timestamp": "20240528043908"
+        }
+      }
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fimg%2FHPcentury-2.gif",
+    "checked_at": "2026-12-13T05:32:25+00:00",
+    "result": {
+      "url": "www.century.st/img/HPcentury-2.gif",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20240503131935/https://www.century.st/img/HPcentury-2.gif",
+          "timestamp": "20240503131935"
+        }
+      }
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fimg%2Fbbs_20021121_02.gif",
+    "checked_at": "2026-12-13T05:32:28+00:00",
+    "result": {
+      "url": "www.century.st/img/bbs_20021121_02.gif",
+      "archived_snapshots": {}
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fchat%2F",
+    "checked_at": "2026-12-13T05:32:30+00:00",
+    "result": {
+      "url": "www.century.st/chat/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20041205043720/http://www.century.st:80/chat/",
+          "timestamp": "20041205043720"
+        }
+      }
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fl031223.htm",
+    "checked_at": "2026-12-13T05:32:32+00:00",
+    "result": {
+      "url": "www.century.st/l031223.htm",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20040201045731/http://www.century.st:80/l031223.htm",
+          "timestamp": "20040201045731"
+        }
+      }
+    }
+  },
+  {
+    "address": "https://archive.org/wayback/available?url=www.century.st%2Fshakujii.shtml",
+    "checked_at": "2026-12-13T05:32:34+00:00",
+    "result": {
+      "url": "www.century.st/shakujii.shtml",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20250908000538/https://www.century.st/shakujii.shtml",
+          "timestamp": "20250908000538"
+        }
+      }
+    }
+  }
+]

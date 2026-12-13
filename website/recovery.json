@@ -1,0 +1,59 @@
+{
+  "additional_posts_by_board": {
+    "ai": 755
+  },
+  "digest_verified_reconstructions": 462,
+  "historical_entries": 3067,
+  "indexed_digests": 4446,
+  "matched_digests": 2302,
+  "matched_in_warc": 1840,
+  "matched_same_url_extra_dates": 831,
+  "mobile_only": 1,
+  "new_by_type": {
+    "image/gif": 18,
+    "image/jpeg": 14,
+    "text/html": 914,
+    "text/plain": 1
+  },
+  "new_content_sha256": 868,
+  "new_matched_v0_digests": 1275,
+  "new_matching_cdx": 928,
+  "new_posts": 755,
+  "new_responses": 947,
+  "posted_dates": [
+    "2003-09-12 22:22:19",
+    "2008-01-20 21:27:47"
+  ],
+  "posts_by_board": {
+    "ai": 5777,
+    "qa": 448
+  },
+  "posts_total": 6225,
+  "threads_with_posts": 622,
+  "unmatched_by_path": {
+    "/": 1,
+    "/bbs/Icon/hed.gif": 1,
+    "/bbs/Icon/list.gif": 1,
+    "/bbs/Icon/new.gif": 1,
+    "/bbs/Icon/uph.gif": 1,
+    "/bbs/ibbsk.cgi": 16,
+    "/bbs/index.cgi": 2047,
+    "/bbs2/cf.cgi": 63,
+    "/bbs2/hed.gif": 1,
+    "/bbs2/new.gif": 1,
+    "/bbs2/uph.gif": 1,
+    "/campaign/thankyou_banner/img/250x250.swf": 1,
+    "/image10.gif": 1,
+    "/image12.gif": 1,
+    "/image14.gif": 1,
+    "/image5.gif": 1,
+    "/image9.gif": 1,
+    "/img/HPcentury-2.gif": 1,
+    "/img/ai-bana.gif": 1,
+    "/img/ai-bana2.gif": 1,
+    "/l031223.htm": 1
+  },
+  "unmatched_digests": 2144,
+  "unmatched_v0_digests": 2144,
+  "v0_snapshot_responses": 827
+}

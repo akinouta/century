@@ -10,11 +10,21 @@ from release import files, package
 def export(site, directory):
     check_sources(ROOT)
     directory.mkdir(parents=True, exist_ok=True)
-    name = "Century-website.zip"
+    name = "Century-wayback.zip"
     if (directory / name).exists():
         raise FileExistsError(directory / name)
     entries = {"Century/" + p.relative_to(site).as_posix(): p for p in files(site / "public")}
-    for leaf in ("README.md", "original.sha256", "routes.json", "serve.py", "sources.json"):
+    for leaf in (
+        "README.md",
+        "original.sha256",
+        "routes.json",
+        "serve.py",
+        "sources.json",
+        "identical-sources.json",
+        "quotation-sources.json",
+        "recovery.json",
+        "unmatched.json",
+    ):
         entries["Century/" + leaf] = site / leaf
     for leaf in (
         "rebuild_web.py",
@@ -23,10 +33,18 @@ def export(site, directory):
         "original.sha256",
         "WEBSITE.md",
         "package_web.py",
+        "wayback.py",
+        "quotes.py",
+        "resume_wayback.py",
+        "forum.py",
+        "supplement.sha256",
+        "RECOVERY.md",
     ):
         entries["Century/rebuild-tools/" + leaf] = ROOT / leaf
+    for file in files(ROOT / "supplement"):
+        entries["Century/rebuild-tools/" + file.relative_to(ROOT).as_posix()] = file
     checksum = package(directory / name, entries)
-    (directory / "Century-website.sha256").write_text(checksum, encoding="ascii")
+    (directory / "Century-wayback.sha256").write_text(checksum, encoding="ascii")
 
 
 if __name__ == "__main__":

@@ -13,7 +13,9 @@ from urllib.parse import parse_qs, quote, urljoin, urlsplit
 from build_history import build, key, time_value
 from build_site import ATTR, XREA_JS, body_for, convert, mirror, rel, write
 from collect import HOME, charset
+from forum import publish
 from restore import extract
+from wayback import extend
 from web_server import request_key
 
 ROOT = Path(__file__).resolve().parent
@@ -149,14 +151,22 @@ def assemble(out, live, past, names, archive):
     public = out / "public"
     by_url = {key(url): path for url, path in names.items() if live[url][0]["status"] == 200}
     historical = sorted((v[0] for v in past.values()), key=lambda m: m["capture_utc"])
-    metadata = json.loads((archive / "history.json").read_text(encoding="utf-8"))
-    files = {m["url"]: m["file"] for m in metadata}
+    files = {m["url"]: m["file"] for m in historical}
     latest = {key(m["original_url"]): m for m in historical}
     routes = {"aliases": {}, "captures": {}}
     provenance = {}
 
     def archive_copy(path, file):
         row = latest[key(urljoin(HOME, path))]
+        if path == "/chat/":
+            # A later capture is the site's maintenance notice. Preserve it in the
+            # catalogue and use the actual chat frameset for the working entrance.
+            row = next(
+                m
+                for m in reversed(historical)
+                if key(m["original_url"]) == key(HOME + "chat/")
+                and b"<frame " in body_for(past[m["url"]]).lower()
+            )
         source = files[row["url"]]
         data = (public / source).read_bytes()
         if source.endswith(".html"):
@@ -379,7 +389,7 @@ def assemble(out, live, past, names, archive):
     )
 
 
-def rebuild(output, source=ROOT):
+def rebuild(output, source=ROOT, *, expanded=True):
     check_sources(source)
     output = output.resolve()
     if output.exists():
@@ -393,6 +403,8 @@ def rebuild(output, source=ROOT):
         cache.mkdir()
         live = extract(archive, "century", cache)
         past = extract(archive, "history", cache)
+        if expanded:
+            stats, copies, new, old, recipes, outstanding = extend(source, cache, live, past)
         (work / "archive").mkdir()
         for name in ("century.json", "sources.cdx.json"):
             shutil.copyfile(archive / name, work / "archive" / name)
@@ -401,6 +413,12 @@ def rebuild(output, source=ROOT):
         staged.mkdir()
         (work / "site").rename(staged / "public")
         assemble(staged, live, past, names, archive)
+        if expanded:
+            publish(source, staged, past, old, new, copies, stats)
+            save_json(staged / "recovery.json", stats)
+            save_json(staged / "identical-sources.json", copies)
+            save_json(staged / "quotation-sources.json", recipes)
+            save_json(staged / "unmatched.json", outstanding)
         shutil.copyfile(ROOT / "web_server.py", staged / "serve.py")
         shutil.copyfile(source / CHECKSUMS, staged / CHECKSUMS)
         if (ROOT / "WEBSITE.md").is_file():
@@ -413,4 +431,6 @@ def rebuild(output, source=ROOT):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, nargs="?", default=ROOT / "website")
-    rebuild(parser.parse_args().output)
+    parser.add_argument("--v0", action="store_true", help="Use only the original two WARC files")
+    args = parser.parse_args()
+    rebuild(args.output, expanded=not args.v0)

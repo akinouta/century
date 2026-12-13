@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,noarchive">
+<title>Century 论坛存档 · 川嶋あい</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192443;--blue:#18388c;--gold:#e8ac24;--line:#d9dfed;--grey:#56637a}
+body{margin:0;color:var(--ink);background:#fcfdff;font:15px/1.65 Arial,"Noto Sans CJK SC",sans-serif;border-top:5px solid var(--blue)}
+main{max-width:970px;margin:auto;padding:34px 30px 76px}
+header{display:flex;align-items:center;gap:28px;padding-bottom:25px}
+header img{width:175px;display:block}
+h1{font-size:23px;margin:0;letter-spacing:.04em}
+p{margin:4px 0;color:var(--grey);font-size:14px}
+a{color:var(--blue);text-underline-offset:3px}
+header aside{display:flex;gap:8px;margin-left:auto}
+header aside a,.outline{border:1px solid var(--blue);padding:6px 13px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:25px;border-bottom:1px solid var(--line);margin-bottom:18px}
+button,input,select{font:inherit;color:inherit;border:1px solid #b1bdd5;border-radius:3px;background:white;padding:7px 12px;cursor:pointer}
+button:hover,header aside a:hover{background:#f1f4fc}
+button:disabled{color:#93a1b7;cursor:default}
+nav button{background:none;font-size:16px;padding:7px 1px 9px;border:none;border-bottom:3px solid transparent;border-radius:0}
+nav button[aria-pressed=true]{font-weight:bold;color:var(--blue);border-bottom-color:var(--gold)}
+small,time,#report{font-size:13px;color:var(--grey);font-weight:400}
+form,.meta,.tools,footer,#report{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+input{flex:1;min-width:140px;cursor:text}
+#report{margin:19px 0 8px;justify-content:space-between}
+#results{border-top:2px solid var(--blue)}
+article{border-bottom:1px solid var(--line);padding:18px 1px 17px;overflow-wrap:anywhere}
+h2{font-size:17px;color:var(--blue);margin:3px 0 6px;line-height:1.5}
+.meta{gap:6px 13px;font-size:13px}
+time{font-variant-numeric:tabular-nums;margin-left:auto}
+strong{color:#165843;background:#e4f3ed;font-weight:500;padding:0 5px;font-size:12px}
+.body{white-space:pre-wrap;line-height:1.8;margin:8px 0}
+.tools{font-size:13px;gap:6px 20px}
+.tools button{font-size:inherit;color:var(--blue);padding:1px 0;background:none;border:none;text-decoration:underline;text-underline-offset:3px}
+mark{background:#fdefaf;color:inherit}
+footer{justify-content:center;margin:23px 0}
+#focus{border-left:4px solid var(--gold);background:#f0f4fc;padding:10px 15px;margin-top:14px}
+#focus a{float:right}
+#note{border-top:1px solid var(--line);margin-top:28px;padding-top:15px;font-size:13px}
+@media(max-width:670px){
+main{padding:17px 15px 40px}header{flex-wrap:wrap;gap:13px;padding-bottom:11px}header img{width:108px}
+header aside a{padding:5px 8px;font-size:13px}header div{width:100%;order:3}
+h1{font-size:20px}form{gap:8px}input{flex-basis:100%}nav{gap:20px}nav button{font-size:15px}
+select{flex:1;padding:6px}time{margin:0}.body{font-size:15px}.meta{gap:4px 9px}
+}
+</style>
+<main>
+<header>
+<a href="index.html"><img src="img/HPcentury-2.gif" alt="Century"></a>
+<div><h1>川嶋あい · 论坛存档</h1><p id="summary"></p></div>
+<aside><a href="archive.html#view=past">历史目录</a><a href="index.html">网站首页 ↗</a></aside>
+</header>
+<nav aria-label="选择版面"><button data-board="">全部 <small></small></button><button data-board="ai">aibbs <small></small></button><button data-board="qa">Q&amp;A <small></small></button></nav>
+<form role="search" id="search">
+<input id="q" aria-label="搜索帖子" type="search" placeholder="搜索日文标题、正文、昵称或 #编号">
+<select id="year" aria-label="发帖年份"><option value="">全部年份</option></select>
+<select id="scope" aria-label="收录范围"><option value="">全部帖子</option><option value="new">本次新增</option></select>
+</form>
+<div id="focus" hidden></div>
+<div id="report" aria-live="polite"></div>
+<div id="results"></div>
+<footer><button id="prev">上一页</button><span id="position"></span><button id="next">下一页</button></footer>
+<p id="note">只读存档。按版面及原帖编号去重，同一帖子优先显示有完整时间的版本。发帖时间沿用原站显示，快照日期为 UTC。部分串只有零散回复，手机版可能只保存了开头。<a href="#board=ai&amp;topic=1">查看第 1 号主题「新BBSです」</a></p>
+<noscript>请启用 JavaScript 查阅本地索引。</noscript>
+</main>
+<script src="_assets/posts.js"></script>
+<script>
+const $=id=>document.getElementById(id), posts=window.centuryPosts, size=16
+const tabs=[...document.querySelectorAll('nav button')]
+const yearOf=p=>p[3].length===19?p[3].slice(0,4):'unknown'
+const norm=s=>s.normalize('NFKC').toLowerCase()
+const words=posts.map(p=>norm([p[3],p[4],p[5],p[6]].join(' ')))
+const additional=posts.filter(p=>p[9]).length
+$('summary').textContent='按帖子编号收录 '+posts.length.toLocaleString('zh-CN')+' 条，本次新增 '+additional+' 条'
+$('scope').options[1].textContent='本次新增 · '+additional
+for(const y of new Set(posts.map(yearOf))) $('year').add(new Option(y==='unknown'?'原帖未标年份':y+' 年',y))
+for(const tab of tabs){
+  const b=tab.dataset.board
+  tab.querySelector('small').textContent=posts.filter(p=>!b||b===p[0]).length
+  tab.onclick=()=>{board=b;topic='';page=1;render()}
+}
+let board,topic,page
+function el(tag,text){const node=document.createElement(tag);node.textContent=text;return node}
+function link(text,href){const a=el('a',text);a.href=href;return a}
+function highlight(target,text,term){
+  const at=term?text.toLowerCase().indexOf(term):-1
+  if(at<0){target.textContent=text;return}
+  target.replaceChildren(text.slice(0,at),el('mark',text.slice(at,at+term.length)),text.slice(at+term.length))
+}
+function article(p,term){
+  const [b,n,t,date,title,author,body,path,stamp,extra]=p
+  const item=el('article',''),meta=el('div',''),tools=el('div','')
+  meta.className='meta'; tools.className='tools'
+  meta.append(el('small',(b==='ai'?'aibbs':'Q&A')+'  #'+n),el('span',author))
+  if(extra)meta.append(el('strong','新增'))
+  meta.append(el('time',date.length===19?date:'手机版 · '+date+'（年份未标）'))
+  const heading=el('h2',''),content=el('div','')
+  heading.lang='ja';content.lang='ja';content.className='body'
+  highlight(heading,title,term)
+  let long=body.length>250||body.split('\n').length>5,open=!!topic
+  const toggle=el('button','')
+  function update(){
+    const at=term?body.toLowerCase().indexOf(term):-1
+    const start=Math.max(0,at-60)
+    let excerpt=body.slice(start,start+230).split('\n').slice(0,5).join('\n')
+    if(at>=0 && at>=start+excerpt.length)excerpt=body.slice(start,start+230)
+    highlight(content,open||!long?body:(start?'…':'')+excerpt+'…',term)
+    toggle.textContent=open?'收起':'展开全文'
+    toggle.setAttribute('aria-expanded',open)
+  }
+  toggle.onclick=()=>{open=!open;update()};update()
+  if(long)tools.append(toggle)
+  if(t&&!topic)tools.append(link('同一讨论串 #'+t,'#board='+b+'&topic='+t))
+  const stampText=[stamp.slice(0,4),stamp.slice(4,6),stamp.slice(6,8)].join('-')
+  tools.append(link('原页快照 · '+stampText,path+'#post-'+n))
+  item.append(meta,heading,content,tools)
+  return item
+}
+function render(){
+  const term=norm($('q').value.trim()),year=$('year').value,scope=$('scope').value
+  for(const tab of tabs)tab.setAttribute('aria-pressed',tab.dataset.board===board)
+  const selected=posts.filter((p,i)=>(!board||p[0]===board)&&(!year||year===yearOf(p))&&
+    (!topic||String(p[2])===topic)&&(!scope||p[9])&&
+    (/^#?\d+$/.test(term)?p[1]===Number(term.replace('#',''))||(!term.startsWith('#')&&words[i].includes(term)):words[i].includes(term)))
+  if(topic)selected.sort((a,b)=>a[1]-b[1])
+  $('focus').hidden=!topic
+  if(topic)$('focus').replaceChildren(link('返回版面','#board='+board),'讨论串 #'+topic+'　按编号排列')
+  const pages=Math.max(1,Math.ceil(selected.length/size))
+  page=Math.min(pages,Math.max(1,page))
+  $('report').replaceChildren(el('span',selected.length?'找到 '+selected.length+' 条帖子':'没有匹配的帖子，请调整搜索条件。'),link('清除筛选','#board='))
+  $('results').replaceChildren(...selected.slice((page-1)*size,page*size).map(p=>article(p,term)))
+  $('position').textContent=page+' / '+pages
+  $('prev').disabled=page===1;$('next').disabled=page===pages
+  window.history.replaceState(null,'','#'+new URLSearchParams({board,year,scope,q:$('q').value,topic,p:page}))
+}
+function load(){
+  const state=new URLSearchParams(location.hash.slice(1))
+  board=state.get('board')||'';topic=state.get('topic')||'';page=parseInt(state.get('p'),10)||1
+  for(const id of ['q','scope','year'])$(id).value=state.get(id)||''
+  render()
+}
+$('search').onsubmit=e=>e.preventDefault()
+$('search').oninput=()=>{page=1;render()}
+$('prev').onclick=()=>{page--;render();$('search').scrollIntoView()}
+$('next').onclick=()=>{page++;render();$('search').scrollIntoView()}
+window.onhashchange=()=>{load();window.scrollTo(0,0)}
+load()
+</script>
+</html>

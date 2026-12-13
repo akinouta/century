@@ -73,6 +73,95 @@ class Website(unittest.TestCase):
         self.assertEqual(len(ids), 104)
         self.assertEqual(sum(map(len, links.values())), 357)
 
+    def test_extended_sources(self):
+        report = json.loads((self.root / "recovery.json").read_text())
+        responses = json.loads((ROOT / "supplement/additional.json").read_text())
+        received = {m["url"] for m in responses}
+        old = {m["url"] for m in json.loads((ROOT / "archive/history.json").read_text())}
+        inferred = json.loads((self.root / "quotation-sources.json").read_text())
+        reused = json.loads((self.root / "identical-sources.json").read_text())
+        pending = json.loads((self.root / "unmatched.json").read_text())
+        self.assertTrue(old.isdisjoint(received))
+        self.assertTrue((old | received).isdisjoint(inferred))
+        self.assertTrue((old | received | inferred.keys()).isdisjoint(reused))
+        self.assertEqual(report["new_responses"], len(received))
+        self.assertEqual(
+            report["historical_entries"], len(old) + len(received) + len(inferred) + len(reused)
+        )
+        self.assertEqual(
+            report["new_matching_cdx"],
+            sum(m["cdx_sha1"] == m["received_sha1_base32"] for m in responses),
+        )
+        self.assertEqual(
+            report["matched_in_warc"] + len(inferred) + len(pending), report["indexed_digests"]
+        )
+        self.assertEqual(report["new_matched_v0_digests"] + report["unmatched_v0_digests"], 3419)
+        self.assertGreater(len(inferred), 0)
+        for entry in inferred.values():
+            self.assertIn(entry["derived_from"], old | received)
+            self.assertNotIn(entry["cdx_sha1"], pending)
+            self.assertTrue((self.public / entry["file"]).is_file())
+        up = next(m for m in responses if m["original_url"].endswith("/bbs2/uph.gif"))
+        self.assertEqual(
+            sha256((self.public / "bbs2/uph.gif").read_bytes()).hexdigest(), up["sha256"]
+        )
+        self.assertIn(
+            Path(up["file"]).name.encode(), (self.public / "bbs2/index.html").read_bytes()
+        )
+        self.assertTrue(any(m["original_url"].endswith("/pastinfo.htm") for m in responses))
+        self.assertTrue(any(m["capture_utc"] == "20170408135234" for m in responses))
+
+    def test_forum_index(self):
+        js = (self.public / "_assets/posts.js").read_text()
+        posts = json.loads(js.removeprefix("window.centuryPosts=").removesuffix(";\n"))
+        report = json.loads((self.root / "recovery.json").read_text())
+        self.assertEqual(len(posts), report["posts_total"])
+        self.assertGreater(report["new_posts"], 700)
+        self.assertEqual(sum(not p[9] for p in posts), 5470)
+        self.assertEqual(len({(p[0], p[1]) for p in posts}), len(posts))
+        self.assertEqual(sum(p[0] == "ai" and p[2] == 1 for p in posts), 13)
+        snapshots = {}
+        for _, number, _, _, _, _, body, path, _, _, count in posts:
+            self.assertTrue(body.strip())
+            self.assertNotIn("\ufffd", body)
+            self.assertGreater(count, 0)
+            if path not in snapshots:
+                snapshots[path] = (self.public / path).read_bytes()
+            self.assertEqual(snapshots[path].count(f'id="post-{number}"'.encode()), 1)
+
+    def test_forum_navigation(self):
+        report = json.loads((self.root / "recovery.json").read_text())
+        with serve(self.root) as base, sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+            page = browser.new_page(viewport={"width": 390, "height": 830}, locale="ja-JP")
+            page.set_default_timeout(6000)
+            errors = []
+            page.on("pageerror", lambda error: errors.append(str(error)))
+            page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
+            page.goto(base + "archive.html#view=added")
+            self.assertIn(str(report["new_responses"]), page.locator("#report").inner_text())
+            page.locator("#pictures").click()
+            page.locator(".thumb").first.wait_for()
+            self.assertTrue(page.locator(".thumb").first.evaluate("i=>i.naturalWidth>0"))
+            page.get_by_text("论坛全文检索", exact=True).click()
+            page.locator("article").first.wait_for()
+            page.locator("#scope").select_option("new")
+            self.assertIn(str(report["new_posts"]), page.locator("#report").inner_text())
+            page.locator("#q").fill("#1")
+            self.assertEqual(page.locator("article").count(), 1)
+            page.get_by_text("同一讨论串 #1", exact=True).click()
+            page.locator("#focus").wait_for()
+            self.assertEqual(page.locator("article").count(), 13)
+            self.assertEqual(page.locator("h2").first.inner_text(), "新BBSです")
+            self.assertTrue(page.evaluate("document.body.scrollWidth<=innerWidth"))
+            page.locator('a[href$="#post-1"]').first.click()
+            page.locator("#post-1").wait_for(state="attached")
+            self.assertIn("とりあえず使ってみてください", page.locator("body").inner_text())
+            page.goto(base + "forum.html#board=qa&q=ツバサニュース")
+            self.assertIn("ツバサニュース", page.locator("article").first.inner_text())
+            self.assertEqual(errors, [])
+            browser.close()
+
     def test_local_navigation(self):
         for f in self.public.rglob("*.htm*"):
             raw = f.read_bytes()
